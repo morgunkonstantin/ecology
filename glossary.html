@@ -4,7 +4,7 @@
 <script>document.documentElement.classList.replace('no-js','js');</script>
 <meta charset="UTF-8">
   <meta name="description" content="28 ключевых понятий: алетейя, гиперобъект, соластальгия, degrowth, биофилия и другие — инструменты для точного мышления.">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="noindex, nofollow">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Глоссарий — ЭкоСознание">
   <meta property="og:description" content="28 ключевых понятий: алетейя, гиперобъект, соластальгия, degrowth, биофилия и другие — инструменты для точного мышления.">
@@ -16,7 +16,7 @@
 <title>Глоссарий — ЭкоСознание</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/base.css">
 <style>
 body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font-weight:300;}
@@ -41,32 +41,67 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
 @media(max-width:900px){.terms-grid{grid-template-columns:1fr 1fr;}}
 @media(max-width:600px){ .hero,.filters,.terms-grid{padding-left:1.5rem;padding-right:1.5rem;} .terms-grid{grid-template-columns:1fr;} }
 </style>
+<!-- ECO:MANAGED:glstyle -->
+<style>
+.gl-graph{max-width:1100px;margin:0 auto 3rem;padding:0 4rem;}
+.gl-graph-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:1rem;}
+.gl-graph-head h2{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;}
+.gl-graph-head h2 em{font-style:italic;color:var(--moss);}
+.gl-graph-head p{font-size:.82rem;color:var(--ink-light);max-width:460px;line-height:1.7;}
+.gl-graph-scroll{overflow-x:auto;background:var(--warm);border:1px solid rgba(74,124,89,.15);}
+.gl-graph svg{width:100%;height:auto;display:block;}
+.gl-graph .e{stroke:var(--moss);fill:none;transition:opacity .2s,stroke-width .2s;}
+.gl-graph .n{cursor:pointer;}
+.gl-graph .n circle{fill:var(--paper);stroke:var(--moss);stroke-width:1.5;transition:fill .2s;}
+.gl-graph .n text{font-family:'Jost',sans-serif;font-size:13px;fill:var(--ink);}
+.gl-graph .n.lone circle{stroke:var(--sage);stroke-dasharray:2 2;}
+.gl-graph .n.lone text{fill:var(--ink-light);}
+.gl-graph svg.hl .e{opacity:.06;}
+.gl-graph svg.hl .e.on{opacity:.9;stroke-width:2.2;}
+.gl-graph svg.hl .n{opacity:.3;}
+.gl-graph svg.hl .n.on{opacity:1;}
+.gl-graph svg.hl .n.me circle{fill:var(--moss);}
+.gl-graph .n:focus{outline:none;}
+.gl-graph .n:focus circle{stroke-width:3;}
+.term-rel{margin-top:1rem;padding-top:.9rem;border-top:1px solid rgba(74,124,89,.15);font-size:.8rem;line-height:1.7;color:var(--ink-light);}
+.term-rel b{display:block;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--sage);margin:.3rem 0 .15rem;}
+.term-rel a{color:var(--moss);text-decoration:none;border-bottom:1px dotted rgba(74,124,89,.5);}
+.term-rel a:hover{border-bottom-style:solid;}
+.term-card:target{outline:2px solid var(--moss);outline-offset:4px;}
+@media(max-width:720px){.gl-graph{padding:0 1.5rem;}.gl-graph svg{width:760px;max-width:none;}}
+</style>
+<!-- /ECO:MANAGED:glstyle -->
 <!-- ECO:MANAGED:head -->
-  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology/glossary.html">
-  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology/glossary.html">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/glossary.html">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/glossary.html">
   <meta property="og:site_name" content="ЭкоСознание">
-  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology/assets/og-image.png">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="ЭкоСознание — экология как способ смотреть на реальность">
-  <meta name="twitter:image" content="https://morgunkonstantin.github.io/ecology/assets/og-image.png">
+  <meta name="twitter:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png">
   <meta name="theme-color" content="#faf6ef">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="ЭкоСознание — RSS" href="feed.xml">
-  <link rel="stylesheet" href="assets/site.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Глоссарий","headline":"Глоссарий","description":"28 ключевых понятий: алетейя, гиперобъект, соластальгия, degrowth, биофилия и другие — инструменты для точного мышления.","inLanguage":"ru-RU","url":"https://morgunkonstantin.github.io/ecology/glossary.html","isPartOf":{"@type":"WebSite","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology/"},"publisher":{"@type":"Organization","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology/"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://morgunkonstantin.github.io/ecology/"},{"@type":"ListItem","position":2,"name":"Глоссарий","item":"https://morgunkonstantin.github.io/ecology/glossary.html"}]}</script>
+  <link rel="stylesheet" href="assets/site.css?v=0c4f1a17">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Глоссарий","headline":"Глоссарий","description":"28 ключевых понятий: алетейя, гиперобъект, соластальгия, degrowth, биофилия и другие — инструменты для точного мышления.","inLanguage":"ru-RU","url":"https://morgunkonstantin.github.io/ecology-v2/glossary.html","isPartOf":{"@type":"WebSite","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology-v2/"},"publisher":{"@type":"Organization","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology-v2/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://morgunkonstantin.github.io/ecology-v2/"},{"@type":"ListItem","position":2,"name":"Глоссарий","item":"https://morgunkonstantin.github.io/ecology-v2/glossary.html"}]}</script>
 <!-- /ECO:MANAGED:head -->
 </head>
 <body>
+<!-- ECO:STAGING -->
+<div class="eco-staging" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#7a4f2e;color:#fff;font:400 13px/1.4 'Jost',sans-serif;padding:6px 16px;text-align:center;letter-spacing:.02em;">Тестовая версия сайта · <a href="https://morgunkonstantin.github.io/ecology-v2/glossary.html" style="color:#fff;text-decoration:underline;">открыть эту страницу на основном сайте</a></div>
+<style>body{padding-bottom:32px;}@media print{.eco-staging{display:none!important;}}</style>
+<!-- /ECO:STAGING -->
 <a class="skip-link" href="#content">Перейти к содержанию</a>
 
 <!-- ECO:MANAGED:nav -->
-<div class="g-nav-wrap" id="gNavWrap">
-  <div class="g-nav">
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Основное меню">
     <a href="index.html" class="g-logo">
       <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
       <span class="g-logo-text">Эко<em>Сознание</em></span>
@@ -94,6 +129,10 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </li>
       <li><a href="about.html">О проекте</a></li>
     </ul>
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
     <button class="g-burger" id="gBurger" aria-label="Меню">
       <span></span><span></span><span></span>
     </button>
@@ -134,28 +173,6 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
   </div>
 </div>
 <!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
 <main id="content" tabindex="-1">
 <!-- ECO:MANAGED:breadcrumb -->
 <nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a> <span class="bc-sep">→</span> <span class="bc-current">Глоссарий</span></nav>
@@ -166,6 +183,151 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
   <h1>Понятия, через которые<br><em>думает ресурс</em></h1>
   <p class="hero-lead">Двадцать восемь терминов из философии, психологии, экономики, архитектуры и смежных дисциплин. Каждый — инструмент, позволяющий видеть точнее. Фильтр по разделу помогает ориентироваться.</p>
 </section>
+<!-- ECO:MANAGED:glgraph -->
+<section class="gl-graph" aria-labelledby="glGraphH">
+  <div class="gl-graph-head"><h2 id="glGraphH">Карта <em>понятий</em></h2><p>Линия соединяет понятия, которые встречаются в одних и тех же материалах сайта; чем толще линия, тем таких материалов больше. Наведите на понятие, чтобы увидеть соседей, нажмите — чтобы перейти к определению. На телефоне схему можно сдвигать в сторону. Связей: 94.</p></div>
+  <div class="gl-graph-scroll"><svg id="glGraph" viewBox="0 0 1000 900" role="group" aria-label="Карта понятий: линии соединяют понятия, которые встречаются в одних и тех же материалах" data-nb-aleteyya="giperobekt" data-nb-biofiliya="giperobekt solastalgiya cirkadnye-ritmy biomimikriya voploschennaya-energiya sdvig-bazovoy-linii topofiliya" data-nb-vernakulyarnaya-arhitektura="voploschennaya-energiya degrowth konvivialnost radikalnaya-monopoliya" data-nb-voploschennoe-poznanie="place-based-education skrytyy-uchebnyy-plan" data-nb-konvivialnost="radikalnaya-monopoliya biomimikriya degrowth vernakulyarnaya-arhitektura planetarnye-granicy" data-nb-radikalnaya-monopoliya="konvivialnost degrowth biomimikriya vernakulyarnaya-arhitektura" data-nb-sdvig-bazovoy-linii="giperobekt biofiliya solastalgiya topofiliya cirkadnye-ritmy ekosistemnye-uslugi" data-nb-giperobekt="solastalgiya biofiliya sdvig-bazovoy-linii commons place-based-education aleteyya planetarnye-granicy topofiliya cirkadnye-ritmy degrowth doughnut-economics biomimikriya skrytyy-uchebnyy-plan" data-nb-degrowth="doughnut-economics planetarnye-granicy commons place-based-education vernakulyarnaya-arhitektura giperobekt dekarbonizaciya konvivialnost radikalnaya-monopoliya ekosistemnye-uslugi" data-nb-doughnut-economics="degrowth commons planetarnye-granicy place-based-education giperobekt ekosistemnye-uslugi" data-nb-decentralizovannyy-razum="" data-nb-ekspozom="one-health mikrobiom planetarnye-granicy cirkadnye-ritmy ultraobrabotannye-produkty" data-nb-ekosistemnye-uslugi="commons degrowth doughnut-economics pfas mikrobiom planetarnye-granicy regenerativnoe-selskoe-hozyaystvo sdvig-bazovoy-linii" data-nb-solastalgiya="giperobekt biofiliya topofiliya cirkadnye-ritmy commons place-based-education biomimikriya sdvig-bazovoy-linii skrytyy-uchebnyy-plan" data-nb-one-health="mikrobiom planetarnye-granicy cirkadnye-ritmy ekspozom ultraobrabotannye-produkty" data-nb-cirkadnye-ritmy="one-health biofiliya giperobekt mikrobiom planetarnye-granicy solastalgiya ekspozom sdvig-bazovoy-linii topofiliya ultraobrabotannye-produkty" data-nb-planetarnye-granicy="degrowth doughnut-economics mikrobiom one-health giperobekt cirkadnye-ritmy ekspozom commons pfas place-based-education slow-food biomimikriya konvivialnost mottainai regenerativnoe-selskoe-hozyaystvo ultraobrabotannye-produkty ekosistemnye-uslugi" data-nb-mottainai="slow-food planetarnye-granicy" data-nb-commons="doughnut-economics degrowth place-based-education giperobekt mikrobiom planetarnye-granicy skrytyy-uchebnyy-plan solastalgiya topofiliya ekosistemnye-uslugi" data-nb-place-based-education="commons giperobekt skrytyy-uchebnyy-plan degrowth doughnut-economics voploschennoe-poznanie planetarnye-granicy solastalgiya topofiliya" data-nb-skrytyy-uchebnyy-plan="place-based-education commons voploschennoe-poznanie giperobekt solastalgiya topofiliya" data-nb-slow-food="mottainai planetarnye-granicy flaygskam" data-nb-regenerativnoe-selskoe-hozyaystvo="mikrobiom pfas dekarbonizaciya planetarnye-granicy ultraobrabotannye-produkty ekosistemnye-uslugi" data-nb-ultraobrabotannye-produkty="mikrobiom one-health planetarnye-granicy regenerativnoe-selskoe-hozyaystvo cirkadnye-ritmy ekspozom" data-nb-pfas="mikrobiom planetarnye-granicy regenerativnoe-selskoe-hozyaystvo ekosistemnye-uslugi" data-nb-flaygskam="slow-food" data-nb-biomimikriya="konvivialnost biofiliya giperobekt planetarnye-granicy radikalnaya-monopoliya solastalgiya" data-nb-voploschennaya-energiya="vernakulyarnaya-arhitektura biofiliya" data-nb-topofiliya="solastalgiya giperobekt commons place-based-education biofiliya sdvig-bazovoy-linii skrytyy-uchebnyy-plan cirkadnye-ritmy" data-nb-mikrobiom="planetarnye-granicy regenerativnoe-selskoe-hozyaystvo one-health ultraobrabotannye-produkty cirkadnye-ritmy ekspozom commons pfas dekarbonizaciya ekosistemnye-uslugi" data-nb-dekarbonizaciya="degrowth mikrobiom regenerativnoe-selskoe-hozyaystvo">
+<path class="e" data-a="biofiliya" data-b="sdvig-bazovoy-linii" d="M642.8 244.8Q566.0 398.9 734.4 363.2" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="biofiliya" data-b="biomimikriya" d="M642.8 244.8Q503.8 452.3 378.7 668.6" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="biofiliya" data-b="voploschennaya-energiya" d="M642.8 244.8Q485.7 433.4 275.5 560.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="biofiliya" data-b="topofiliya" d="M642.8 244.8Q568.7 416.3 749.7 462.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="vernakulyarnaya-arhitektura" data-b="konvivialnost" d="M302.3 603.0Q482.7 436.6 598.6 220.3" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="vernakulyarnaya-arhitektura" data-b="radikalnaya-monopoliya" d="M302.3 603.0Q436.9 510.0 337.2 639.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="vernakulyarnaya-arhitektura" data-b="degrowth" d="M302.3 603.0Q486.6 515.0 621.3 668.6" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="voploschennoe-poznanie" data-b="place-based-education" d="M681.2 277.8Q571.0 439.1 724.5 560.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="voploschennoe-poznanie" data-b="skrytyy-uchebnyy-plan" d="M681.2 277.8Q566.3 446.6 697.7 603.0" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="konvivialnost" data-b="degrowth" d="M598.6 220.3Q538.5 448.0 621.3 668.6" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="konvivialnost" data-b="planetarnye-granicy" d="M598.6 220.3Q512.8 453.3 474.7 698.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="radikalnaya-monopoliya" data-b="degrowth" d="M337.2 639.7Q492.7 521.4 621.3 668.6" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="radikalnaya-monopoliya" data-b="biomimikriya" d="M337.2 639.7Q450.3 521.4 378.7 668.6" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="sdvig-bazovoy-linii" data-b="ekosistemnye-uslugi" d="M734.4 363.2Q527.9 476.5 425.2 688.5" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="sdvig-bazovoy-linii" data-b="solastalgiya" d="M734.4 363.2Q584.3 428.2 747.1 412.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="sdvig-bazovoy-linii" data-b="cirkadnye-ritmy" d="M734.4 363.2Q500.0 419.6 265.6 363.2" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="sdvig-bazovoy-linii" data-b="topofiliya" d="M734.4 363.2Q584.7 437.0 749.7 462.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="giperobekt" data-b="degrowth" d="M550.3 205.1Q530.0 445.4 621.3 668.6" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="giperobekt" data-b="doughnut-economics" d="M550.3 205.1Q521.9 448.9 574.8 688.5" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="giperobekt" data-b="skrytyy-uchebnyy-plan" d="M550.3 205.1Q543.4 433.9 697.7 603.0" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="giperobekt" data-b="biomimikriya" d="M550.3 205.1Q487.6 445.4 378.7 668.6" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="degrowth" data-b="ekosistemnye-uslugi" d="M621.3 668.6Q508.1 530.0 425.2 688.5" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="degrowth" data-b="place-based-education" d="M621.3 668.6Q560.5 507.5 724.5 560.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="degrowth" data-b="dekarbonizaciya" d="M621.3 668.6Q525.7 531.8 525.3 698.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="doughnut-economics" data-b="ekosistemnye-uslugi" d="M574.8 688.5Q500.0 533.5 425.2 688.5" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="doughnut-economics" data-b="place-based-education" d="M574.8 688.5Q552.4 511.0 724.5 560.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="ekspozom" data-b="ultraobrabotannye-produkty" d="M287.8 317.8Q437.9 390.9 357.2 244.8" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="ekosistemnye-uslugi" data-b="planetarnye-granicy" d="M425.2 688.5Q482.5 535.3 474.7 698.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="ekosistemnye-uslugi" data-b="commons" d="M425.2 688.5Q515.4 524.9 662.8 639.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="ekosistemnye-uslugi" data-b="regenerativnoe-selskoe-hozyaystvo" d="M425.2 688.5Q455.2 461.6 318.8 277.8" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="ekosistemnye-uslugi" data-b="pfas" d="M425.2 688.5Q443.2 494.0 250.3 462.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="ekosistemnye-uslugi" data-b="mikrobiom" d="M425.2 688.5Q443.7 485.1 252.9 412.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="solastalgiya" data-b="commons" d="M747.1 412.1Q571.7 476.6 662.8 639.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="solastalgiya" data-b="place-based-education" d="M747.1 412.1Q582.5 462.6 724.5 560.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="solastalgiya" data-b="skrytyy-uchebnyy-plan" d="M747.1 412.1Q577.8 470.2 697.7 603.0" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="solastalgiya" data-b="biomimikriya" d="M747.1 412.1Q522.0 481.6 378.7 668.6" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="one-health" data-b="ultraobrabotannye-produkty" d="M258.0 512.7Q432.7 425.1 357.2 244.8" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="cirkadnye-ritmy" data-b="ultraobrabotannye-produkty" d="M265.6 363.2Q434.0 398.9 357.2 244.8" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="cirkadnye-ritmy" data-b="topofiliya" d="M265.6 363.2Q502.7 437.0 749.7 462.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="planetarnye-granicy" data-b="mottainai" d="M474.7 698.7Q486.8 450.7 449.7 205.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="planetarnye-granicy" data-b="commons" d="M474.7 698.7Q524.1 526.7 662.8 639.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="planetarnye-granicy" data-b="place-based-education" d="M474.7 698.7Q534.9 512.8 724.5 560.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="planetarnye-granicy" data-b="slow-food" d="M474.7 698.7Q478.3 453.3 401.4 220.3" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="planetarnye-granicy" data-b="regenerativnoe-selskoe-hozyaystvo" d="M474.7 698.7Q463.9 463.4 318.8 277.8" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="planetarnye-granicy" data-b="ultraobrabotannye-produkty" d="M474.7 698.7Q470.6 457.6 357.2 244.8" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="planetarnye-granicy" data-b="pfas" d="M474.7 698.7Q451.9 495.7 250.3 462.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="planetarnye-granicy" data-b="biomimikriya" d="M474.7 698.7Q474.3 531.8 378.7 668.6" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="commons" data-b="skrytyy-uchebnyy-plan" d="M662.8 639.7Q563.1 510.0 697.7 603.0" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="commons" data-b="topofiliya" d="M662.8 639.7Q572.2 485.4 749.7 462.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="commons" data-b="mikrobiom" d="M662.8 639.7Q485.3 476.6 252.9 412.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="place-based-education" data-b="topofiliya" d="M724.5 560.1Q583.0 471.5 749.7 462.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="skrytyy-uchebnyy-plan" data-b="topofiliya" d="M697.7 603.0Q578.3 479.0 749.7 462.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="slow-food" data-b="flaygskam" d="M401.4 220.3Q525.1 420.8 742.0 512.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="regenerativnoe-selskoe-hozyaystvo" data-b="ultraobrabotannye-produkty" d="M318.8 277.8Q443.3 383.9 357.2 244.8" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="regenerativnoe-selskoe-hozyaystvo" data-b="pfas" d="M318.8 277.8Q424.6 422.1 250.3 462.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="regenerativnoe-selskoe-hozyaystvo" data-b="dekarbonizaciya" d="M318.8 277.8Q472.7 463.4 525.3 698.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="pfas" data-b="mikrobiom" d="M250.3 462.7Q413.1 445.6 252.9 412.1" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="mikrobiom" data-b="dekarbonizaciya" d="M252.9 412.1Q461.2 486.9 525.3 698.7" stroke-width="1.20" opacity="0.30"/>
+<path class="e" data-a="aleteyya" data-b="giperobekt" d="M500.0 200.0Q508.8 363.4 550.3 205.1" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="biofiliya" data-b="cirkadnye-ritmy" d="M642.8 244.8Q484.0 398.9 265.6 363.2" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="vernakulyarnaya-arhitektura" data-b="voploschennaya-energiya" d="M302.3 603.0Q426.1 496.0 275.5 560.1" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="konvivialnost" data-b="biomimikriya" d="M598.6 220.3Q496.0 448.0 378.7 668.6" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="giperobekt" data-b="cirkadnye-ritmy" d="M550.3 205.1Q467.8 392.0 265.6 363.2" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="giperobekt" data-b="planetarnye-granicy" d="M550.3 205.1Q504.4 450.7 474.7 698.7" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="giperobekt" data-b="commons" d="M550.3 205.1Q537.3 440.3 662.8 639.7" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="giperobekt" data-b="place-based-education" d="M550.3 205.1Q548.1 426.4 724.5 560.1" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="giperobekt" data-b="topofiliya" d="M550.3 205.1Q552.5 409.4 749.7 462.7" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="degrowth" data-b="commons" d="M621.3 668.6Q549.7 521.4 662.8 639.7" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="ekspozom" data-b="one-health" d="M287.8 317.8Q420.5 437.8 258.0 512.7" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="ekspozom" data-b="cirkadnye-ritmy" d="M287.8 317.8Q421.8 411.7 265.6 363.2" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="ekspozom" data-b="planetarnye-granicy" d="M287.8 317.8Q458.4 470.4 474.7 698.7" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="ekspozom" data-b="mikrobiom" d="M287.8 317.8Q419.6 420.2 252.9 412.1" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="solastalgiya" data-b="cirkadnye-ritmy" d="M747.1 412.1Q502.2 428.2 265.6 363.2" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="one-health" data-b="cirkadnye-ritmy" d="M258.0 512.7Q416.6 445.8 265.6 363.2" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="one-health" data-b="planetarnye-granicy" d="M258.0 512.7Q453.2 504.5 474.7 698.7" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="one-health" data-b="mikrobiom" d="M258.0 512.7Q414.4 454.3 252.9 412.1" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="cirkadnye-ritmy" data-b="planetarnye-granicy" d="M265.6 363.2Q454.5 478.3 474.7 698.7" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="cirkadnye-ritmy" data-b="mikrobiom" d="M265.6 363.2Q415.7 428.2 252.9 412.1" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="mottainai" data-b="slow-food" d="M449.7 205.1Q473.9 366.9 401.4 220.3" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="commons" data-b="place-based-education" d="M662.8 639.7Q567.8 502.5 724.5 560.1" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="place-based-education" data-b="skrytyy-uchebnyy-plan" d="M724.5 560.1Q573.9 496.0 697.7 603.0" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="ultraobrabotannye-produkty" data-b="mikrobiom" d="M357.2 244.8Q431.8 407.5 252.9 412.1" stroke-width="1.80" opacity="0.43"/>
+<path class="e" data-a="biofiliya" data-b="giperobekt" d="M642.8 244.8Q533.8 371.2 550.3 205.1" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="biofiliya" data-b="solastalgiya" d="M642.8 244.8Q568.2 407.5 747.1 412.1" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="konvivialnost" data-b="radikalnaya-monopoliya" d="M598.6 220.3Q488.8 443.0 337.2 639.7" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="sdvig-bazovoy-linii" data-b="giperobekt" d="M734.4 363.2Q549.8 392.0 550.3 205.1" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="degrowth" data-b="planetarnye-granicy" d="M621.3 668.6Q516.8 531.8 474.7 698.7" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="doughnut-economics" data-b="planetarnye-granicy" d="M574.8 688.5Q508.7 535.3 474.7 698.7" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="doughnut-economics" data-b="commons" d="M574.8 688.5Q541.6 524.9 662.8 639.7" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="solastalgiya" data-b="topofiliya" d="M747.1 412.1Q586.9 445.6 749.7 462.7" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="planetarnye-granicy" data-b="mikrobiom" d="M474.7 698.7Q452.3 486.9 252.9 412.1" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="regenerativnoe-selskoe-hozyaystvo" data-b="mikrobiom" d="M318.8 277.8Q425.0 413.2 252.9 412.1" stroke-width="2.40" opacity="0.55"/>
+<path class="e" data-a="giperobekt" data-b="solastalgiya" d="M550.3 205.1Q552.1 400.5 747.1 412.1" stroke-width="3.00" opacity="0.68"/>
+<path class="e" data-a="degrowth" data-b="doughnut-economics" d="M621.3 668.6Q534.3 530.0 574.8 688.5" stroke-width="3.00" opacity="0.68"/>
+<g class="n" data-id="aleteyya" tabindex="0" role="link" aria-label="Алетейя: материалов 3"><circle cx="500.0" cy="200.0" r="7.9"/><text x="513.9" y="204.0" text-anchor="start" transform="rotate(-90.0 500.0 200.0)">Алетейя</text></g>
+<g class="n" data-id="giperobekt" tabindex="0" role="link" aria-label="Гиперобъект: материалов 13"><circle cx="550.3" cy="205.1" r="13.0"/><text x="569.3" y="209.1" text-anchor="start" transform="rotate(-78.4 550.3 205.1)">Гиперобъект</text></g>
+<g class="n" data-id="konvivialnost" tabindex="0" role="link" aria-label="Конвивиальность: материалов 5"><circle cx="598.6" cy="220.3" r="10.5"/><text x="615.1" y="224.3" text-anchor="start" transform="rotate(-66.8 598.6 220.3)">Конвивиальность</text></g>
+<g class="n" data-id="biofiliya" tabindex="0" role="link" aria-label="Биофилия: материалов 5"><circle cx="642.8" cy="244.8" r="10.5"/><text x="659.3" y="248.8" text-anchor="start" transform="rotate(-55.2 642.8 244.8)">Биофилия</text></g>
+<g class="n" data-id="voploschennoe-poznanie" tabindex="0" role="link" aria-label="Воплощённое познание: материалов 1"><circle cx="681.2" cy="277.8" r="5.3"/><text x="692.5" y="281.8" text-anchor="start" transform="rotate(-43.5 681.2 277.8)">Воплощённое познание</text></g>
+<g class="n lone" data-id="decentralizovannyy-razum" tabindex="0" role="link" aria-label="Децентрализованный разум: материалов 0"><circle cx="712.2" cy="317.8" r="4.0"/><text x="722.2" y="321.8" text-anchor="start" transform="rotate(-31.9 712.2 317.8)">Децентрализованный разум</text></g>
+<g class="n" data-id="sdvig-bazovoy-linii" tabindex="0" role="link" aria-label="Сдвиг базовой линии: материалов 6"><circle cx="734.4" cy="363.2" r="11.8"/><text x="752.2" y="367.2" text-anchor="start" transform="rotate(-20.3 734.4 363.2)">Сдвиг базовой линии</text></g>
+<g class="n" data-id="solastalgiya" tabindex="0" role="link" aria-label="Соластальгия: материалов 9"><circle cx="747.1" cy="412.1" r="13.0"/><text x="766.1" y="416.1" text-anchor="start" transform="rotate(-8.7 747.1 412.1)">Соластальгия</text></g>
+<g class="n" data-id="topofiliya" tabindex="0" role="link" aria-label="Топофилия: материалов 3"><circle cx="749.7" cy="462.7" r="7.9"/><text x="763.6" y="466.7" text-anchor="start" transform="rotate(2.9 749.7 462.7)">Топофилия</text></g>
+<g class="n" data-id="flaygskam" tabindex="0" role="link" aria-label="Флайгскам: материалов 2"><circle cx="742.0" cy="512.7" r="6.6"/><text x="754.6" y="516.7" text-anchor="start" transform="rotate(14.5 742.0 512.7)">Флайгскам</text></g>
+<g class="n" data-id="place-based-education" tabindex="0" role="link" aria-label="Place-based education: материалов 3"><circle cx="724.5" cy="560.1" r="7.9"/><text x="738.4" y="564.1" text-anchor="start" transform="rotate(26.1 724.5 560.1)">Place-based education</text></g>
+<g class="n" data-id="skrytyy-uchebnyy-plan" tabindex="0" role="link" aria-label="Скрытый учебный план: материалов 3"><circle cx="697.7" cy="603.0" r="7.9"/><text x="711.6" y="607.0" text-anchor="start" transform="rotate(37.7 697.7 603.0)">Скрытый учебный план</text></g>
+<g class="n" data-id="commons" tabindex="0" role="link" aria-label="Commons / Общее: материалов 9"><circle cx="662.8" cy="639.7" r="13.0"/><text x="681.8" y="643.7" text-anchor="start" transform="rotate(49.4 662.8 639.7)">Commons</text></g>
+<g class="n" data-id="degrowth" tabindex="0" role="link" aria-label="Degrowth / Декост: материалов 6"><circle cx="621.3" cy="668.6" r="11.8"/><text x="639.1" y="672.6" text-anchor="start" transform="rotate(61.0 621.3 668.6)">Degrowth</text></g>
+<g class="n" data-id="doughnut-economics" tabindex="0" role="link" aria-label="Doughnut Economics: материалов 6"><circle cx="574.8" cy="688.5" r="11.8"/><text x="592.6" y="692.5" text-anchor="start" transform="rotate(72.6 574.8 688.5)">Doughnut Economics</text></g>
+<g class="n" data-id="dekarbonizaciya" tabindex="0" role="link" aria-label="Декарбонизация: материалов 4"><circle cx="525.3" cy="698.7" r="9.2"/><text x="540.5" y="702.7" text-anchor="start" transform="rotate(84.2 525.3 698.7)">Декарбонизация</text></g>
+<g class="n" data-id="planetarnye-granicy" tabindex="0" role="link" aria-label="Планетарные границы: материалов 11"><circle cx="474.7" cy="698.7" r="13.0"/><text x="455.7" y="702.7" text-anchor="end" transform="rotate(275.8 474.7 698.7)">Планетарные границы</text></g>
+<g class="n" data-id="ekosistemnye-uslugi" tabindex="0" role="link" aria-label="Экосистемные услуги: материалов 4"><circle cx="425.2" cy="688.5" r="9.2"/><text x="410.0" y="692.5" text-anchor="end" transform="rotate(287.4 425.2 688.5)">Экосистемные услуги</text></g>
+<g class="n" data-id="biomimikriya" tabindex="0" role="link" aria-label="Биомимикрия: материалов 6"><circle cx="378.7" cy="668.6" r="11.8"/><text x="360.9" y="672.6" text-anchor="end" transform="rotate(299.0 378.7 668.6)">Биомимикрия</text></g>
+<g class="n" data-id="radikalnaya-monopoliya" tabindex="0" role="link" aria-label="Радикальная монополия: материалов 4"><circle cx="337.2" cy="639.7" r="9.2"/><text x="322.0" y="643.7" text-anchor="end" transform="rotate(310.6 337.2 639.7)">Радикальная монополия</text></g>
+<g class="n" data-id="vernakulyarnaya-arhitektura" tabindex="0" role="link" aria-label="Вернакулярная архитектура: материалов 6"><circle cx="302.3" cy="603.0" r="11.8"/><text x="284.5" y="607.0" text-anchor="end" transform="rotate(322.3 302.3 603.0)">Вернакулярная архитектура</text></g>
+<g class="n" data-id="voploschennaya-energiya" tabindex="0" role="link" aria-label="Воплощённая энергия: материалов 19"><circle cx="275.5" cy="560.1" r="13.0"/><text x="256.5" y="564.1" text-anchor="end" transform="rotate(333.9 275.5 560.1)">Воплощённая энергия</text></g>
+<g class="n" data-id="one-health" tabindex="0" role="link" aria-label="One Health: материалов 2"><circle cx="258.0" cy="512.7" r="6.6"/><text x="245.4" y="516.7" text-anchor="end" transform="rotate(345.5 258.0 512.7)">One Health</text></g>
+<g class="n" data-id="pfas" tabindex="0" role="link" aria-label="PFAS / Вечные химикаты: материалов 2"><circle cx="250.3" cy="462.7" r="6.6"/><text x="237.7" y="466.7" text-anchor="end" transform="rotate(357.1 250.3 462.7)">PFAS</text></g>
+<g class="n" data-id="mikrobiom" tabindex="0" role="link" aria-label="Микробиом: материалов 6"><circle cx="252.9" cy="412.1" r="11.8"/><text x="235.1" y="416.1" text-anchor="end" transform="rotate(368.7 252.9 412.1)">Микробиом</text></g>
+<g class="n" data-id="cirkadnye-ritmy" tabindex="0" role="link" aria-label="Циркадные ритмы: материалов 5"><circle cx="265.6" cy="363.2" r="10.5"/><text x="249.1" y="367.2" text-anchor="end" transform="rotate(380.3 265.6 363.2)">Циркадные ритмы</text></g>
+<g class="n" data-id="ekspozom" tabindex="0" role="link" aria-label="Экспозом: материалов 2"><circle cx="287.8" cy="317.8" r="6.6"/><text x="275.2" y="321.8" text-anchor="end" transform="rotate(391.9 287.8 317.8)">Экспозом</text></g>
+<g class="n" data-id="regenerativnoe-selskoe-hozyaystvo" tabindex="0" role="link" aria-label="Регенеративное сельское хозяйство: материалов 3"><circle cx="318.8" cy="277.8" r="7.9"/><text x="304.9" y="281.8" text-anchor="end" transform="rotate(403.5 318.8 277.8)">Регенеративное сельское хозяйство</text></g>
+<g class="n" data-id="ultraobrabotannye-produkty" tabindex="0" role="link" aria-label="Ультраобработанные продукты: материалов 2"><circle cx="357.2" cy="244.8" r="6.6"/><text x="344.6" y="248.8" text-anchor="end" transform="rotate(415.2 357.2 244.8)">Ультраобработанные продукты</text></g>
+<g class="n" data-id="slow-food" tabindex="0" role="link" aria-label="Slow Food: материалов 4"><circle cx="401.4" cy="220.3" r="9.2"/><text x="386.2" y="224.3" text-anchor="end" transform="rotate(426.8 401.4 220.3)">Slow Food</text></g>
+<g class="n" data-id="mottainai" tabindex="0" role="link" aria-label="Моттаинаи: материалов 2"><circle cx="449.7" cy="205.1" r="6.6"/><text x="437.1" y="209.1" text-anchor="end" transform="rotate(438.4 449.7 205.1)">Моттаинаи</text></g>
+</svg></div>
+</section>
+<script>
+(function(){var g=document.getElementById('glGraph');if(!g)return;
+function on(id){g.classList.add('hl');var nb=(g.getAttribute('data-nb-'+id)||'').split(' ');
+g.querySelectorAll('.n').forEach(function(n){var k=n.getAttribute('data-id');n.classList.toggle('on',k===id||nb.indexOf(k)>=0);n.classList.toggle('me',k===id);});
+g.querySelectorAll('.e').forEach(function(e){e.classList.toggle('on',e.getAttribute('data-a')===id||e.getAttribute('data-b')===id);});}
+function off(){g.classList.remove('hl');}
+g.querySelectorAll('.n').forEach(function(n){var id=n.getAttribute('data-id');
+n.addEventListener('mouseenter',function(){on(id)});n.addEventListener('mouseleave',off);
+n.addEventListener('focus',function(){on(id)});n.addEventListener('blur',off);
+function go(){var c=document.getElementById(id);if(!c)return;document.querySelectorAll('.filter-btn[data-filter="all"],.filter-btn[data-filter="Все"]').forEach(function(b){b.click()});
+c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});try{history.replaceState(null,'','#'+id)}catch(e){}}
+n.addEventListener('click',go);n.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});});})();
+</script>
+<!-- /ECO:MANAGED:glgraph -->
 <div class="filters">
   <button class="filter-btn active" data-filter="all">Все</button>
   <button class="filter-btn" data-filter="Философия">Философия</button>
@@ -186,6 +348,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">греч. ἀλήθεια — «нескрытость». У Хайдеггера — истина не как совпадение суждения с фактом, а как раскрытие того, что скрыто. Экологический кризис — кризис алетейи: скрытые связи не видны.</p>
       <div class="term-source">Хайдеггер, «Бытие и время», 1927</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="lab-heidegger-plastic.html">Алетейя пластика</a> · <a href="essay-truth-and-climate.html">Истина — главный вопрос экологии</a><b>Связано с</b><a href="#giperobekt">Гиперобъект</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Психология" id="biofiliya">
       <div class="term-header">
         <div class="term-name">Биофилия</div>
@@ -193,6 +356,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">от греч. bios+philia — любовь к жизни. Гипотеза Э.О. Уилсона (1984): у человека есть врождённая склонность к другим живым существам. Nature deficit disorder — её нарушение.</p>
       <div class="term-source">Уилсон, «Biophilia», 1984</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-eco-anxiety.html">Что происходит с нами, когда исчезает мир</a> · <a href="essay-forest-medicine.html">Лес как лекарство: целительная сила природы</a> · <a href="essay-wood-clt.html">Дерево и массивные панели (CLT): материал, который растёт</a><b>Связано с</b><a href="#giperobekt">Гиперобъект</a> · <a href="#solastalgiya">Соластальгия</a> · <a href="#cirkadnye-ritmy">Циркадные ритмы</a> · <a href="#biomimikriya">Биомимикрия</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Архитектура" id="vernakulyarnaya-arhitektura">
       <div class="term-header">
         <div class="term-name">Вернакулярная архитектура</div>
@@ -200,6 +364,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">здания, построенные из местных материалов по местным традициям без профессиональных архитекторов. Воплощённое тысячелетнее знание о климате конкретного места.</p>
       <div class="term-source">Рудофски, «Architecture Without Architects», 1964</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-vernacular.html">Вернакулярная архитектура: дома, которые знали свой климат</a> · <a href="essay-design-climate.html">Проектирование под климат</a> · <a href="essay-passive-cooling.html">Пассивное охлаждение</a> · <a href="term-conviviality.html">Конвивиальность</a><b>Связано с</b><a href="#voploschennaya-energiya">Воплощённая энергия</a> · <a href="#degrowth">Degrowth / Декост</a> · <a href="#konvivialnost">Конвивиальность</a> · <a href="#radikalnaya-monopoliya">Радикальная монополия</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Психология" id="voploschennoe-poznanie">
       <div class="term-header">
         <div class="term-name">Воплощённое познание</div>
@@ -207,6 +372,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">embodied cognition — концепция о том, что мышление распределено между мозгом, телом и средой. Когнитивные процессы не локализованы только в черепе.</p>
       <div class="term-source">Варела, Томпсон, Рош, 1991</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Связано с</b><a href="#place-based-education">Place-based education</a> · <a href="#skrytyy-uchebnyy-plan">Скрытый учебный план</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Философия" id="konvivialnost">
       <div class="term-header">
         <div class="term-name">Конвивиальность</div>
@@ -214,6 +380,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">понятие Ивана Иллича: инструмент конвивиален, если расширяет способность человека действовать, а не требует, чтобы человек его обслуживал. Мера — сколько людей могут им пользоваться, ни у кого не спрашивая разрешения. Порог, за которым свойство теряется, Иллич не определил.</p>
       <div class="term-source">Иллич, «Tools for Conviviality», 1973 · <a href="term-conviviality.html">разбор понятия</a></div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="lab-illich-social.html">Иллич и разработчик соцсети</a> · <a href="essay-tech-history.html">Технология — наша вторая природа. И первая беда</a> · <a href="essay-compost-return.html">Стрелка назад. Почему возврат вещества — самая недостроенная часть любого цикла</a> · <a href="lab-illich-benyus.html">Иллич и Бенюс: кто может это вырастить</a><b>Связано с</b><a href="#radikalnaya-monopoliya">Радикальная монополия</a> · <a href="#biomimikriya">Биомимикрия</a> · <a href="#degrowth">Degrowth / Декост</a> · <a href="#vernakulyarnaya-arhitektura">Вернакулярная архитектура</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Технологии" id="radikalnaya-monopoliya">
       <div class="term-header">
         <div class="term-name">Радикальная монополия</div>
@@ -221,6 +388,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">у Иллича — положение, когда один способ удовлетворить потребность вытесняет все прочие и становится обязательным. Автомобиль не запрещает ходьбу; он перестраивает город так, что ходить нельзя. Монополия не на товар, а на способ.</p>
       <div class="term-source">Иллич, «Tools for Conviviality», 1973 · <a href="term-conviviality.html">разбор понятия</a></div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="lab-illich-social.html">Иллич и разработчик соцсети</a> · <a href="term-conviviality.html">Конвивиальность</a> · <a href="essay-right-to-repair.html">Право на ремонт: спор о том, кому принадлежит вещь после покупки</a> · <a href="lab-illich-benyus.html">Иллич и Бенюс: кто может это вырастить</a><b>Связано с</b><a href="#konvivialnost">Конвивиальность</a> · <a href="#degrowth">Degrowth / Декост</a> · <a href="#biomimikriya">Биомимикрия</a> · <a href="#vernakulyarnaya-arhitektura">Вернакулярная архитектура</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Психология" id="sdvig-bazovoy-linii">
       <div class="term-header">
         <div class="term-name">Сдвиг базовой линии</div>
@@ -228,6 +396,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">каждое поколение принимает за норму то состояние природы, которое застало в начале жизни. Постепенная утрата не регистрируется даже при непрерывном наблюдении, потому что точка отсчёта едет вместе с наблюдателем.</p>
       <div class="term-source">Полай, TREE, 1995 · <a href="term-shifting-baseline.html">разбор понятия</a></div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-zapovednik.html">Заповедник: единственная идея охраны природы, которая не про нас</a> · <a href="term-shifting-baseline.html">Сдвиг базовой линии</a> · <a href="essay-consciousness-evolution.html">Эволюция сознания — недостающее звено устойчивости</a> · <a href="essay-standard-cosmology.html">Стандартная космологическая модель</a><b>Связано с</b><a href="#giperobekt">Гиперобъект</a> · <a href="#biofiliya">Биофилия</a> · <a href="#solastalgiya">Соластальгия</a> · <a href="#topofiliya">Топофилия</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Философия" id="giperobekt">
       <div class="term-header">
         <div class="term-name">Гиперобъект</div>
@@ -235,6 +404,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">термин Тимоти Мортона: вещь, настолько масштабная в пространстве-времени, что невидима целиком. Климат, биосфера, пластиковое загрязнение — гиперобъекты. Обладают вязкостью, нелокальностью, межобъектностью.</p>
       <div class="term-source">Мортон, «Hyperobjects», 2013</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="lab-hyperobject-room.html">Гиперобъект в одной комнате</a> · <a href="term-hyperobject.html">Гиперобъект</a> · <a href="lab-heidegger-plastic.html">Алетейя пластика</a> · <a href="essay-consciousness-evolution.html">Эволюция сознания — недостающее звено устойчивости</a><b>Связано с</b><a href="#solastalgiya">Соластальгия</a> · <a href="#biofiliya">Биофилия</a> · <a href="#sdvig-bazovoy-linii">Сдвиг базовой линии</a> · <a href="#commons">Commons / Общее</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Экономика" id="degrowth">
       <div class="term-header">
         <div class="term-name">Degrowth / Декост</div>
@@ -242,6 +412,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">экономическая концепция Сержа Латуша: богатые страны должны не «озеленять рост», а снижать производство и потребление. Не нищета — иное измерение процветания.</p>
       <div class="term-source">Латуш, «Farewell to Growth», 2009</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="lab-degrowth-ecomodern.html">Спор о расцеплении, в котором обе стороны правы наполовину</a> · <a href="essay-doughnut.html">ВВП меряет скорость. Нам нужен прибор, который мерит направление</a> · <a href="lab-raworth-chinovnik.html">Раворт против экономического языка</a> · <a href="term-conviviality.html">Конвивиальность</a><b>Связано с</b><a href="#doughnut-economics">Doughnut Economics</a> · <a href="#planetarnye-granicy">Планетарные границы</a> · <a href="#commons">Commons / Общее</a> · <a href="#place-based-education">Place-based education</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Экономика" id="doughnut-economics">
       <div class="term-header">
         <div class="term-name">Doughnut Economics</div>
@@ -249,6 +420,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">«экономика пончика» Кейт Раворт: между социальным фундаментом (12 оснований) и экологическим потолком (9 планетарных границ) — безопасное пространство для человечества.</p>
       <div class="term-source">Раворт, «Doughnut Economics», 2017</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-doughnut.html">ВВП меряет скорость. Нам нужен прибор, который мерит направление</a> · <a href="essay-esg.html">ESG и устойчивое развитие: прибор или вывеска?</a> · <a href="essay-network-states.html">Сетевые государства: объединить людей не страхом</a> · <a href="lab-raworth-chinovnik.html">Раворт против экономического языка</a><b>Связано с</b><a href="#degrowth">Degrowth / Декост</a> · <a href="#commons">Commons / Общее</a> · <a href="#planetarnye-granicy">Планетарные границы</a> · <a href="#place-based-education">Place-based education</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Психология" id="decentralizovannyy-razum">
       <div class="term-header">
         <div class="term-name">Децентрализованный разум</div>
@@ -263,6 +435,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">совокупность всех воздействий на человека за жизнь — от воздуха и воды до еды, стресса и социального статуса. Вклад генов в здоровье — 10–30%, остальное — экспозом.</p>
       <div class="term-source">Уайлд, 2005</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-planetary-health.html">Здоровье человека — это здоровье планеты</a><b>Связано с</b><a href="#one-health">One Health</a> · <a href="#mikrobiom">Микробиом</a> · <a href="#planetarnye-granicy">Планетарные границы</a> · <a href="#cirkadnye-ritmy">Циркадные ритмы</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Экономика" id="ekosistemnye-uslugi">
       <div class="term-header">
         <div class="term-name">Экосистемные услуги</div>
@@ -270,6 +443,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">то, что природа делает бесплатно: опыление, очистка воды, регуляция климата, формирование почвы. Глобальная оценка (Костанза, 1997) — $33 трлн в год.</p>
       <div class="term-source">Костанза и др., Nature, 1997</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-sponge-city.html">Город, который пьёт дождь</a> · <a href="essay-zapovednik.html">Заповедник: единственная идея охраны природы, которая не про нас</a><b>Связано с</b><a href="#commons">Commons / Общее</a> · <a href="#degrowth">Degrowth / Декост</a> · <a href="#doughnut-economics">Doughnut Economics</a> · <a href="#pfas">PFAS / Вечные химикаты</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Психология" id="solastalgiya">
       <div class="term-header">
         <div class="term-name">Соластальгия</div>
@@ -277,6 +451,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">термин Гленна Альбрехта (2003): горе человека, чья родная местность меняется в его присутствии. Не ностальгия (уехал) — а страдание от потери места, в котором ещё живёшь.</p>
       <div class="term-source">Альбрехт, «Solastalgia», 2003</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-solastalgia.html">Соластальгия через одно место</a> · <a href="essay-eco-anxiety.html">Что происходит с нами, когда исчезает мир</a> · <a href="essay-climate-anxiety-symptom.html">Климатическая тревога — болезнь или здравомыслие?</a> · <a href="essay-kids-eco-anxiety.html">Экологическая тревога у детей: как с ней говорить</a><b>Связано с</b><a href="#giperobekt">Гиперобъект</a> · <a href="#biofiliya">Биофилия</a> · <a href="#topofiliya">Топофилия</a> · <a href="#cirkadnye-ritmy">Циркадные ритмы</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Здоровье" id="one-health">
       <div class="term-header">
         <div class="term-name">One Health</div>
@@ -284,6 +459,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">концепция: здоровье людей, животных и экосистем неразделимо. 75% новых инфекционных болезней человека — зоонозного происхождения. Манхэттенские принципы, 2004.</p>
       <div class="term-source">ВОЗ / OIE / FAO, 2004</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-planetary-health.html">Здоровье человека — это здоровье планеты</a><b>Связано с</b><a href="#mikrobiom">Микробиом</a> · <a href="#planetarnye-granicy">Планетарные границы</a> · <a href="#cirkadnye-ritmy">Циркадные ритмы</a> · <a href="#ekspozom">Экспозом</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Здоровье" id="cirkadnye-ritmy">
       <div class="term-header">
         <div class="term-name">Циркадные ритмы</div>
@@ -291,6 +467,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">около-суточные (от лат. «около суток») биологические ритмы. Молекулярный механизм — Нобелевская премия 2017 (Холл, Розбаш, Янг). Свет — главный синхронизатор.</p>
       <div class="term-source">Холл, Розбаш, Янг, Нобелевская премия 2017</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-morning-light.html">Утренний свет: десять минут</a> · <a href="essay-planetary-health.html">Здоровье человека — это здоровье планеты</a> · <a href="essay-eco-anxiety.html">Что происходит с нами, когда исчезает мир</a><b>Связано с</b><a href="#one-health">One Health</a> · <a href="#biofiliya">Биофилия</a> · <a href="#giperobekt">Гиперобъект</a> · <a href="#mikrobiom">Микробиом</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Экономика" id="planetarnye-granicy">
       <div class="term-header">
         <div class="term-name">Планетарные границы</div>
@@ -298,6 +475,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">9 биофизических систем Земли (Стоффен, Рокстрём, 2009), за пределами которых высок риск необратимых изменений: климат, биоразнообразие, океаны, азотный цикл и др.</p>
       <div class="term-source">Рокстрём и др., Nature, 2009</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-planetary-health.html">Здоровье человека — это здоровье планеты</a> · <a href="lab-raworth-chinovnik.html">Раворт против экономического языка</a> · <a href="essay-doughnut.html">ВВП меряет скорость. Нам нужен прибор, который мерит направление</a> · <a href="essay-nauchnaya-kartina-mira.html">Как менялась научная картина мира</a><b>Связано с</b><a href="#degrowth">Degrowth / Декост</a> · <a href="#doughnut-economics">Doughnut Economics</a> · <a href="#mikrobiom">Микробиом</a> · <a href="#one-health">One Health</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Стиль жизни" id="mottainai">
       <div class="term-header">
         <div class="term-name">Моттаинаи</div>
@@ -305,6 +483,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">яп. もったいない — сожаление о напрасной трате. Охватывает четыре R: Reduce, Reuse, Recycle, Repair. Вангари Маатаи попыталась сделать его глобальным экотермином.</p>
       <div class="term-source">Маатаи, 2005</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-slow-life.html">Медленнее — не значит ленивее</a><b>Связано с</b><a href="#slow-food">Slow Food</a> · <a href="#planetarnye-granicy">Планетарные границы</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Экономика" id="commons">
       <div class="term-header">
         <div class="term-name">Commons / Общее</div>
@@ -312,6 +491,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">ресурсы, управляемые коллективно сообществом (не рынком и не государством). Принципы устойчивости — Элинор Остром (Нобелевская 2009). Леса, рыболовства, пастбища.</p>
       <div class="term-source">Остром, «Governing the Commons», 1990</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-commons.html">Что не помещается между государством и рынком</a> · <a href="essay-community-power.html">Никто не спасает планету в одиночку</a> · <a href="term-commons.html">Общее как институт</a> · <a href="essay-network-states.html">Сетевые государства: объединить людей не страхом</a><b>Связано с</b><a href="#doughnut-economics">Doughnut Economics</a> · <a href="#degrowth">Degrowth / Декост</a> · <a href="#place-based-education">Place-based education</a> · <a href="#giperobekt">Гиперобъект</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Образование" id="place-based-education">
       <div class="term-header">
         <div class="term-name">Place-based education</div>
@@ -319,6 +499,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">образование, укоренённое в конкретном месте: дети изучают ту реку, тот лес, те здания, которые рядом. Мы не защищаем то, что не знаем (Орр).</p>
       <div class="term-source">Орр, «Earth in Mind», 1994</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-place-based.html">Шесть вопросов Гэри Снайдера. Почему место — главный учебник экологии</a><b>Связано с</b><a href="#commons">Commons / Общее</a> · <a href="#giperobekt">Гиперобъект</a> · <a href="#skrytyy-uchebnyy-plan">Скрытый учебный план</a> · <a href="#degrowth">Degrowth / Декост</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Образование" id="skrytyy-uchebnyy-plan">
       <div class="term-header">
         <div class="term-name">Скрытый учебный план</div>
@@ -326,6 +507,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">hidden curriculum — то, чему школа учит помимо того, что декларирует. Сегрегация знания на предметы, конкуренция вместо сотрудничества, тело как помеха.</p>
       <div class="term-source">Илич, «Deschooling Society», 1971</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-crisis-of-education.html">Экологический кризис — это кризис образования (Дэвид Орр)</a> · <a href="essay-place-based.html">Шесть вопросов Гэри Снайдера. Почему место — главный учебник экологии</a><b>Связано с</b><a href="#place-based-education">Place-based education</a> · <a href="#commons">Commons / Общее</a> · <a href="#voploschennoe-poznanie">Воплощённое познание</a> · <a href="#giperobekt">Гиперобъект</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Стиль жизни" id="slow-food">
       <div class="term-header">
         <div class="term-name">Slow Food</div>
@@ -333,6 +515,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">движение, основанное Карло Петрини в 1989: защита локальных продовольственных традиций, биоразнообразия культур, культуры совместной еды. 150+ стран.</p>
       <div class="term-source">Петрини, 1989</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-slow-life.html">Медленнее — не значит ленивее</a> · <a href="essay-slow-travel.html">Тридцать дней в одном месте. Что видит путешественник, которого нет на фото</a> · <a href="essay-bread.html">Хлеб — и почему это меняет восприятие еды</a><b>Связано с</b><a href="#mottainai">Моттаинаи</a> · <a href="#planetarnye-granicy">Планетарные границы</a> · <a href="#flaygskam">Флайгскам</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Питание" id="regenerativnoe-selskoe-hozyaystvo">
       <div class="term-header">
         <div class="term-name">Регенеративное сельское хозяйство</div>
@@ -340,6 +523,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">земледелие, которое восстанавливает почву, а не истощает. Органическое вещество, биоразнообразие, покровные культуры. Потенциально углерод-отрицательное.</p>
       <div class="term-source">Родейл Институт, с 1940-х</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Связано с</b><a href="#mikrobiom">Микробиом</a> · <a href="#pfas">PFAS / Вечные химикаты</a> · <a href="#dekarbonizaciya">Декарбонизация</a> · <a href="#planetarnye-granicy">Планетарные границы</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Питание" id="ultraobrabotannye-produkty">
       <div class="term-header">
         <div class="term-name">Ультраобработанные продукты</div>
@@ -347,6 +531,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">NOVA-классификация Монтейро (2009): четвёртая группа — продукты, в которых исходный ингредиент неузнаваем. 50–60% калорий среднего жителя богатых стран.</p>
       <div class="term-source">Монтейро и др., NOVA, 2009</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-planetary-health.html">Здоровье человека — это здоровье планеты</a><b>Связано с</b><a href="#mikrobiom">Микробиом</a> · <a href="#one-health">One Health</a> · <a href="#planetarnye-granicy">Планетарные границы</a> · <a href="#regenerativnoe-selskoe-hozyaystvo">Регенеративное сельское хозяйство</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" id="pfas" data-section="Здоровье"><span id="PFAS" style="position:absolute;"></span>
       <div class="term-header">
         <div class="term-name">PFAS / Вечные химикаты</div>
@@ -354,6 +539,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">per- and polyfluoroalkyl substances — группа из ~4700 синтетических веществ. Не разлагаются в природе, накапливаются в организме. Присутствуют в водоотталкивающих пропитках.</p>
       <div class="term-source">EPA, EFSA, 2019–2022</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="lab-jacket-biography.html">Биография одной куртки</a><b>Связано с</b><a href="#mikrobiom">Микробиом</a> · <a href="#planetarnye-granicy">Планетарные границы</a> · <a href="#regenerativnoe-selskoe-hozyaystvo">Регенеративное сельское хозяйство</a> · <a href="#ekosistemnye-uslugi">Экосистемные услуги</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Психология" id="flaygskam">
       <div class="term-header">
         <div class="term-name">Флайгскам</div>
@@ -361,6 +547,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">швед. flygskam — «стыд за полёт». Феномен, ставший заметным в Швеции после 2018 (Грета Тунберг). Критика: привилегия богатых стран, 80% людей никогда не летали.</p>
       <div class="term-source">Швеция, 2018</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-slow-travel.html">Тридцать дней в одном месте. Что видит путешественник, которого нет на фото</a><b>Связано с</b><a href="#slow-food">Slow Food</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Технологии" id="biomimikriya">
       <div class="term-header">
         <div class="term-name">Биомимикрия</div>
@@ -368,6 +555,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">дизайн, вдохновлённый природными решениями. Структура паутины → сверхпрочные материалы. Лотос → самоочищающиеся поверхности. Термитники → здания без кондиционеров.</p>
       <div class="term-source">Бенюс, «Biomimicry», 1997</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="lab-benyus-engineer.html">Бенюс и инженер нефтегазовой компании</a> · <a href="essay-biomimicry.html">Биомимикрия: как природа решает задачи, которые мы только поставили</a> · <a href="essay-tech-history.html">Технология — наша вторая природа. И первая беда</a> · <a href="lab-illich-benyus.html">Иллич и Бенюс: кто может это вырастить</a><b>Связано с</b><a href="#konvivialnost">Конвивиальность</a> · <a href="#biofiliya">Биофилия</a> · <a href="#giperobekt">Гиперобъект</a> · <a href="#planetarnye-granicy">Планетарные границы</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Архитектура" id="voploschennaya-energiya">
       <div class="term-header">
         <div class="term-name">Воплощённая энергия</div>
@@ -375,6 +563,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">embodied energy — энергия, затраченная на производство строительного материала. Часто игнорируется в «зелёных» сертификациях, сосредоточенных на эксплуатационных расходах.</p>
       <div class="term-source">Сейнфорд, Building Research, 2011</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-building-technologies.html">Из чего и как строить: технологии, материалы и типы дома</a> · <a href="number-embodied.html">Воплощённая энергия дома: число, которое всё меняет местами</a> · <a href="essay-clay-earth.html">Глина и земля как строительный материал</a> · <a href="essay-earthbag.html">Earthbag: дом из мешков с землёй</a><b>Связано с</b><a href="#vernakulyarnaya-arhitektura">Вернакулярная архитектура</a> · <a href="#biofiliya">Биофилия</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Психология" id="topofiliya">
       <div class="term-header">
         <div class="term-name">Топофилия</div>
@@ -382,6 +571,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">topophilia — любовь к месту. Термин Тюань (1974). Основа экологической идентичности: человек, укоренённый в месте, иначе относится к нему, чем транзитный потребитель.</p>
       <div class="term-source">Тюань, «Topophilia», 1974</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-place-based.html">Шесть вопросов Гэри Снайдера. Почему место — главный учебник экологии</a> · <a href="essay-solastalgia.html">Соластальгия через одно место</a><b>Связано с</b><a href="#solastalgiya">Соластальгия</a> · <a href="#giperobekt">Гиперобъект</a> · <a href="#commons">Commons / Общее</a> · <a href="#place-based-education">Place-based education</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Здоровье" id="mikrobiom">
       <div class="term-header">
         <div class="term-name">Микробиом</div>
@@ -389,6 +579,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">сообщество микроорганизмов в теле человека (~38 трлн бактерий). Формируется средой жизни, едой, почвой. Связывает здоровье кишечника с экологией почвы.</p>
       <div class="term-source">НИЗ США, Human Microbiome Project, 2007</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-planetary-health.html">Здоровье человека — это здоровье планеты</a> · <a href="essay-kropotkin.html">Кропоткин в Сибири. Что он искал и чего не нашёл</a><b>Связано с</b><a href="#planetarnye-granicy">Планетарные границы</a> · <a href="#regenerativnoe-selskoe-hozyaystvo">Регенеративное сельское хозяйство</a> · <a href="#one-health">One Health</a> · <a href="#ultraobrabotannye-produkty">Ультраобработанные продукты</a></div><!-- /ECO:MANAGED:termrel -->
     </div><div class="term-card" data-section="Экономика" id="dekarbonizaciya">
       <div class="term-header">
         <div class="term-name">Декарбонизация</div>
@@ -396,6 +587,7 @@ body{background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font
       </div>
       <p class="term-def">процесс снижения углеродоёмкости экономики. Decoupling — отвязывание роста ВВП от роста выбросов. Исторически не подтверждается в абсолютных значениях.</p>
       <div class="term-source">МЭА, IPCC, с 2000-х</div>
+      <!-- ECO:MANAGED:termrel --><div class="term-rel"><b>Где на сайте</b><a href="essay-eco-technologies.html">Экотехнологии: размер единицы предсказывает больше, чем идея</a> · <a href="lab-degrowth-ecomodern.html">Спор о расцеплении, в котором обе стороны правы наполовину</a> · <a href="revision-nuclear.html">Углеродная цена антиядерного движения</a><b>Связано с</b><a href="#degrowth">Degrowth / Декост</a> · <a href="#mikrobiom">Микробиом</a> · <a href="#regenerativnoe-selskoe-hozyaystvo">Регенеративное сельское хозяйство</a></div><!-- /ECO:MANAGED:termrel -->
     </div>
 </div>
 <script>
@@ -447,14 +639,14 @@ btns.forEach(btn => {
         <div class="gf-col-title">Навигация</div>
         <nav class="gf-nav-links">
           <a href="index.html" class="gf-nav-link">Главная</a>
-          <a href="map.html" class="gf-nav-link">Карта связей</a>
           <a href="paths.html" class="gf-nav-link">Тропы чтения</a>
+          <a href="calc.html" class="gf-nav-link">Калькуляторы</a>
+          <a href="bibliography.html" class="gf-nav-link">Библиография</a>
           <a href="tree.html" class="gf-nav-link">Дерево материалов</a>
-          <a href="revisions.html" class="gf-nav-link">Что не подтвердилось</a>
           <a href="thinkers.html" class="gf-nav-link">Указатель имён</a>
           <a href="search.html" class="gf-nav-link">Поиск</a>
           <a href="method.html" class="gf-nav-link">Как устроены материалы</a>
-            <a href="about.html" class="gf-nav-link">О проекте</a>
+          <a href="about.html" class="gf-nav-link">О проекте</a>
           <a href="glossary.html" class="gf-nav-link">Глоссарий</a>
         </nav>
       </div>
@@ -469,32 +661,10 @@ btns.forEach(btn => {
   </div>
 </footer>
 <!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
 
 
 <!-- ECO:MANAGED:js -->
-<script src="assets/global.js" defer></script>
+<script src="assets/global.js?v=d02edb25" defer></script>
 <!-- /ECO:MANAGED:js -->
 </body>
 </html>

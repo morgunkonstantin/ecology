@@ -18,7 +18,7 @@ import re
 from datetime import datetime, timezone
 from email.utils import format_datetime
 
-SITE = "https://morgunkonstantin.github.io/ecology"
+SITE = "https://morgunkonstantin.github.io/ecology-v2"
 TITLE = "ЭкоСознание"
 SUBTITLE = "Экология как способ смотреть на реальность"
 
@@ -46,9 +46,13 @@ for m in re.finditer(r'<a href="([a-z0-9-]+\.html)" class="fc', home):
 
 articles = [f for f in order if f in META and indexable(f)]
 # всё остальное, чего в блоке «свежее» не оказалось
-for f in sorted(META):
-    if META[f].get("kind") == "article" and indexable(f) and f not in articles:
-        articles.append(f)
+rest = [f for f in sorted(META)
+        if META[f].get("kind") == "article" and indexable(f) and f not in articles]
+# материалы новее всего блока «свежее» (его ещё не обновили) — в начало, по дате
+top = max((META[f].get("date") or "" for f in articles), default="")
+newer = sorted((f for f in rest if (META[f].get("date") or "") > top),
+               key=lambda f: META[f]["date"], reverse=True)
+articles = newer + articles + [f for f in rest if f not in newer]
 
 
 # ── RSS ──────────────────────────────────────────────────────────────
@@ -67,7 +71,8 @@ for i, f in enumerate(articles):
     kind = ("Лаборатория" if f.startswith("lab-") else
             "Ревизия" if f.startswith("revision-") else
             "Биография вещи" if f.startswith("thing-") else
-            "Одно число" if f.startswith("number-") else "Эссе")
+            "Одно число" if f.startswith("number-") else
+            "Интерактивная карта" if f.startswith("map-") else "Эссе")
     pd = pubdate(f, i)
     items.append(
         "  <item>\n"

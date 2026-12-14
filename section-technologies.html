@@ -4,7 +4,7 @@
 <script>document.documentElement.classList.replace('no-js','js');</script>
 <meta charset="UTF-8">
   <meta name="description" content="Биомимикрия, регенеративные технологии, цикличность как принцип проектирования систем.">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="noindex, nofollow">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Технологии — ЭкоСознание">
   <meta property="og:description" content="Биомимикрия, регенеративные технологии, цикличность как принцип проектирования систем.">
@@ -16,7 +16,7 @@
 <title>Технологии — ЭкоСознание</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/base.css">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -78,7 +78,7 @@ h2 em { font-style: italic; color: var(--moss); }
 .source-block { border: 1px solid rgba(74,124,89,0.25); padding: 2rem 2rem 2rem 2.5rem; position: relative; background: rgba(168,197,160,0.06); margin: 2.5rem 0; }
 .source-block::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--fern); }
 .source-block-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--fern); margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem; }
-.source-block-label::after { content: '↗'; }
+.source-block-label::after { content: none; }
 .source-block h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 400; color: var(--ink); margin-bottom: 0.6rem; }
 .source-block p { font-size: 0.85rem; line-height: 1.75; color: var(--ink-light); margin-bottom: 1rem; }
 .source-block-links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
@@ -107,6 +107,13 @@ h2 em { font-style: italic; color: var(--moss); }
 .featured-article p { font-size: 0.88rem; line-height: 1.8; color: rgba(211,230,208,0.7); }
 .featured-btn { background: transparent; color: var(--fern); border: 1px solid rgba(110,168,126,0.4); padding: 0.8rem 1.6rem; cursor: pointer; font-family: 'Jost', sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; text-decoration: none; display: inline-block; transition: background 0.25s, color 0.25s; }
 .featured-btn:hover { background: var(--fern); color: var(--ink); }
+/* плашки-анонсы статей (были без стилей) */
+.featured-strip { background: var(--ink); padding: 3rem 3.5rem; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; margin-top: 3rem; }
+.featured-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); margin-bottom: 1rem; }
+.featured-strip h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; font-style: italic; color: var(--cream); margin-bottom: 0.8rem; line-height: 1.2; }
+.featured-strip p { font-size: 0.87rem; line-height: 1.8; color: rgba(211,230,208,0.68); }
+.featured-strip .featured-btn { background: transparent; color: var(--fern); border: 1px solid rgba(110,168,126,0.4); padding: 0.8rem 1.6rem; text-decoration: none; font-family: 'Jost', sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; display: inline-block; transition: background 0.25s, color 0.25s; }
+.featured-btn:hover { background: var(--fern); color: var(--ink); }
 .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.65s ease, transform 0.65s ease; }
 .reveal.visible { opacity: 1; transform: none; }
 .reveal-delay-1 { transition-delay: 0.1s; }
@@ -131,52 +138,91 @@ h2 em { font-style: italic; color: var(--moss); }
 @media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
 </style>
 
+<!-- ECO:MANAGED:techstyle -->
 <style>
-/* ECO:MANAGED — блок материалов раздела */
-.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
-.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;
-  color:var(--moss);margin-bottom:.8rem;}
-.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300;
-  margin-bottom:2rem;}
-.sec-mat h2 em{font-style:italic;color:var(--moss);}
-.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
-  gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
-.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none;
-  color:inherit;display:block;transition:background .2s;}
-.sec-mat-card:hover{background:var(--warm);}
-.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--clay-text);margin-bottom:.6rem;}
-.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3;
-  color:var(--ink);margin-bottom:.5rem;}
-.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
-@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+.th-filter{position:sticky;top:63px;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;
+  padding:.9rem 4rem;background:var(--paper);border-bottom:1px solid rgba(74,124,89,.15);}
+.no-js .th-filter{display:none;}
+.th-filter-l{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-text,#586a54);margin-right:.4rem;}
+.th-fb{font:inherit;font-size:.78rem;letter-spacing:.04em;color:var(--ink-light);background:transparent;
+  border:1px solid rgba(74,124,89,.3);border-radius:2rem;padding:.35rem .95rem;cursor:pointer;transition:background .2s,color .2s;}
+.th-fb:hover{border-color:var(--moss);}
+.th-fb[aria-pressed="true"]{background:var(--moss);border-color:var(--moss);color:#fff;}
+.th-fb .th-n{opacity:.7;margin-left:.3rem;font-size:.72rem;}
+.th-filter-note{flex-basis:100%;font-size:.78rem;color:var(--ink-light);margin-top:.2rem;}
+.th-filter-note:empty{display:none;}
+.th-intro{padding:4.5rem 4rem 1rem;max-width:880px;}
+.th-intro p{font-size:1rem;line-height:1.85;color:var(--ink-light);margin-bottom:1rem;}
+.th-scale-legend{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);
+  border:1px solid rgba(74,124,89,.15);margin:2rem 0 0;}
+.th-scale-legend div{background:var(--paper);padding:1rem 1.1rem;font-size:.8rem;line-height:1.55;color:var(--ink-light);}
+.th-scale-legend b{display:block;font-weight:500;color:var(--ink);margin-bottom:.25rem;font-size:.85rem;}
+.th-dir{padding:4.5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);scroll-margin-top:130px;}
+.th-dir:nth-of-type(even){background:var(--cream);}
+.th-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:3rem;align-items:end;margin-bottom:2.2rem;}
+.th-head h2{margin-bottom:0;}
+.th-lead{font-size:.95rem;line-height:1.85;color:var(--ink-light);}
+.th-lead a{color:var(--moss);}
+.th-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1px;
+  background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.th-card{background:var(--paper);padding:1.3rem 1.4rem 1.2rem;text-decoration:none;color:inherit;
+  display:flex;flex-direction:column;transition:background .2s;}
+a.th-card:hover{background:var(--warm);}
+.th-kind{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--clay-text,#855c36);margin-bottom:.55rem;}
+.th-from{letter-spacing:.06em;text-transform:none;color:var(--sage-text,#586a54);}
+.th-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;line-height:1.28;color:var(--ink);margin-bottom:.45rem;}
+.th-desc{font-size:.8rem;line-height:1.62;color:var(--ink-light);margin-bottom:.8rem;}
+.th-sc{margin-top:auto;display:flex;flex-wrap:wrap;gap:.3rem;}
+.th-sc span{font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--moss);
+  border:1px solid rgba(74,124,89,.28);border-radius:1rem;padding:.12rem .55rem;}
+.th-soon{background:transparent;border:1px dashed rgba(74,124,89,.35);margin:-1px;}
+.th-dir:nth-of-type(even) .th-soon{background:var(--cream);}
+.th-dir:nth-of-type(odd) .th-soon{background:var(--paper);}
+.th-soon .th-kind{color:var(--sage-text,#586a54);}
+.th-soon .th-name{color:var(--ink-light);font-style:italic;}
+.th-empty{font-size:.85rem;color:var(--ink-light);padding:1.2rem 0 0;}
+.th-card.th-off{display:none;}
+.th-paradox{background:var(--ink);padding:2.6rem 3rem;margin-top:2.5rem;}
+.th-paradox-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.th-paradox h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;color:var(--cream);margin-bottom:.9rem;}
+.th-paradox p{font-size:.88rem;line-height:1.8;color:rgba(211,230,208,.75);max-width:820px;}
+@media(max-width:900px){.th-head{grid-template-columns:1fr;gap:1rem;}.th-scale-legend{grid-template-columns:1fr 1fr;}}
+@media(max-width:720px){.th-filter{padding:.7rem 1.5rem;gap:.4rem;}.th-intro{padding:3rem 1.5rem .5rem;}
+  .th-dir{padding:3rem 1.5rem;}.th-paradox{padding:1.8rem 1.5rem;}
+  .th-fb{padding:.3rem .75rem;font-size:.74rem;}}
 </style>
+<!-- /ECO:MANAGED:techstyle -->
 <!-- ECO:MANAGED:head -->
-  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology/section-technologies.html">
-  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology/section-technologies.html">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/section-technologies.html">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/section-technologies.html">
   <meta property="og:site_name" content="ЭкоСознание">
-  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology/assets/img/technologies-og.jpg">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/technologies-og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Четверо обслуживают местную энергосеть: моют солнечные панели, проверяют шкаф с аккумуляторами; на холмах ветряки и дома с панелями на крышах.">
-  <meta name="twitter:image" content="https://morgunkonstantin.github.io/ecology/assets/img/technologies-og.jpg">
+  <meta name="twitter:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/technologies-og.jpg">
   <meta name="theme-color" content="#faf6ef">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="ЭкоСознание — RSS" href="feed.xml">
-  <link rel="stylesheet" href="assets/site.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Технологии","headline":"Технологии","description":"Биомимикрия, регенеративные технологии, цикличность как принцип проектирования систем.","inLanguage":"ru-RU","url":"https://morgunkonstantin.github.io/ecology/section-technologies.html","isPartOf":{"@type":"WebSite","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology/"},"publisher":{"@type":"Organization","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology/"},"image":"https://morgunkonstantin.github.io/ecology/assets/img/technologies-og.jpg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://morgunkonstantin.github.io/ecology/"},{"@type":"ListItem","position":2,"name":"Технологии","item":"https://morgunkonstantin.github.io/ecology/section-technologies.html"}]}</script>
+  <link rel="stylesheet" href="assets/site.css?v=0c4f1a17">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Технологии","headline":"Технологии","description":"Биомимикрия, регенеративные технологии, цикличность как принцип проектирования систем.","inLanguage":"ru-RU","url":"https://morgunkonstantin.github.io/ecology-v2/section-technologies.html","isPartOf":{"@type":"WebSite","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology-v2/"},"publisher":{"@type":"Organization","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology-v2/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/technologies-og.jpg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://morgunkonstantin.github.io/ecology-v2/"},{"@type":"ListItem","position":2,"name":"Технологии","item":"https://morgunkonstantin.github.io/ecology-v2/section-technologies.html"}]}</script>
 <!-- /ECO:MANAGED:head -->
 </head>
 <body>
+<!-- ECO:STAGING -->
+<div class="eco-staging" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#7a4f2e;color:#fff;font:400 13px/1.4 'Jost',sans-serif;padding:6px 16px;text-align:center;letter-spacing:.02em;">Тестовая версия сайта · <a href="https://morgunkonstantin.github.io/ecology-v2/section-technologies.html" style="color:#fff;text-decoration:underline;">открыть эту страницу на основном сайте</a></div>
+<style>body{padding-bottom:32px;}@media print{.eco-staging{display:none!important;}}</style>
+<!-- /ECO:STAGING -->
 <a class="skip-link" href="#content">Перейти к содержанию</a>
 
 <!-- ECO:MANAGED:nav -->
-<div class="g-nav-wrap" id="gNavWrap">
-  <div class="g-nav">
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Основное меню">
     <a href="index.html" class="g-logo">
       <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
       <span class="g-logo-text">Эко<em>Сознание</em></span>
@@ -204,6 +250,10 @@ h2 em { font-style: italic; color: var(--moss); }
       </li>
       <li><a href="about.html">О проекте</a></li>
     </ul>
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
     <button class="g-burger" id="gBurger" aria-label="Меню">
       <span></span><span></span><span></span>
     </button>
@@ -244,28 +294,6 @@ h2 em { font-style: italic; color: var(--moss); }
   </div>
 </div>
 <!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
 <main id="content" tabindex="-1">
 <!-- ECO:MANAGED:breadcrumb -->
 <nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a> <span class="bc-sep">→</span> <span class="bc-current">Технологии</span></nav>
@@ -283,467 +311,647 @@ h2 em { font-style: italic; color: var(--moss); }
     <div class="hero-tag">Раздел · Технологии</div>
     <h1>Когда технология<br><em>думает как природа</em></h1>
     <p class="hero-lead">
-      Технология становится по-настоящему экологичной, когда она работает как природная система — использует местные ресурсы, производит минимум отходов и встраивается в природные циклы, а не разрывает их. Мы движемся от биомимикрии к устройству вашего дома.
+      Технология становится по-настоящему экологичной, когда работает как природная система: использует местные ресурсы, почти не оставляет отходов и встраивается в природные циклы, а не разрывает их. Раздел охватывает весь спектр — энергию, материалы, воду, еду, транспорт, цифровой мир и климатические технологии — в масштабе дома, города, страны и планеты.
     </p>
   </div>
   <div class="hero-meta">
     <div class="meta-item">
-      <div class="meta-label">Тема номера</div>
-      <div class="meta-value">Воплощённая энергия материалов</div>
+      <div class="meta-label">Направления</div>
+      <div class="meta-value">Энергия · Материалы и вещи · Вода · Еда и земля · Транспорт и город · Цифровые технологии и ИИ · Климатические технологии</div>
     </div>
     <div class="meta-item">
-      <div class="meta-label">Внешний ресурс</div>
+      <div class="meta-label">Масштаб</div>
+      <div class="meta-value">Дом · Город · Страна · Планета — выберите над списком материалов</div>
+    </div>
+    <div class="meta-item">
+      <div class="meta-label">Цикл статей</div>
       <div class="meta-value">
-        <a href="https://www.yourhome.gov.au" target="_blank">yourhome.gov.au ↗</a><br>
-        Австралийское гос. руководство по устойчивому жилью
+        <a href="essay-design-climate.html">«Дом по климату»</a><br>
+        Десять статей об устойчивом жилье для российского климата
       </div>
-    </div>
-    <div class="meta-item">
-      <div class="meta-label">Рубрики</div>
-      <div class="meta-value">Биомимикрия · Разбор дома · Воплощённая жизнь · Парадокс · Климат и дом</div>
     </div>
   </div>
 </section>
 
-<!-- TOC -->
+<!-- ECO:MANAGED:techhub -->
 <div class="toc-bar">
-  <a href="#biomimicry" class="active">Биомимикрия</a>
-  <a href="#passive">Пассивный дом</a>
+  <a href="#lens">Как думать</a>
   <a href="#energy">Энергия</a>
-  <a href="#materials">Материалы</a>
+  <a href="#materials">Материалы и вещи</a>
   <a href="#water">Вода</a>
-  <a href="#paradox">Парадоксы</a>
-  <a href="#rubrics">Рубрики</a>
+  <a href="#food">Еда и земля</a>
+  <a href="#transport">Транспорт и город</a>
+  <a href="#digital">Цифровые технологии и ИИ</a>
+  <a href="#climate">Климатические технологии</a>
+  <a href="#home">Технологии дома</a>
 </div>
 
-<!-- 1. BIOMIMICRY -->
-<section class="content-section" id="biomimicry">
-  <div class="section-label">
-    <span class="section-label-num">01</span>
-    <span class="section-label-line"></span>
-    <span class="section-label-tag">Биомимикрия</span>
-  </div>
-  <div class="article-layout reveal">
-    <div class="article-body">
-      <h2>Природа — лучший<br><em>инженер</em></h2>
-      <p>3,8 миллиарда лет эволюции — это крупнейшая исследовательская программа в истории Земли. <a href="glossary.html#biomimikriya" class="gterm" title="Биомимикрия">Биомимикрия</a> — дисциплина, изучающая природные решения инженерных задач и воспроизводящая их принципы в технологиях.</p>
-      <p>Вентиляционные башни термитников поддерживают постоянную температуру без кондиционеров. Паутина прочнее стали при том же весе. Структура листа лотоса самоочищается водой. Кожа акулы снижает турбулентность. Каждый из этих принципов нашёл применение в архитектуре, материаловедении и инженерии.</p>
-      <div class="pull-quote">
-        <p>«Экология — это изучение взаимосвязей. Биомимикрия — это их воспроизведение»</p>
-      </div>
-      <p>Ключевой вопрос раздела: какие технологии работают <em>вместе</em> с природными системами, а какие — против них? Это не просто эффективность. Это совместимость.</p>
-    </div>
-    <div class="article-visual">
-      <div class="topics-list reveal reveal-delay-1">
-        <div class="topic-item">
-          <span class="topic-num">001</span>
-          <span class="topic-name">Вентиляция термитников и пассивное охлаждение зданий</span>
-          <span class="topic-tag">Архитектура</span>
-        </div>
-        <div class="topic-item">
-          <span class="topic-num">002</span>
-          <span class="topic-name">Паутина: нить прочнее кевлара</span>
-          <span class="topic-tag">Материалы</span>
-        </div>
-        <div class="topic-item">
-          <span class="topic-num">003</span>
-          <span class="topic-name">Эффект лотоса в самоочищающихся покрытиях</span>
-          <span class="topic-tag">Поверхности</span>
-        </div>
-        <div class="topic-item">
-          <span class="topic-num">004</span>
-          <span class="topic-name">Скелет морского ежа и сотовые структуры</span>
-          <span class="topic-tag">Конструкции</span>
-        </div>
-        <div class="topic-item">
-          <span class="topic-num">005</span>
-          <span class="topic-name">Фотосинтез как модель для солнечных панелей</span>
-          <span class="topic-tag">Энергетика</span>
-        </div>
-        <div class="topic-item">
-          <span class="topic-num">006</span>
-          <span class="topic-name">Кожа акулы и снижение сопротивления воды</span>
-          <span class="topic-tag">Гидродинамика</span>
-        </div>
-      </div>
-    </div>
+<div class="th-filter" role="group" aria-label="Фильтр по масштабу">
+  <span class="th-filter-l">Масштаб</span>
+  <button type="button" class="th-fb" data-scale="all" aria-pressed="true">Все<span class="th-n">49</span></button>
+  <button type="button" class="th-fb" data-scale="home" aria-pressed="false">Дом<span class="th-n">23</span></button>
+  <button type="button" class="th-fb" data-scale="city" aria-pressed="false">Город<span class="th-n">12</span></button>
+  <button type="button" class="th-fb" data-scale="country" aria-pressed="false">Страна<span class="th-n">12</span></button>
+  <button type="button" class="th-fb" data-scale="planet" aria-pressed="false">Планета<span class="th-n">15</span></button>
+  <p class="th-filter-note" aria-live="polite"></p>
+</div>
+
+<section class="th-intro">
+  <p>Технологии — это не только гаджеты и солнечные панели. Это всё, чем общество добывает энергию, превращает сырьё в вещи, получает воду и еду, перемещается и обменивается знанием. Раздел устроен по этим системам: семь направлений, перед ними — как вообще оценивать технологию, после — практический блок про дом.</p>
+  <p>У каждого материала есть метка масштаба: одна и та же технология выглядит по-разному на крыше дома и в энергосистеме страны. Пунктиром отмечены темы, которые готовятся.</p>
+  <div class="th-scale-legend">
+    <div><b>Дом</b>Квартира, дом, участок: что можно сделать своими руками.</div>
+    <div><b>Город</b>Улицы, кварталы, общины, муниципальные системы.</div>
+    <div><b>Страна</b>Энергосистема, промышленность, законы и рынки.</div>
+    <div><b>Планета</b>Глобальные цепочки, климат и ресурсы Земли.</div>
   </div>
 </section>
 
-<!-- 2. PASSIVE HOUSE -->
-<section class="content-section" id="passive">
-  <div class="section-label">
-    <span class="section-label-num">02</span>
-    <span class="section-label-line"></span>
-    <span class="section-label-tag">Пассивный дом</span>
+<section class="th-dir" id="lens">
+  <div class="section-label"><span class="section-label-num">00</span><span class="section-label-line"></span><span class="section-label-tag">Как думать о технологиях</span></div>
+  <div class="th-head">
+    <h2>Как думать<br><em>о технологиях</em></h2>
+    <p class="th-lead">Прежде чем спрашивать, «зелёная» ли технология, стоит спросить другое: в каком масштабе она работает, что с ней происходит за весь срок жизни и не съест ли выигрыш рост потребления. Здесь — история, философия и инструменты оценки, которые пригодятся в любом направлении ниже.</p>
   </div>
-  <div class="article-layout reveal">
-    <div class="article-body">
-      <h2>Технология<br>без машины</h2>
-      <p>Пассивный дом — это технологическая позиция: вместо того чтобы бороться с климатом при помощи оборудования, дом использует климат как ресурс. Правильная ориентация, тепловая масса, утепление, затенение, остекление — всё это работает без единого кВт дополнительной энергии.</p>
-      <p>Это и есть <a href="glossary.html#biomimikriya" class="gterm" title="Биомимикрия">биомимикрия</a> в архитектуре: дом ведёт себя как организм — накапливает тепло, дышит, реагирует на сезон.</p>
-
-      <div class="source-block">
-        <div class="source-block-label">Ресурс · yourhome.gov.au</div>
-        <h3>Проектирование под климат</h3>
-        <p>Австралийское руководство Your Home подробно описывает принципы климатически грамотного проектирования: как ориентация, тепловая масса, утепление и остекление позволяют снизить зависимость от механического отопления и охлаждения. Отдельный раздел посвящён тому, как проектировать с учётом климата через 10, 20 и 50 лет.</p>
-        <div class="source-block-links">
-          <a href="https://www.yourhome.gov.au/passive-design/design-climate" target="_blank" class="source-link">Проектирование под климат</a>
-          <a href="https://www.yourhome.gov.au/passive-design" target="_blank" class="source-link">Пассивный дизайн</a>
-          <a href="https://www.yourhome.gov.au/passive-design/passive-heating" target="_blank" class="source-link">Пассивное отопление</a>
-          <a href="https://www.yourhome.gov.au/passive-design/passive-cooling" target="_blank" class="source-link">Пассивное охлаждение</a>
-        </div>
-      </div>
+  <div class="th-grid">
+    <a class="th-card" href="essay-tech-history.html" data-scale="planet">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Технология — наша вторая природа. И первая беда</div>
+      <div class="th-desc">История технологии и её экологический след — от огня до искусственного интеллекта. Мамфорд, Хабер-Бош, Великое ускорение,…</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="essay-eco-technologies.html" data-scale="city country">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Экотехнологии: размер единицы предсказывает больше, чем идея</div>
+      <div class="th-desc">Почему одни «зелёные» технологии дешевеют, а другие нет. Гранулярность по Уилсону и Грублеру, разделение обучения от…</div>
+      <div class="th-sc"><span>Город</span><span>Страна</span></div>
+    </a>
+    <a class="th-card" href="essay-biomimicry.html" data-scale="home city">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Биомимикрия: как природа решает задачи, которые мы только поставили</div>
+      <div class="th-desc">Три уровня подражания по Дженин Бенюс, ревизия канонических примеров — что подтвердилось, а что нет, — и структурное…</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span></div>
+    </a>
+    <a class="th-card" href="lab-benyus-engineer.html" data-scale="country">
+      <div class="th-kind">Лаборатория №08</div>
+      <div class="th-name">Бенюс и инженер нефтегазовой компании</div>
+      <div class="th-desc">Дженин Бенюс и инженер нефтегазовой компании. Диалог о биомимикрии и о том, как компания, добывающая нефть, может учиться…</div>
+      <div class="th-sc"><span>Страна</span></div>
+    </a>
+    <a class="th-card" href="lab-illich-benyus.html" data-scale="city">
+      <div class="th-kind">Лаборатория №11</div>
+      <div class="th-name">Иллич и Бенюс: кто может это вырастить</div>
+      <div class="th-desc">Мицелиальный материал как повод. Бенюс признаёт, что тридцать лет занималась химией и ни дня — собственностью; Илличу…</div>
+      <div class="th-sc"><span>Город</span></div>
+    </a>
+    <a class="th-card" href="lab-heidegger-builder.html" data-scale="city">
+      <div class="th-kind">Лаборатория №07 <span class="th-from">· раздел «Архитектура»</span></div>
+      <div class="th-name">Хайдеггер и строитель торгового центра</div>
+      <div class="th-desc">Хайдеггер и застройщик торгового центра. Воображаемый диалог о наличном запасе, месте и пространстве — на языке…</div>
+      <div class="th-sc"><span>Город</span></div>
+    </a>
+    <a class="th-card" href="term-conviviality.html" data-scale="home city">
+      <div class="th-kind">Понятие <span class="th-from">· раздел «Философия»</span></div>
+      <div class="th-name">Конвивиальность</div>
+      <div class="th-desc">Понятие Ивана Иллича: инструмент расширяет вашу способность действовать или требует, чтобы вы его обслуживали.…</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span></div>
+    </a>
+    <div class="th-card th-soon" data-scale="home planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Эффект отскока</div>
+      <div class="th-desc">Почему эффективность увеличивает потребление — от угля Джевонса до экономичных машин.</div>
+      <div class="th-sc"><span>Дом</span><span>Планета</span></div>
     </div>
-    <div class="article-visual reveal reveal-delay-1">
-      <div class="info-panels">
-        <div class="info-panel">
-          <div class="info-panel-head">Принципы</div>
-          <ul>
-            <li>Правильная ориентация по сторонам света</li>
-            <li>Тепловая масса (накопление и отдача тепла)</li>
-            <li>Утепление оболочки здания</li>
-            <li>Стратегическое затенение</li>
-            <li>Естественная вентиляция и сквозное проветривание</li>
-          </ul>
-        </div>
-        <div class="info-panel">
-          <div class="info-panel-head">Результат</div>
-          <ul>
-            <li>Снижение энергопотребления на 60–80%</li>
-            <li>Стабильный тепловой комфорт круглый год</li>
-            <li>Независимость от перебоев в энергосети</li>
-            <li>Отсутствие механических систем = меньше обслуживания</li>
-            <li>Дом остаётся пригодным для жизни при изменении климата</li>
-          </ul>
-        </div>
-      </div>
+    <div class="th-card th-soon" data-scale="home city">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">«Малое прекрасно» и low-tech</div>
+      <div class="th-desc">Шумахер, соразмерные технологии и движение low-tech: когда проще значит устойчивее.</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span></div>
     </div>
+    <div class="th-card th-soon" data-scale="home country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Жизненный цикл</div>
+      <div class="th-desc">Как считают след технологии от добычи сырья до свалки — и где эти расчёты обманывают.</div>
+      <div class="th-sc"><span>Дом</span><span>Страна</span></div>
+    </div>
+  </div>
+  <p class="th-empty" hidden>В этом направлении пока нет материалов такого масштаба.</p>
+  <div class="th-paradox dark-block">
+    <div class="th-paradox-label">Парадокс Джевонса · эффект отскока</div>
+    <h3>Эффективность потребляет больше</h3>
+    <p>В 1865 году экономист Уильям Джевонс заметил: когда паровые машины стали тратить меньше угля, общее потребление угля выросло. Более эффективная технология удешевляет каждую единицу блага — и люди потребляют больше. Этот эффект преследует зелёные технологии до сих пор: экономичный автомобиль подталкивает ездить больше, энергоэффективные дома строят просторнее.</p>
   </div>
 </section>
 
-<!-- 3. ENERGY -->
-<section class="content-section" id="energy">
-  <div class="section-label">
-    <span class="section-label-num">03</span>
-    <span class="section-label-line"></span>
-    <span class="section-label-tag">Возобновляемая энергия</span>
+<section class="th-dir" id="energy">
+  <div class="section-label"><span class="section-label-num">01</span><span class="section-label-line"></span><span class="section-label-tag">Энергия</span></div>
+  <div class="th-head">
+    <h2>Энергия: от источника<br><em>до розетки</em></h2>
+    <p class="th-lead">Откуда берутся электричество и тепло, сколько углерода стоит киловатт-час и что можно сделать дома, а что решается только на уровне энергосистемы.</p>
   </div>
-  <div class="article-layout reverse reveal">
-    <div class="article-body">
-      <h2>Солнце, ветер,<br><em>земля под ногами</em></h2>
-      <p>Возобновляемая энергия в жилых домах давно перестала быть экзотикой. Вопрос уже не «стоит ли переходить», а «как спроектировать систему под конкретный образ жизни и климат».</p>
-      <p>Среди актуальных направлений — интеграция солнечных элементов прямо в строительные материалы: кровельная черепица, фасадные панели, оконное стекло. Граница между зданием и электростанцией стирается. Это не просто эффективность — это новое понимание того, что такое дом.</p>
-
-      <div class="source-block">
-        <div class="source-block-label">Ресурс · yourhome.gov.au</div>
-        <h3>Возобновляемая энергия в домашних условиях</h3>
-        <p>Your Home подробно описывает все основные системы: солнечные фотоэлектрические панели, тепловые насосы (воздушные, грунтовые, водяные), солнечные водонагреватели. Отдельно — биомассовые системы и вопросы устойчивости источника топлива.</p>
-        <div class="source-block-links">
-          <a href="https://www.yourhome.gov.au/energy/renewable-energy" target="_blank" class="source-link">Возобновляемая энергия</a>
-          <a href="https://www.yourhome.gov.au/energy/solar-electricity" target="_blank" class="source-link">Солнечная электроэнергия</a>
-          <a href="https://www.yourhome.gov.au/energy/hot-water" target="_blank" class="source-link">Горячая вода</a>
-          <a href="https://www.yourhome.gov.au/energy" target="_blank" class="source-link">Раздел «Энергия» целиком</a>
-        </div>
-      </div>
+  <div class="th-grid">
+    <a class="th-card" href="essay-clean-electricity.html" data-scale="country">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Какое электричество на самом деле чистое?</div>
+      <div class="th-desc">Углеродный след источников электричества по жизненному циклу (оценки IPCC): уголь ~820, газ ~490, солнце ~48, гидро ~24,…</div>
+      <div class="th-sc"><span>Страна</span></div>
+    </a>
+    <a class="th-card" href="essay-renewable-energy.html" data-scale="home">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Возобновляемая энергия дома</div>
+      <div class="th-desc">Какие домашние технологии возобновляемой энергии имеют смысл в российском климате: тепловые насосы, солнце, дрова, ветер…</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <a class="th-card" href="essay-rooftop-solar.html" data-scale="home">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Солнечные панели на крыше</div>
+      <div class="th-desc">Сколько энергии дают солнечные панели в разных городах России, лето и зима, сетевые и автономные системы, размер,…</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <a class="th-card" href="essay-hot-water.html" data-scale="home">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Горячая вода</div>
+      <div class="th-desc">Как греть воду экономнее и чище: тепловые насосы, солнечные коллекторы, электробойлеры и газ, горячая вода в квартире,…</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <a class="th-card" href="revision-nuclear.html" data-scale="country planet">
+      <div class="th-kind">Что не подтвердилось</div>
+      <div class="th-name">Углеродная цена антиядерного движения</div>
+      <div class="th-desc">Риски атомной энергетики не были выдуманы. Ошибка была в сравнении: альтернативой оказался не отказ от станции, а уголь.…</div>
+      <div class="th-sc"><span>Страна</span><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="map-energy.html" data-scale="country planet">
+      <div class="th-kind">Интерактивная карта</div>
+      <div class="th-name">Спор об энергии</div>
+      <div class="th-desc">Интерактивная карта спора об энергии: 38 учёных, инженеров и политиков от Джевонса и Эдисона через Вернадского, Курчатова…</div>
+      <div class="th-sc"><span>Страна</span><span>Планета</span></div>
+    </a>
+    <div class="th-card th-soon" data-scale="home city country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Хранение энергии</div>
+      <div class="th-desc">Аккумуляторы, гидроаккумулирующие станции и тепло в баке: как запасти солнце на ночь.</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span><span>Страна</span></div>
     </div>
-    <div class="article-visual reveal reveal-delay-1">
-      <div class="featured-article"><a class="block-bg" href="essay-biomimicry.html" tabindex="-1" aria-hidden="true"><img src="assets/img/biomimicry-hero-1200.webp" srcset="assets/img/biomimicry-hero-1200.webp 1200w, assets/img/biomimicry-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
-        <div>
-          <div class="featured-article-label">Статья раздела</div>
-          <h3>Дом как электростанция: когда стены начинают вырабатывать энергию</h3>
-          <p>О том, как встроенные в материалы солнечные элементы меняют представление о том, что такое здание и какова роль архитектуры в энергетическом переходе.</p>
-        </div>
-        <a href="essay-biomimicry.html" class="featured-btn">Читать →</a>
-      </div>
+    <div class="th-card th-soon" data-scale="country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Энергосети</div>
+      <div class="th-desc">Почему сеть — главная и самая незаметная машина энергоперехода.</div>
+      <div class="th-sc"><span>Страна</span></div>
     </div>
-
-  <div class="featured-article" style="background:rgba(74,124,89,0.92);margin-top:1.5rem;"><a class="block-bg" href="essay-tech-history.html" tabindex="-1" aria-hidden="true"><img src="assets/img/tech-history-hero-1200.webp" srcset="assets/img/tech-history-hero-1200.webp 1200w, assets/img/tech-history-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
-    <div>
-      <div class="featured-article-label" style="color:rgba(243,237,227,0.7);">Эссе рубрики «Технологии» · 20 мин</div>
-      <h3>Технология — наша вторая природа. И первая беда</h3>
-      <p>История технологии и её экологический след — от огня до искусственного интеллекта. Мамфорд, Хабер-Бош, Великое ускорение, парадокс Джевонса, Иллич.</p>
+    <div class="th-card th-soon" data-scale="country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Атомная энергетика сегодня</div>
+      <div class="th-desc">Новые блоки, малые реакторы, отходы и сроки строительства.</div>
+      <div class="th-sc"><span>Страна</span></div>
     </div>
-    <a href="essay-tech-history.html" class="featured-btn" style="border-color:rgba(243,237,227,0.4);color:var(--cream);">Читать →</a>
+    <div class="th-card th-soon" data-scale="country planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Водород</div>
+      <div class="th-desc">Где он действительно нужен, а где это способ продать газ.</div>
+      <div class="th-sc"><span>Страна</span><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="home city">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Тепловые насосы и тепло для города</div>
+      <div class="th-desc">От насоса в частном доме до централизованного теплоснабжения.</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span></div>
+    </div>
   </div>
-  </div>
+  <p class="th-empty" hidden>В этом направлении пока нет материалов такого масштаба.</p>
 </section>
 
-<!-- 4. MATERIALS -->
-<section class="content-section" id="materials">
-  <div class="section-label">
-    <span class="section-label-num">04</span>
-    <span class="section-label-line"></span>
-    <span class="section-label-tag">Материалы и <a href="glossary.html#voploschennaya-energiya" class="gterm" title="Воплощённая энергия">воплощённая энергия</a></span>
+<section class="th-dir" id="materials">
+  <div class="section-label"><span class="section-label-num">02</span><span class="section-label-line"></span><span class="section-label-tag">Материалы и вещи</span></div>
+  <div class="th-head">
+    <h2>Материалы, промышленность<br><em>и вещи</em></h2>
+    <p class="th-lead">Из чего сделан мир вокруг: металлы для «чистого» перехода, промышленные выбросы, строительные отходы, ремонт вместо замены — и биографии вещей от шахты до полки.</p>
   </div>
-  <div class="reveal">
-    <h2>Сколько энергии стоит<br><em>ваш дом</em> — ещё до въезда</h2>
-    <div class="article-layout" style="margin-top: 2rem;">
-      <div class="article-body">
-        <p>Воплощённая энергия — совокупность всей энергии, потраченной на добычу, производство и транспортировку материала. Большинство людей думают о том, сколько энергии потребляет дом в процессе жизни. Но дом уже «потратил» огромное количество энергии до того, как в нём зажгли первый свет.</p>
-        <p>Важный нюанс: материал с низкой воплощённой энергией может требовать больше энергии в эксплуатации — например, плохо держать тепло. Экологически грамотный выбор требует балансировки обоих показателей.</p>
-        <div class="source-block">
-          <div class="source-block-label">Ресурс · yourhome.gov.au</div>
-          <h3>Воплощённая энергия строительных материалов</h3>
-          <p>Your Home содержит таблицы воплощённой энергии для распространённых австралийских материалов (МДж/кг), а также анализ того, как переработанное сырьё снижает этот показатель. Ресурс предостерегает от упрощённых выводов: контекст производства критически важен.</p>
-          <div class="source-block-links">
-            <a href="https://www.yourhome.gov.au/materials/embodied-energy" target="_blank" class="source-link">Воплощённая энергия</a>
-            <a href="https://www.yourhome.gov.au/materials" target="_blank" class="source-link">Раздел «Материалы» целиком</a>
-            <a href="https://www.yourhome.gov.au/materials/waste-minimisation" target="_blank" class="source-link">Минимизация отходов</a>
-          </div>
-        </div>
-        <div class="source-block" style="margin-top:1.5rem;">
-          <div class="source-block-label" style="color:var(--moss);">Путеводитель раздела</div>
-          <h3>Из чего и как строить: технологии, материалы и типы дома</h3>
-          <p>Двадцать способов построить дом, который продолжает место, а не борется с ним. Земля в мешках и прессованный грунт, саман и солома, камень, дерево и конопля, земляные дома, earthship, префаб, юрта и малые формы жилья — каждая позиция с особенностями, плюсами и климатической привязкой. Оглавление будущей серии подробных страниц.</p>
-          <div class="source-block-links">
-            <a href="essay-building-technologies.html" class="source-link">Открыть путеводитель</a>
-          </div>
-        </div>
-      </div>
-      <div class="article-visual reveal reveal-delay-1">
-        <table class="material-table">
-          <thead>
-            <tr>
-              <th>Материал</th>
-              <th>МДж/кг</th>
-              <th>Уровень</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Древесина (пиломатериал)</td>
-              <td>2,5</td>
-              <td><div class="energy-bar"><div class="energy-fill" style="width:8%"></div></div></td>
-            </tr>
-            <tr>
-              <td>Кирпич</td>
-              <td>3,0</td>
-              <td><div class="energy-bar"><div class="energy-fill" style="width:10%"></div></div></td>
-            </tr>
-            <tr>
-              <td>Бетон</td>
-              <td>5,6</td>
-              <td><div class="energy-bar"><div class="energy-fill" style="width:18%"></div></div></td>
-            </tr>
-            <tr>
-              <td>Стекло</td>
-              <td>15,9</td>
-              <td><div class="energy-bar"><div class="energy-fill" style="width:52%"></div></div></td>
-            </tr>
-            <tr>
-              <td>Сталь</td>
-              <td>32,0</td>
-              <td><div class="energy-bar"><div class="energy-fill" style="width:100%"></div></div></td>
-            </tr>
-            <tr>
-              <td>Алюминий</td>
-              <td>170</td>
-              <td><div class="energy-bar"><div class="energy-fill" style="width:100%; background: var(--rust);"></div></div></td>
-            </tr>
-          </tbody>
-        </table>
-        <p style="font-size:0.72rem; color: var(--sage); margin-top: 0.8rem;">Ориентировочные данные. Точные значения зависят от страны производства и доли переработанного сырья. Источник: yourhome.gov.au</p>
-      </div>
+  <div class="th-grid">
+    <a class="th-card" href="essay-critical-minerals.html" data-scale="planet">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Экономика»</span></div>
+      <div class="th-name">Литий, кобальт и цена чистого перехода</div>
+      <div class="th-desc">Кустарная добыча в Конго, вода в Атакаме, никель на угле — и необходимое сравнение порядков величин, из-за которого оба…</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="place-kola.html" data-scale="country">
+      <div class="th-kind">Одно место во времени <span class="th-from">· раздел «Наука»</span></div>
+      <div class="th-name">Мончегорск и Никель: место, где выбросы прекратились</div>
+      <div class="th-desc">Техногенная пустошь как самая изученная площадка такого рода в мире. Что происходит, когда люди остаются, а поток…</div>
+      <div class="th-sc"><span>Страна</span></div>
+    </a>
+    <a class="th-card" href="essay-right-to-repair.html" data-scale="home country">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Экономика»</span></div>
+      <div class="th-name">Право на ремонт: спор о том, кому принадлежит вещь после покупки</div>
+      <div class="th-desc">Картель «Фебус», спаривание деталей, французский индекс ремонтопригодности — и почему «чинить, а не выбрасывать» хороший…</div>
+      <div class="th-sc"><span>Дом</span><span>Страна</span></div>
+    </a>
+    <a class="th-card" href="thing-battery.html" data-scale="home planet">
+      <div class="th-kind">Биография вещи</div>
+      <div class="th-name">Биография одной пальчиковой батарейки</div>
+      <div class="th-desc">Цинк, марганец, графит с трёх континентов ради 2,8 ватт-часа. Почему батарейка — худший способ хранить электричество и…</div>
+      <div class="th-sc"><span>Дом</span><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="lab-jacket-biography.html" data-scale="home planet">
+      <div class="th-kind">Лаборатория №03 <span class="th-from">· раздел «Стиль жизни»</span></div>
+      <div class="th-name">Биография одной куртки</div>
+      <div class="th-desc">Трассировка цепочки поставок: 7 стран, 12 этапов до вешалки. Синтетика и её настоящая цена.</div>
+      <div class="th-sc"><span>Дом</span><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="essay-construction-waste.html" data-scale="city">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Строительство»</span></div>
+      <div class="th-name">Стройка без горы мусора</div>
+      <div class="th-desc">Как сократить отходы при строительстве и ремонте дома: состав строительного мусора, правило «сократить — использовать…</div>
+      <div class="th-sc"><span>Город</span></div>
+    </a>
+    <a class="th-card" href="essay-reclaimed.html" data-scale="home">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Строительство»</span></div>
+      <div class="th-name">Вторичные материалы: энергия уже потрачена</div>
+      <div class="th-desc">Вторичные материалы — балки, кирпич, окна и двери из разобранных зданий, взятые повторно с почти отрицательной…</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <a class="th-card" href="number-embodied.html" data-scale="home">
+      <div class="th-kind">Одно число <span class="th-from">· раздел «Строительство»</span></div>
+      <div class="th-name">Воплощённая энергия дома: число, которое всё меняет местами</div>
+      <div class="th-desc">Чем эффективнее здание, тем важнее его постройка. Углеродный всплеск от сноса, процессные выбросы цемента и порядок…</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <div class="th-card th-soon" data-scale="country planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Цемент и сталь</div>
+      <div class="th-desc">Как обезуглеродить тяжёлую промышленность, на которую приходится почти пятая часть выбросов.</div>
+      <div class="th-sc"><span>Страна</span><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Пластик и химия</div>
+      <div class="th-desc">Что делать с материалом, который не разлагается и почти не перерабатывается.</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="home city">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Переработка на самом деле</div>
+      <div class="th-desc">Что из сданного в переработку действительно становится новым сырьём.</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Экономика замкнутого цикла</div>
+      <div class="th-desc">Когда отходы одного производства — сырьё для другого.</div>
+      <div class="th-sc"><span>Страна</span></div>
     </div>
   </div>
+  <p class="th-empty" hidden>В этом направлении пока нет материалов такого масштаба.</p>
 </section>
 
-<!-- 5. WATER -->
-<section class="content-section" id="water">
-  <div class="section-label">
-    <span class="section-label-num">05</span>
-    <span class="section-label-line"></span>
-    <span class="section-label-tag">Вода</span>
+<section class="th-dir" id="water">
+  <div class="section-label"><span class="section-label-num">03</span><span class="section-label-line"></span><span class="section-label-tag">Вода</span></div>
+  <div class="th-head">
+    <h2>Вода: от дома<br><em>до города</em></h2>
+    <p class="th-lead">Вода — замкнутый цикл, который мы разорвали трубами и асфальтом. Как собирать дождь, тратить меньше и строить города, которые впитывают воду, а не сбрасывают её.</p>
   </div>
-  <div class="article-layout reveal">
-    <div class="article-body">
-      <h2>Вода — это<br><em>замкнутый цикл</em></h2>
-      <p>Управление водой в доме — одна из самых технологически богатых тем. Здесь сходятся принципы пермакультуры (замедлить, распределить, сохранить), инженерные решения (сбор дождя, серые воды, умная ирригация) и политическая экономия (кто владеет водой, кто платит за неё).</p>
-      <p>Технология воды — это не просто трубы и фильтры. Это понимание того, что вода в доме — часть водного цикла территории. Как мы с ней обходимся, возвращается в водоёмы, в почву, в атмосферу.</p>
-      <div class="source-block">
-        <div class="source-block-label">Ресурс · yourhome.gov.au</div>
-        <h3>Управление водой в доме и саду</h3>
-        <p>Your Home рассматривает технологии снижения водопотребления внутри и снаружи дома — от водосберегающих смесителей до систем сбора дождевой воды и переработки серых вод — в контексте защиты водных ресурсов страны.</p>
-        <div class="source-block-links">
-          <a href="https://www.yourhome.gov.au/water" target="_blank" class="source-link">Раздел «Вода» целиком</a>
-          <a href="https://www.yourhome.gov.au/water/rainwater-collection" target="_blank" class="source-link">Сбор дождевой воды</a>
-          <a href="https://www.yourhome.gov.au/water/greywater" target="_blank" class="source-link">Серые воды</a>
-          <a href="https://www.yourhome.gov.au/water/water-efficient-garden" target="_blank" class="source-link">Сад без лишней воды</a>
-        </div>
-      </div>
+  <div class="th-grid">
+    <a class="th-card" href="essay-rainwater.html" data-scale="home">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Дождевая вода</div>
+      <div class="th-desc">Как собирать и использовать дождевую воду: сколько её даёт крыша в разных городах России, устройство системы, баки, сброс…</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <a class="th-card" href="essay-water-saving.html" data-scale="home">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Экономия воды</div>
+      <div class="th-desc">Куда уходит вода в доме и как сократить её расход на треть без потери комфорта: лейки и аэраторы, унитазы с двойным…</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <a class="th-card" href="essay-water-wise-garden.html" data-scale="home">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Сад без лишней воды</div>
+      <div class="th-desc">Как устроить сад и огород, которым нужно мало полива: зонирование, растения по климату, меньше газона, мульча, почва,…</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <a class="th-card" href="essay-sponge-city.html" data-scale="city">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Архитектура»</span></div>
+      <div class="th-name">Город, который пьёт дождь</div>
+      <div class="th-desc">Городской остров тепла и ливни, которым некуда деться: как деревья охлаждают город и задерживают дождь, почему одно…</div>
+      <div class="th-sc"><span>Город</span></div>
+    </a>
+    <a class="th-card" href="essay-virtual-water.html" data-scale="planet">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Питание»</span></div>
+      <div class="th-name">Виртуальная вода: сколько её спрятано в тарелке</div>
+      <div class="th-desc">Виртуальная вода — тонны воды, невидимо потраченные на еду: гамбургер ~2500 л, говядина &gt;15 000 л/кг против овощей ~300.…</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </a>
+    <div class="th-card th-soon" data-scale="home city">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Очистка сточных вод</div>
+      <div class="th-desc">От септика до городских очистных: куда уходит вода после нас.</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span></div>
     </div>
-    <div class="article-visual reveal reveal-delay-1">
-      <div class="info-panels">
-        <div class="info-panel">
-          <div class="info-panel-head">Внутри дома</div>
-          <ul>
-            <li>Смесители с аэраторами (−50% расхода)</li>
-            <li>Душевые головки с ограничением потока</li>
-            <li>Унитазы с двойным сливом</li>
-            <li>Переработка серых вод для смыва</li>
-          </ul>
-        </div>
-        <div class="info-panel">
-          <div class="info-panel-head">Снаружи</div>
-          <ul>
-            <li>Сбор дождевой воды с крыши</li>
-            <li>Капельный полив вместо дождевания</li>
-            <li>Мульчирование (−70% испарения)</li>
-            <li>Местные растения не требуют полива</li>
-          </ul>
-        </div>
-      </div>
+    <div class="th-card th-soon" data-scale="country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Опреснение</div>
+      <div class="th-desc">Вода из моря: цена в энергии и в рассоле.</div>
+      <div class="th-sc"><span>Страна</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Плотины и реки</div>
+      <div class="th-desc">Гидроэнергия и орошение против живой реки.</div>
+      <div class="th-sc"><span>Страна</span></div>
     </div>
   </div>
+  <p class="th-empty" hidden>В этом направлении пока нет материалов такого масштаба.</p>
 </section>
 
-<!-- 6. PARADOX -->
-<section class="content-section" id="paradox">
-  <div class="section-label">
-    <span class="section-label-num">06</span>
-    <span class="section-label-line"></span>
-    <span class="section-label-tag">Парадоксы зелёных технологий</span>
+<section class="th-dir" id="food">
+  <div class="section-label"><span class="section-label-num">04</span><span class="section-label-line"></span><span class="section-label-tag">Еда и земля</span></div>
+  <div class="th-head">
+    <h2>Еда<br><em>и земля</em></h2>
+    <p class="th-lead">Сельское хозяйство — крупнейший пользователь земли и пресной воды на планете. От пермакультурного участка и живой почвы до вопроса, может ли органическое земледелие накормить мир.</p>
   </div>
-  <div class="reveal">
-    <h2>Когда «зелёное»<br><em>оказывается сложнее</em></h2>
-    <div class="paradox">
-      <div class="paradox-label">Парадокс Джевонса · Rrebound Effect</div>
-      <h3>Эффективность потребляет больше</h3>
-      <p>В 1865 году экономист Уильям Джевонс заметил: когда паровые двигатели стали эффективнее потреблять уголь, общее потребление угля выросло. Более эффективная технология снижает стоимость единицы блага — и люди потребляют больше. Это явление преследует зелёные технологии до сих пор: экономичный автомобиль стимулирует больше ездить, энергоэффективное жильё строят большей площади.</p>
+  <div class="th-grid">
+    <a class="th-card" href="essay-permaculture.html" data-scale="home city">
+      <div class="th-kind">Эссе</div>
+      <div class="th-name">Пермакультура: проектировать участок как экосистему</div>
+      <div class="th-desc">Что такое пермакультура на самом деле: три этических принципа и двенадцать принципов Холмгрена, зоны и секторы, пищевой…</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span></div>
+    </a>
+    <a class="th-card" href="essay-living-soil.html" data-scale="home planet">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Компост»</span></div>
+      <div class="th-name">Почва — живая</div>
+      <div class="th-desc">Почва — одна из самых богатых жизнью сред на Земле: бактерии, грибы, черви и клещи, почвенный профиль, углерод в земле и…</div>
+      <div class="th-sc"><span>Дом</span><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="essay-dacha-compost.html" data-scale="home">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Компост»</span></div>
+      <div class="th-name">Компост на даче: от кучи до тёплой грядки</div>
+      <div class="th-desc">Как устроить компостную кучу на даче: зелёное и коричневое, влага и воздух, горячий и холодный компост, тёплая грядка и…</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <a class="th-card" href="thing-tomato.html" data-scale="country">
+      <div class="th-kind">Биография вещи <span class="th-from">· раздел «Питание»</span></div>
+      <div class="th-name">Биография зимнего помидора</div>
+      <div class="th-desc">Пластиковое море Альмерии против голландского стекла, почему счёт по километрам вводит в заблуждение — и один ген,…</div>
+      <div class="th-sc"><span>Страна</span></div>
+    </a>
+    <a class="th-card" href="revision-organic.html" data-scale="planet">
+      <div class="th-kind">Что не подтвердилось</div>
+      <div class="th-name">Может ли органическое земледелие накормить мир</div>
+      <div class="th-desc">Разрыв урожайности, вопрос азота, спор о разделении и совмещении и случай Шри-Ланки 2021 года. Польза реальна, притязание…</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="number-third.html" data-scale="planet">
+      <div class="th-kind">Одно число <span class="th-from">· раздел «Питание»</span></div>
+      <div class="th-name">Треть еды: как считали и что это значит</div>
+      <div class="th-desc">Организация, породившая это число, от него отказалась, а оно продолжает жить. Почему выбор знаменателя решает всё и…</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </a>
+    <div class="th-card th-soon" data-scale="city country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Гидропоника и вертикальные фермы</div>
+      <div class="th-desc">Когда выращивание без почвы экономит воду и землю, а когда сжигает уголь.</div>
+      <div class="th-sc"><span>Город</span><span>Страна</span></div>
     </div>
-    <div style="display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(74,124,89,0.12); margin-top: 1px;">
-      <div class="rubric-card dark">
-        <div class="rubric-icon">⚡</div>
-        <div class="rubric-name">Цифровой след</div>
-        <div class="rubric-desc">Дата-центры потребляют ~2% мировой электроэнергии. Одна тренировка большой нейросети — это поездка через всю Америку на автомобиле.</div>
-      </div>
-      <div class="rubric-card dark">
-        <div class="rubric-icon">🔋</div>
-        <div class="rubric-name">Редкие металлы</div>
-        <div class="rubric-desc">Литий, кобальт, неодим в «зелёных» технологиях добываются способами, разрушающими экосистемы. Электромобиль начинается с шахты.</div>
-      </div>
-      <div class="rubric-card dark">
-        <div class="rubric-icon">🏠</div>
-        <div class="rubric-name">Долгая жизнь дома</div>
-        <div class="rubric-desc">Решения, принятые при строительстве сегодня, будут работать 50–100 лет. Ошибка в выборе материала или технологии — это не одна жизнь, а несколько поколений.</div>
-      </div>
+    <div class="th-card th-soon" data-scale="country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Точное земледелие</div>
+      <div class="th-desc">Датчики, спутники и дозированные удобрения: меньше химии на гектар.</div>
+      <div class="th-sc"><span>Страна</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Удобрения</div>
+      <div class="th-desc">Метод Габера — Боша кормит половину человечества. Чего это стоит.</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Альтернативный белок</div>
+      <div class="th-desc">Растительное мясо, ферментация и культивированные клетки.</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Редактирование генов растений</div>
+      <div class="th-desc">Что меняет CRISPR и почему спор о ГМО устарел.</div>
+      <div class="th-sc"><span>Планета</span></div>
     </div>
   </div>
+  <p class="th-empty" hidden>В этом направлении пока нет материалов такого масштаба.</p>
 </section>
 
-<!-- 7. RUBRICS -->
-<section class="content-section" id="rubrics">
-  <div class="section-label">
-    <span class="section-label-num">07</span>
-    <span class="section-label-line"></span>
-    <span class="section-label-tag">Рубрики раздела</span>
+<section class="th-dir" id="transport">
+  <div class="section-label"><span class="section-label-num">05</span><span class="section-label-line"></span><span class="section-label-tag">Транспорт и город</span></div>
+  <div class="th-head">
+    <h2>Транспорт<br><em>и город</em></h2>
+    <p class="th-lead">Как мы перемещаемся и чем дышим: самолёты, город коротких расстояний, воздух улиц.</p>
   </div>
-  <h2 class="reveal">Форматы<br><em>материалов</em></h2>
-  <div class="rubrics-grid reveal">
-    <div class="rubric-card">
-      <div class="rubric-icon">🌿</div>
-      <div class="rubric-name">Биомимикрия</div>
-      <div class="rubric-desc">Природное решение → технологическое воплощение. Каждый выпуск: один организм, один принцип, одна технология. Читается как история открытия.</div>
+  <div class="th-grid">
+    <a class="th-card" href="essay-flight-carbon.html" data-scale="planet">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Путешествия»</span></div>
+      <div class="th-name">Самолёт в комнате: можно ли путешествовать экологично?</div>
+      <div class="th-desc">Углеродная цена полёта — главное, что обходит стороной разговор об экотуризме. Почему один дальний перелёт равен годовому…</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="lab-15min-city.html" data-scale="city">
+      <div class="th-kind">Лаборатория №04 <span class="th-from">· раздел «Архитектура»</span></div>
+      <div class="th-name">День в 15-минутном городе</div>
+      <div class="th-desc">Сравнительный хронометраж одного дня в двух городах. Что меняется в шаговой доступности.</div>
+      <div class="th-sc"><span>Город</span></div>
+    </a>
+    <a class="th-card" href="essay-clean-air.html" data-scale="city">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Здоровье»</span></div>
+      <div class="th-name">Воздух, которым мы дышим</div>
+      <div class="th-desc">Что такое PM2.5 и диоксид азота, почему ВОЗ ужесточила нормы в 2021 году, какие источники загрязнения есть дома и что…</div>
+      <div class="th-sc"><span>Город</span></div>
+    </a>
+    <div class="th-card th-soon" data-scale="home city">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Электромобиль или автобус</div>
+      <div class="th-desc">Что важнее для климата и города: сменить двигатель или сменить способ ездить.</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span></div>
     </div>
-    <div class="rubric-card">
-      <div class="rubric-icon">🏠</div>
-      <div class="rubric-name">Разбор дома</div>
-      <div class="rubric-desc">Конкретный дом или проект с детальным разбором решений: ориентация, материалы, энергосистема, вода. Кейсы из yourhome.gov.au как источник.</div>
+    <div class="th-card th-soon" data-scale="city">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Велосипед и город</div>
+      <div class="th-desc">Инфраструктура, которая окупается быстрее любой дороги.</div>
+      <div class="th-sc"><span>Город</span></div>
     </div>
-    <div class="rubric-card">
-      <div class="rubric-icon">♻️</div>
-      <div class="rubric-name">Воплощённая жизнь</div>
-      <div class="rubric-desc">Полная биография материала: от месторождения до свалки или переработки. Кирпич, стекло, металл — у каждого своя история энергии.</div>
+    <div class="th-card th-soon" data-scale="country">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Железная дорога и грузы</div>
+      <div class="th-desc">Почему поезд — самая недооценённая климатическая технология.</div>
+      <div class="th-sc"><span>Страна</span></div>
     </div>
-    <div class="rubric-card">
-      <div class="rubric-icon">⚡</div>
-      <div class="rubric-name">Парадокс</div>
-      <div class="rubric-desc">Честный разговор о противоречиях: когда «зелёное» решение оказывается сложнее, чем декларирует производитель или активист.</div>
-    </div>
-    <div class="rubric-card">
-      <div class="rubric-icon">🌡️</div>
-      <div class="rubric-name">Климат и дом</div>
-      <div class="rubric-desc">Как проектировать с учётом климата через 20–50 лет? Как адаптировать существующее жильё? Практика с опорой на научные прогнозы.</div>
-    </div>
-    <div class="rubric-card">
-      <div class="rubric-icon">🔬</div>
-      <div class="rubric-name">Лаборатория</div>
-      <div class="rubric-desc">Интервью с учёными, архитекторами, инженерами. Не популяризация, а диалог: сложное — сложно, противоречивое — противоречиво.</div>
+    <div class="th-card th-soon" data-scale="planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Морской транспорт</div>
+      <div class="th-desc">90% мировой торговли идёт морем. Как его обезуглеродить.</div>
+      <div class="th-sc"><span>Планета</span></div>
     </div>
   </div>
+  <p class="th-empty" hidden>В этом направлении пока нет материалов такого масштаба.</p>
 </section>
 
-<!-- FOOTER -->
-
-<!-- FOOTER -->
-
-<section class="content-section">
-  <div style="max-width:820px;">
-    <div class="featured-strip"><a class="block-bg" href="essay-clean-electricity.html" tabindex="-1" aria-hidden="true"><img src="assets/img/clean-electricity-hero-1200.webp" srcset="assets/img/clean-electricity-hero-1200.webp 1200w, assets/img/clean-electricity-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
-      <div>
-        <div class="featured-label" style="color:rgba(243,237,227,.7);">Энергетика · 8 мин · с инфографикой</div>
-        <h3>Какое электричество на самом деле чистое?</h3>
-        <p>Уголь в десятки раз грязнее солнца, ветра, воды и атома — и это уже с учётом производства. Диаграмма углеродоёмкости и конец мифа «возобновляемые тоже загрязняют».</p>
-      </div>
-      <a href="essay-clean-electricity.html" class="featured-btn">Читать →</a>
+<section class="th-dir" id="digital">
+  <div class="section-label"><span class="section-label-num">06</span><span class="section-label-line"></span><span class="section-label-tag">Цифровые технологии и ИИ</span></div>
+  <div class="th-head">
+    <h2>Цифровые технологии<br><em>и ИИ</em></h2>
+    <p class="th-lead">У цифрового мира есть вес: серверы, вода для охлаждения, редкие металлы. И есть влияние на то, как мы думаем, учимся и договариваемся.</p>
+  </div>
+  <div class="th-grid">
+    <a class="th-card" href="thing-server.html" data-scale="country planet">
+      <div class="th-kind">Биография вещи</div>
+      <div class="th-name">Биография одной серверной стойки</div>
+      <div class="th-desc">Сверхчистая вода, неон для литографии, пятая часть электропотребления Ирландии и десятилетие, когда вычислений стало…</div>
+      <div class="th-sc"><span>Страна</span><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="essay-knowledge-web.html" data-scale="planet">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Образование»</span></div>
+      <div class="th-name">Сеть знаний</div>
+      <div class="th-desc">Идеи историка науки Джеймса Бёрка: нелинейность изобретений, редукционизм и экологический кризис, институты против…</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </a>
+    <a class="th-card" href="lab-bateson-gpt.html" data-scale="home">
+      <div class="th-kind">Лаборатория №05 <span class="th-from">· раздел «Психология»</span></div>
+      <div class="th-name">Бейтсон против ChatGPT</div>
+      <div class="th-desc">Расширенный разум в эпоху ИИ. Воображаемый диалог Грегори Бейтсона с языковой моделью.</div>
+      <div class="th-sc"><span>Дом</span></div>
+    </a>
+    <a class="th-card" href="lab-illich-social.html" data-scale="city">
+      <div class="th-kind">Лаборатория №09</div>
+      <div class="th-name">Иллич и разработчик соцсети</div>
+      <div class="th-desc">Иван Иллич встречает молодого разработчика соцсети. Диалог о конвивиальных инструментах, радикальной монополии и о том,…</div>
+      <div class="th-sc"><span>Город</span></div>
+    </a>
+    <a class="th-card" href="essay-network-states.html" data-scale="country">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Сообщество»</span></div>
+      <div class="th-name">Сетевые государства: объединить людей не страхом</div>
+      <div class="th-desc">Одиночество как болезнь эпохи, урок Ханны Арендт, доверие как капитал и идея сетевых государств — сообществ по ценностям,…</div>
+      <div class="th-sc"><span>Страна</span></div>
+    </a>
+    <div class="th-card th-soon" data-scale="country planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">ИИ и дата-центры</div>
+      <div class="th-desc">Сколько энергии и воды стоит один запрос к нейросети.</div>
+      <div class="th-sc"><span>Страна</span><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">ИИ для климата</div>
+      <div class="th-desc">Где машинное обучение реально помогает: прогнозы, сети, материалы.</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="home planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Электронные отходы</div>
+      <div class="th-desc">Куда уходит старый телефон и что в нём ценного.</div>
+      <div class="th-sc"><span>Дом</span><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="home">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Цифровая умеренность</div>
+      <div class="th-desc">Как пользоваться техникой дольше и с меньшим следом.</div>
+      <div class="th-sc"><span>Дом</span></div>
     </div>
   </div>
+  <p class="th-empty" hidden>В этом направлении пока нет материалов такого масштаба.</p>
 </section>
 
-<!-- ECO:MANAGED:seclist -->
-<section class="sec-mat">
-  <div class="sec-mat-label">Материалы раздела</div>
-  <h2>Читать <em>по теме</em></h2>
-  <div class="sec-mat-grid">
-    <a class="sec-mat-card" href="essay-biomimicry.html"><img class="card-thumb" src="assets/img/biomimicry-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
-      <div class="sec-mat-kind">Эссе</div>
-      <div class="sec-mat-name">Биомимикрия: как природа решает задачи, которые мы только поставили</div>
-      <div class="sec-mat-desc">Три уровня подражания по Дженин Бенюс, ревизия канонических примеров — что подтвердилось, а что нет, — и структурное возражение Джулиана…</div>
+<section class="th-dir" id="climate">
+  <div class="section-label"><span class="section-label-num">07</span><span class="section-label-line"></span><span class="section-label-tag">Климатические технологии</span></div>
+  <div class="th-head">
+    <h2>Климатические технологии:<br><em>углерод и адаптация</em></h2>
+    <p class="th-lead">Как забрать углерод из атмосферы — и как жить в климате, который уже изменился.</p>
+  </div>
+  <div class="th-grid">
+    <a class="th-card" href="essay-trees-carbon.html" data-scale="planet">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Наука»</span></div>
+      <div class="th-name">Деревья — живой насос для углерода</div>
+      <div class="th-desc">Почему Земля нагревается и как деревья вытягивают углерод из воздуха: парниковый эффект, фотосинтез, сколько CO₂…</div>
+      <div class="th-sc"><span>Планета</span></div>
     </a>
-    <a class="sec-mat-card" href="essay-clean-electricity.html"><img class="card-thumb" src="assets/img/clean-electricity-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
-      <div class="sec-mat-kind">Эссе</div>
-      <div class="sec-mat-name">Какое электричество на самом деле чистое?</div>
-      <div class="sec-mat-desc">Углеродный след источников электричества по жизненному циклу (оценки IPCC): уголь ~820, газ ~490, солнце ~48, гидро ~24, атом ~12, ветер…</div>
+    <a class="th-card" href="essay-carbon-offsets.html" data-scale="country planet">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Экономика»</span></div>
+      <div class="th-name">Как отличить честный углеродный офсет от продажи воздуха</div>
+      <div class="th-desc">Как устроены углеродные кредиты, пять ловушек — дополнительность, базовый сценарий, постоянство, утечка, двойной счёт, —…</div>
+      <div class="th-sc"><span>Страна</span><span>Планета</span></div>
     </a>
-    <a class="sec-mat-card" href="essay-eco-technologies.html"><img class="card-thumb" src="assets/img/eco-technologies-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
-      <div class="sec-mat-kind">Эссе</div>
-      <div class="sec-mat-name">Экотехнологии: размер единицы предсказывает больше, чем идея</div>
-      <div class="sec-mat-desc">Почему одни «зелёные» технологии дешевеют, а другие нет. Гранулярность по Уилсону и Грублеру, разделение обучения от масштаба и от…</div>
+    <a class="th-card" href="essay-carbon-markets.html" data-scale="country">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Экономика»</span></div>
+      <div class="th-name">Углеродные рынки: почему механизм, который должен был работать, в основном не сработал</div>
+      <div class="th-desc">Пигу, Коуз и четыре условия, при которых сработала торговля выбросами серы. Почему ни одно из них не выполняется для…</div>
+      <div class="th-sc"><span>Страна</span></div>
     </a>
-    <a class="sec-mat-card" href="essay-tech-history.html"><img class="card-thumb" src="assets/img/tech-history-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
-      <div class="sec-mat-kind">Эссе</div>
-      <div class="sec-mat-name">Технология — наша вторая природа. И первая беда</div>
-      <div class="sec-mat-desc">История технологии и её экологический след — от огня до искусственного интеллекта. Мамфорд, Хабер-Бош, Великое ускорение, парадокс…</div>
+    <a class="th-card" href="essay-heat-health.html" data-scale="home city">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Здоровье»</span></div>
+      <div class="th-name">Жара и здоровье</div>
+      <div class="th-desc">Волны жары — одна из самых смертоносных климатических угроз в городах: что жара делает с телом, кто в группе риска, как…</div>
+      <div class="th-sc"><span>Дом</span><span>Город</span></div>
     </a>
-    <a class="sec-mat-card" href="lab-benyus-engineer.html"><img class="card-thumb" src="assets/img/benyus-engineer-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
-      <div class="sec-mat-kind">Лаборатория №08</div>
-      <div class="sec-mat-name">Бенюс и инженер нефтегазовой компании — Лаборатория №08</div>
-      <div class="sec-mat-desc">Дженин Бенюс и инженер нефтегазовой компании. Диалог о биомимикрии и о том, как компания, добывающая нефть, может учиться у природы — не…</div>
+    <div class="th-card th-soon" data-scale="country planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Улавливание CO₂</div>
+      <div class="th-desc">Улавливание на заводах и прямо из воздуха: масштаб, цена и обещания.</div>
+      <div class="th-sc"><span>Страна</span><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="planet">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Геоинженерия</div>
+      <div class="th-desc">Затемнить солнце или осветлить облака: самый опасный план Б.</div>
+      <div class="th-sc"><span>Планета</span></div>
+    </div>
+    <div class="th-card th-soon" data-scale="city">
+      <div class="th-kind">Скоро</div>
+      <div class="th-name">Город против жары и наводнений</div>
+      <div class="th-desc">Деревья, крыши, дренаж и карты рисков.</div>
+      <div class="th-sc"><span>Город</span></div>
+    </div>
+  </div>
+  <p class="th-empty" hidden>В этом направлении пока нет материалов такого масштаба.</p>
+</section>
+
+<section class="th-dir" id="home">
+  <div class="section-label"><span class="section-label-num">08</span><span class="section-label-line"></span><span class="section-label-tag">Технологии дома</span></div>
+  <div class="th-head">
+    <h2>Технологии<br><em>дома</em></h2>
+    <p class="th-lead">Практический блок: цикл «Дом по климату» — проектирование под климат, пассивное отопление и охлаждение, выбор материалов. Подробнее о стенах, материалах и типах домов — в разделах <a href="section-architecture.html">«Архитектура»</a> и <a href="section-construction.html">«Строительство»</a>.</p>
+  </div>
+  <div class="th-grid">
+    <a class="th-card" href="essay-design-climate.html" data-scale="home">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Строительство»</span></div>
+      <div class="th-name">Проектирование под климат</div>
+      <div class="th-desc">Как спроектировать дом под свой климат: градусо-сутки, пять климатов России, шесть рычагов пассивного дизайна, солнце,…</div>
+      <div class="th-sc"><span>Дом</span></div>
     </a>
-    <a class="sec-mat-card" href="lab-illich-benyus.html"><img class="card-thumb" src="assets/img/illich-benyus-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
-      <div class="sec-mat-kind">Лаборатория №11</div>
-      <div class="sec-mat-name">Иллич и Бенюс: кто может это вырастить</div>
-      <div class="sec-mat-desc">Мицелиальный материал как повод. Бенюс признаёт, что тридцать лет занималась химией и ни дня — собственностью; Илличу предъявляют…</div>
+    <a class="th-card" href="essay-passive-design.html" data-scale="home">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Строительство»</span></div>
+      <div class="th-name">Шесть принципов пассивного дизайна</div>
+      <div class="th-desc">Ориентация, оболочка, герметичность, рекуперация, тепловая масса — архитектура без активных систем.</div>
+      <div class="th-sc"><span>Дом</span></div>
     </a>
-    <a class="sec-mat-card" href="lab-illich-social.html"><img class="card-thumb" src="assets/img/illich-social-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
-      <div class="sec-mat-kind">Лаборатория №09</div>
-      <div class="sec-mat-name">Иллич и разработчик соцсети — Лаборатория №09</div>
-      <div class="sec-mat-desc">Иван Иллич встречает молодого разработчика соцсети. Диалог о конвивиальных инструментах, радикальной монополии и о том, как цифровая…</div>
+    <a class="th-card" href="essay-passive-heating.html" data-scale="home">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Строительство»</span></div>
+      <div class="th-name">Пассивное отопление</div>
+      <div class="th-desc">Как дом может греться солнцем: пять задач пассивного отопления, сколько солнца зимой в разных городах России, тепловая…</div>
+      <div class="th-sc"><span>Дом</span></div>
     </a>
-    <a class="sec-mat-card" href="thing-battery.html"><img class="card-thumb" src="assets/img/battery-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
-      <div class="sec-mat-kind">Биография вещи</div>
-      <div class="sec-mat-name">Биография одной пальчиковой батарейки</div>
-      <div class="sec-mat-desc">Цинк, марганец, графит с трёх континентов ради 2,8 ватт-часа. Почему батарейка — худший способ хранить электричество и почему школьный…</div>
+    <a class="th-card" href="essay-passive-cooling.html" data-scale="home">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Строительство»</span></div>
+      <div class="th-name">Пассивное охлаждение</div>
+      <div class="th-desc">Как сохранить прохладу в доме в жару почти без электричества: тень на окнах, крыша, ночное проветривание, сквозняк и…</div>
+      <div class="th-sc"><span>Дом</span></div>
     </a>
-    <a class="sec-mat-card" href="thing-server.html"><img class="card-thumb" src="assets/img/server-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
-      <div class="sec-mat-kind">Биография вещи</div>
-      <div class="sec-mat-name">Биография одной серверной стойки</div>
-      <div class="sec-mat-desc">Сверхчистая вода, неон для литографии, пятая часть электропотребления Ирландии и десятилетие, когда вычислений стало вшестеро больше, а…</div>
+    <a class="th-card" href="essay-building-technologies.html" data-scale="home">
+      <div class="th-kind">Эссе <span class="th-from">· раздел «Строительство»</span></div>
+      <div class="th-name">Из чего и как строить: технологии, материалы и типы дома</div>
+      <div class="th-desc">Двадцать способов построить дом, который продолжает место, а не борется с ним: земля, солома, камень, дерево, конопля,…</div>
+      <div class="th-sc"><span>Дом</span></div>
     </a>
   </div>
+  <p class="th-empty" hidden>В этом направлении пока нет материалов такого масштаба.</p>
 </section>
-<!-- /ECO:MANAGED:seclist -->
+
+<!-- /ECO:MANAGED:techhub -->
 </main>
 
 <!-- ECO:MANAGED:footer -->
@@ -778,14 +986,14 @@ h2 em { font-style: italic; color: var(--moss); }
         <div class="gf-col-title">Навигация</div>
         <nav class="gf-nav-links">
           <a href="index.html" class="gf-nav-link">Главная</a>
-          <a href="map.html" class="gf-nav-link">Карта связей</a>
           <a href="paths.html" class="gf-nav-link">Тропы чтения</a>
+          <a href="calc.html" class="gf-nav-link">Калькуляторы</a>
+          <a href="bibliography.html" class="gf-nav-link">Библиография</a>
           <a href="tree.html" class="gf-nav-link">Дерево материалов</a>
-          <a href="revisions.html" class="gf-nav-link">Что не подтвердилось</a>
           <a href="thinkers.html" class="gf-nav-link">Указатель имён</a>
           <a href="search.html" class="gf-nav-link">Поиск</a>
           <a href="method.html" class="gf-nav-link">Как устроены материалы</a>
-            <a href="about.html" class="gf-nav-link">О проекте</a>
+          <a href="about.html" class="gf-nav-link">О проекте</a>
           <a href="glossary.html" class="gf-nav-link">Глоссарий</a>
         </nav>
       </div>
@@ -800,32 +1008,10 @@ h2 em { font-style: italic; color: var(--moss); }
   </div>
 </footer>
 <!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
 
 
 <!-- ECO:MANAGED:js -->
-<script src="assets/global.js" defer></script>
+<script src="assets/global.js?v=d02edb25" defer></script>
 <!-- /ECO:MANAGED:js -->
 </body>
 </html>

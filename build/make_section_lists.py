@@ -34,6 +34,9 @@ SECTIONS = {
     "Наука": "section-science.html",
 }
 
+# страницы разделов со своей структурой: общий список «Читать по теме» не нужен
+NO_LIST = {"section-technologies.html"}  # собирается build/make_tech_hub.py
+
 STYLE = """
 <style>
 /* ECO:MANAGED — блок материалов раздела */
@@ -81,6 +84,8 @@ def kind_of(fname):
         s = open(fname, encoding="utf-8").read()
         n = re.search(r"Лаборатория\s*№(\d+)", s)
         return "Лаборатория №%s" % n.group(1) if n else "Лаборатория"
+    if fname.startswith("map-"):
+        return "Интерактивная карта"
     if fname.startswith("revision"):
         return "Ревизия"
     if fname.startswith("thing-"):
@@ -94,7 +99,7 @@ def build():
     buckets = {}
     for f in sorted(glob.glob("essay-*.html") + glob.glob("lab-*.html")
                     + glob.glob("thing-*.html") + glob.glob("number-*.html")
-                    + glob.glob("place-*.html")):
+                    + glob.glob("place-*.html") + glob.glob("map-*.html")):
         if META.get(f, {}).get("noindex"):
             continue
         sec = section_of(f)
@@ -111,8 +116,11 @@ def build():
         s = re.sub(r"\n?<!-- %s:seclist -->.*?<!-- /%s:seclist -->" % (MARK, MARK), "", s, flags=re.S)
         s = re.sub(r"\n?<style>\n/\* %s — блок материалов раздела \*/.*?</style>" % MARK, "", s, flags=re.S)
 
-        if not files:
+        if not files or page in NO_LIST:
             open(page, "w", encoding="utf-8").write(s)
+            if page in NO_LIST:
+                print("  %-32s свой список (make_tech_hub.py)" % page)
+                continue
             print("  %-32s материалов нет" % page)
             continue
 

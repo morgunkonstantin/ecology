@@ -15,15 +15,25 @@ import re
 import sys
 import glob
 
-SITE = "https://morgunkonstantin.github.io/ecology"
+SITE = "https://morgunkonstantin.github.io/ecology-v2"
 MARK = "ECO:MANAGED"
 
 FONTS = ("https://fonts.googleapis.com/css2?"
          "family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400"
-         "&family=Jost:wght@300;400;500&display=swap")
+         "&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
+
+
+def ver(path):
+    """короткий хеш файла: ?v=… в ссылке заставляет браузер взять свежую копию"""
+    import hashlib
+    return hashlib.md5(open(path, "rb").read()).hexdigest()[:8]
+
+
+CSS_V = ver("assets/site.css")
+JS_V = ver("assets/global.js")
 
 with open("build/pages.json", encoding="utf-8") as fh:
     META = json.load(fh)
@@ -172,12 +182,12 @@ def build_head(fname, info, has_twitter_card=False):
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="ЭкоСознание — RSS" href="feed.xml">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v={css_v}">
   <script type="application/ld+json">{ld}</script>
   <script type="application/ld+json">{bc}</script>
 <!-- /{mark}:head -->
 """.format(mark=MARK, url=url, site=SITE, noindex=noindex,
-           og_image=og_image, og_alt=esc(og_alt), twitter_card=twitter_card,
+           og_image=og_image, og_alt=esc(og_alt), css_v=CSS_V, twitter_card=twitter_card,
            ld=json.dumps(ld, ensure_ascii=False, separators=(",", ":")),
            bc=json.dumps(breadcrumb, ensure_ascii=False, separators=(",", ":")))
 
@@ -262,8 +272,8 @@ def patch(fname):
     s = re.sub(r"<script(?![^>]*src)[^>]*>(.*?)</script>", drop, s, flags=re.S)
     s = re.sub(r"\n{3,}", "\n\n", s)
 
-    tag = ('\n<!-- %s:js -->\n<script src="assets/global.js" defer></script>\n'
-           '<!-- /%s:js -->' % (MARK, MARK))
+    tag = ('\n<!-- %s:js -->\n<script src="assets/global.js?v=%s" defer></script>\n'
+           '<!-- /%s:js -->' % (MARK, JS_V, MARK))
     s = s.replace("</body>", tag + "\n</body>", 1)
 
     if s != src:
