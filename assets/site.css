@@ -307,3 +307,462 @@ html body .g-next-section:has(>.block-bg){position:relative;overflow:hidden;isol
   html body .featured-strip:has(>.block-bg),
   html body .featured-article:has(>.block-bg){grid-template-columns:1fr;gap:1.4rem;}
 }
+
+/* ─── Центральная колонка статей шире (23 ноября 2026) ───
+   Эссе, разборы, понятия, «Одно число», «Биография вещи», «Одно место»
+   (article.essay) и лаборатории: колонка по центру 900px вместо 720/840/760,
+   строка текста ≈ 770px. «Из чего и как строить» не трогаем — у неё своя
+   широкая сетка карточек. */
+html body .essay:not(:has(> .cat-intro-grid)),
+html body .lab-body,
+html body .experiment-frame{max-width:900px;}
+
+/* ─── «Читать дальше» на страницах каталога, эссе с инфографикой и лабораториях (23 ноября 2026) ───
+   Те же правила, что у страниц, где блок был и раньше (там они в стилях
+   самой страницы). Здесь — для 49 страниц, куда блок добавлен. */
+.related{background:var(--cream);padding:4rem 4rem;border-top:1px solid rgba(74,124,89,.15);}
+.related-inner{max-width:1100px;margin:0 auto;}
+.related-label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.15);}
+.related-card{background:var(--cream);padding:1.6rem;text-decoration:none;transition:background .25s;}
+.related-card:hover{background:var(--warm);}
+.related-card-kind{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.5rem;}
+.related-card-title{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);line-height:1.3;}
+@media(max-width:720px){.related{padding-left:1.5rem;padding-right:1.5rem;}.related-grid{grid-template-columns:1fr;}}
+
+/* ── Меню цикла статей (build/make_secnav.py) ───────────────────── */
+.secnav{background:var(--warm);border-top:1px solid rgba(74,124,89,.18);padding:3.5rem 4rem 4rem;}
+.secnav-in{max-width:1100px;margin:0 auto;}
+.secnav-head{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.secnav-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--moss);}
+.secnav-title{font-family:'Cormorant Garamond',serif;font-size:1.75rem;font-weight:400;color:var(--ink);line-height:1.2;}
+.secnav-part{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--clay-text);}
+.secnav a{color:var(--ink-light);text-decoration:none;}
+.secnav-series{background:var(--paper);border:1px solid rgba(74,124,89,.2);padding:1.3rem 1.5rem 1.4rem;}
+.secnav-pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:0 0 1.1rem;}
+.secnav-prev,.secnav-next{display:block;padding:.85rem 1rem;border:1px solid rgba(74,124,89,.25);font-family:'Cormorant Garamond',serif;font-size:1.12rem;line-height:1.3;color:var(--ink)!important;transition:background .2s;}
+a.secnav-prev:hover,a.secnav-next:hover{background:var(--warm);}
+.secnav-next{text-align:right;}
+.secnav-prev small,.secnav-next small{display:block;font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);margin-bottom:.25rem;}
+.secnav-pn .is-empty{border:none;}
+.secnav-series-list{list-style:none;padding:0;margin:0;columns:2;column-gap:2.2rem;}
+.secnav-series-list li{break-inside:avoid;margin:0;padding:.21rem 0 .21rem .75rem;font-size:.85rem;line-height:1.4;border-left:2px solid transparent;}
+.secnav-series-list a:hover{color:var(--moss);}
+.secnav .is-current{border-left-color:var(--moss);}
+.secnav .is-current span{color:var(--ink);font-weight:500;}
+@media(max-width:800px){
+  .secnav{padding:2.5rem 1.5rem 3rem;}
+  .secnav-pn{grid-template-columns:1fr;}
+  .secnav-pn .is-empty{display:none;}
+  .secnav-next{text-align:left;}
+  .secnav-series-list{columns:1;}
+}
+@media print{.secnav{display:none;}}
+
+/* Ссылки в тексте и термины глоссария: базовое оформление для страниц, где своё не задано.
+   :where() даёт нулевую специфичность — любые правила страницы важнее. */
+:where(main,article,section,.essay,.lab-body) :where(a:not([class])){color:var(--moss);text-decoration:underline;text-decoration-color:rgba(74,124,89,.45);text-decoration-thickness:1px;text-underline-offset:.18em;}
+:where(main,article,section,.essay,.lab-body) :where(a:not([class])):hover{text-decoration-color:currentColor;}
+:where(a.term){color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text,var(--moss));}
+:where(a.term):hover{border-bottom-style:solid;color:var(--moss);}
+:where(.interlude,.dark-section,.content-section.dark,.featured-strip,.featured-article,.dark-strip) :where(a:not([class])){color:var(--fern);text-decoration-color:rgba(143,188,143,.5);}
+:where(.interlude,.dark-section,.content-section.dark,.featured-strip,.featured-article,.dark-strip) :where(a.term){border-bottom-color:var(--fern);}
+:where(.interlude,.dark-section,.content-section.dark,.featured-strip,.featured-article,.dark-strip) :where(a.term):hover{color:var(--cream);}
+
+/* «На картах споров» — строка в конце материала, пишется build/make_maplinks.py */
+.mapref{max-width:1000px;margin:0 auto;padding:1.4rem 4rem;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;border-top:1px solid rgba(74,124,89,.18);}
+.mapref-l{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-right:.4rem;}
+.mapref a{font-family:'Cormorant Garamond',serif;font-size:1.08rem;color:var(--moss);text-decoration:none;border-bottom:1px dotted rgba(74,124,89,.5);}
+.mapref a:hover{border-bottom-style:solid;}
+@media(max-width:720px){.mapref{padding:1.2rem 1.5rem;}}
+
+/* ─── Самопроверка «Проверьте себя» (build/make_quiz.py) ─────────── */
+.quiz{max-width:760px;margin:3rem auto 2rem;padding:2.2rem 2.4rem 2rem;background:var(--cream,#f3ede3);border:1px solid rgba(74,124,89,.18);}
+.quiz-l{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-text);margin-bottom:.5rem;}
+.quiz h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.9rem;line-height:1.15;margin:0 0 1.4rem;color:var(--ink);}
+.quiz h2 em{color:var(--moss);}
+.qz-list{list-style:none;margin:0;padding:0;counter-reset:qz;}
+.qz{counter-increment:qz;padding:1.2rem 0;border-top:1px solid rgba(74,124,89,.18);}
+.qz-q{font-size:1rem;line-height:1.55;margin:0 0 .8rem;font-weight:500;}
+.qz-q::before{content:counter(qz) ". ";color:var(--sage-text);}
+.qz-opts{display:flex;flex-direction:column;gap:.45rem;}
+.qz-o{display:flex;gap:.7rem;align-items:baseline;text-align:left;font:inherit;font-size:.95rem;line-height:1.45;color:inherit;background:var(--paper,#faf6ef);border:1px solid rgba(74,124,89,.25);border-radius:4px;padding:.6rem .85rem;cursor:pointer;transition:border-color .15s,background .15s;}
+.qz-o:hover{border-color:var(--moss);}
+.qz-k{flex:none;font-size:.72rem;letter-spacing:.08em;color:var(--sage-text);min-width:1em;}
+.qz.done .qz-o{cursor:default;}
+.qz.done .qz-o:hover{border-color:rgba(74,124,89,.25);}
+.qz .qz-o.ok{background:#e3eedf;border-color:#4a7a57;}
+.qz .qz-o.no{background:#f6e3dc;border-color:#b0583f;}
+.qz-o.ok .qz-k::after{content:" ✓";color:#3c6b48;}
+.qz-o.no .qz-k::after{content:" ✗";color:#9a4630;}
+.qz-ex{display:none;margin:.8rem 0 0;font-size:.92rem;line-height:1.6;color:var(--ink-light);}
+.qz.done .qz-ex,.no-js .qz-ex{display:block;}
+.qz-r{font-weight:500;}
+.qz-score{margin:1rem 0 0;font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--moss);}
+.qz-score:empty{display:none;}
+@media(max-width:720px){.quiz{margin:2rem 1rem 1.5rem;padding:1.6rem 1.2rem 1.4rem;}.quiz h2{font-size:1.6rem;}}
+@media print{.qz-ex{display:block;}}
+.quiz .qz-list{padding:0;margin:0;}
+.quiz .qz{margin:0;padding-left:0;padding-right:0;list-style:none;}
+.quiz .qz::before,.quiz .qz::marker{content:none;}
+.quiz .qz-q,.quiz .qz-ex,.quiz .qz-o{font-family:'Jost',sans-serif;letter-spacing:0;}
+.quiz .qz-q{font-size:1rem;font-weight:500;line-height:1.55;}
+.quiz .qz-ex{font-size:.92rem;font-weight:300;line-height:1.6;}
+
+/* ─── Тёмная тема (переключатель в шапке, выбор хранится в localStorage) ───
+   Страница инвертируется по светлоте с сохранением оттенков: invert(.9) даёт не
+   чёрный, а тёмно-тёплый фон. Иллюстрации и фото возвращаются к исходным цветам
+   (чуть приглушёнными). «Острова» — блоки, которые и так тёмные или где текст
+   лежит поверх картинки, — инвертируются обратно целиком и выглядят как в светлой теме. */
+html[data-theme="dark"]{filter:invert(.9) hue-rotate(180deg);background:#faf6ef;}
+html[data-theme="dark"] :is(img,video,picture,iframe,canvas):not(:is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section) *),
+html[data-theme="dark"] :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section){
+  filter:hue-rotate(180deg) invert(1) contrast(1.25);}
+html[data-theme="dark"] :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section) :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section){filter:none;}
+html[data-theme="dark"] .block-bg img{filter:grayscale(1) brightness(.5) contrast(1.05);}
+/* Герой главной: от 1200px текст лежит на иллюстрации — весь блок остаётся светлым «островом» */
+@media(min-width:1200px){
+  html[data-theme="dark"] .hero.home-hero{filter:hue-rotate(180deg) invert(1) contrast(1.25);}
+  html[data-theme="dark"] .hero.home-hero img.home-hero-img{filter:none;}
+}
+@media print{html[data-theme="dark"],html[data-theme="dark"] *{filter:none!important;}}
+.g-theme{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-left:1.2rem;padding:0;background:none;border:1px solid rgba(74,124,89,.25);border-radius:50%;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s;}
+.g-theme:hover{border-color:var(--moss);background:rgba(74,124,89,.06);}
+.g-theme svg{width:16px;height:16px;}
+.g-theme .i-sun{display:none;}
+html[data-theme="dark"] .g-theme .i-sun{display:block;}
+html[data-theme="dark"] .g-theme .i-moon{display:none;}
+@media(max-width:900px){.g-theme{margin-left:auto;margin-right:.2rem;}}
+
+/* ─── Контраст, аудит axe-core (декабрь 2026): всё ≥ 4.5:1 ─────────── */
+:root{--sage-text:#586a54;--clay-text:#855c36;--moss:#426e4f;}
+.gf-col-title,.gf-copy,.gf-bottom-links a{color:#8f9d8c;}
+.gf-tagline{color:#97a693;}
+.gf-nav-link{color:rgba(211,230,208,.8);}
+.fc-kind,.fc-read,.fc-name em{color:#8ab997;}
+.fc-desc{color:#a9b8a8;}
+.term-source,.mapref-l,.map-note{color:var(--sage-text);}
+.term-section,.map-cell-label,.pl-num,.route-n{color:var(--clay-text);}
+.rel-kind,.related-card-kind,.lab-section-label{color:var(--clay-text);}
+html body :is(.fact-step,.map-note,.section-label-num,.signature-meta,.term-rel b){color:var(--sage-text);}
+html body :is(.route-n,.map-cell-label,.facts-aside-label,.column.dont .column-label,.cl-jump .j-l,.cl-form legend){color:var(--clay-text);}
+html body .principle-no{color:var(--sage-text);}
+html body :is(.dark-section,.content-section.dark,.interlude,.dark-strip) .section-label-num{color:#8a9a86;}
+html body .section p.map-note{color:var(--sage-text);}
+html body .g-next-label{color:#8a9a86;}
+/* Выделения с цветом прямо в разметке (<em style="color:var(--fern)">) — на светлом фоне темнее */
+html body em[style*="--fern"],html body em[style*="--clay"]{color:var(--fern-text)!important;}
+html body em[style*="--clay"]{color:var(--clay-text)!important;}
+html body :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.dark,.toc-bar,.featured-strip,.featured-article,.g-next-section) em[style*="--fern"]{color:var(--fern)!important;}
+html body :is(.mc-meta strong,.principle-num,.concept-origin,.topic-num,.research-author,.essay-mini-tag,.mass-label,.plate-sub,.profile-meta-item,.tool-num){color:var(--sage-text);}
+html body :is(.day-time,.chain-where,.cell-num,.obj-name,.mc-label,.ls-label,.hh-p-n,.climate-type,.profile-location){color:var(--clay-text);}
+html body .v-k,html body .v-v{color:#3a6045;}
+:root{--gold-text:#7a5f2f;}
+:root{--fern-text:#43704f;}
+html body :is(.experiment-num,.tech-tag,.tm-era,.research-year,article .mc-label){color:var(--clay-text);}
+html body :is(.season-japanese,.day-timeline-label,.subsection-card-tag){color:var(--sage-text);}
+html body .v-v{color:#3a6045;}
+
+/* ─── Источники: строка-ссылка на библиографию под списком (build/make_biblio.py) ─── */
+.src-all{margin:1.4rem 0 0;font-size:.78rem;letter-spacing:.04em;}
+.src-all a{color:var(--moss);text-decoration:none;border-bottom:1px solid rgba(74,124,89,.35);}
+.src-all a:hover{border-bottom-color:var(--moss);}
+.src-all a::after{content:" →";}
+#src{scroll-margin-top:90px;}
+html body .src-all,html body .src-all a{font-family:'Jost',sans-serif;font-size:.8rem;line-height:1.5;}
+
+/* ECO:SANS-SMALL — мелкий текст (меньше 20px) без засечек; заголовки остаются в Cormorant. Собрано build/sans_small (по замерам). */
+a.g-ov-simple-link:not(#_),
+a.gf-nav-link:not(#_),
+a.secnav-next:not(#_),
+a.secnav-prev:not(#_),
+a.term:not(#_),
+article.essay > p:not(#_),
+aside.mapref > a:not(#_),
+div:not(#_),
+div > a:not(#_),
+div > div.timeline-name:not(#_),
+div.ar-card-h:not(#_),
+div.ar-h3:not(#_),
+div.ar-m > b:not(#_),
+div.audience-card > p:not(#_),
+div.audience-mark:not(#_),
+div.can-col.no > h4:not(#_),
+div.can-col.yes > h4:not(#_),
+div.card-name:not(#_),
+div.cat-line:not(#_),
+div.cell-concept:not(#_),
+div.cell-name:not(#_),
+div.cell-num:not(#_),
+div.cf-val:not(#_),
+div.chain-title:not(#_),
+div.chain-where:not(#_),
+div.climate-name > em:not(#_),
+div.climate-tools:not(#_),
+div.climate-type:not(#_),
+div.co-t-h:not(#_),
+div.co-t-q:not(#_),
+div.column-label:not(#_),
+div.compare-col > h4:not(#_),
+div.compare-col.alt > h4:not(#_),
+div.cp-pr-q:not(#_),
+div.cp-w-h:not(#_),
+div.cycle-name > em:not(#_),
+div.cycle-step:not(#_),
+div.dark-b-in > p:not(#_),
+div.dark-block-inner > p:not(#_),
+div.dark-demo > p:not(#_),
+div.dark-section-inner > p:not(#_),
+div.day-time:not(#_),
+div.dial-text:not(#_),
+div.dial-text > em:not(#_),
+div.diary-text:not(#_),
+div.diary-when:not(#_),
+div.eg-gt:not(#_),
+div.eg-map-k:not(#_),
+div.eg-sc-k:not(#_),
+div.eg-y:not(#_),
+div.el-val:not(#_),
+div.em-note-txt:not(#_),
+div.em-val:not(#_),
+div.emb-name:not(#_),
+div.essay-mini-title:not(#_),
+div.ev-idg-k:not(#_),
+div.ev-leak:not(#_),
+div.ev-step-q:not(#_),
+div.experiment-block > p:not(#_),
+div.experiment-num:not(#_),
+div.fa-bon-h:not(#_),
+div.fa-m.fa-m-a > b:not(#_),
+div.fa-m.fa-m-s > b:not(#_),
+div.fa-m.fa-m-u > b:not(#_),
+div.fa-m.fa-m-w > b:not(#_),
+div.fa-p-h:not(#_),
+div.fa-w-h:not(#_),
+div.facts-aside-label:not(#_),
+div.hh-p-h:not(#_),
+div.hh-r-h:not(#_),
+div.hypothesis > p:not(#_),
+div.idea > p:not(#_),
+div.idx-name:not(#_),
+div.interlude-in > p:not(#_),
+div.interlude-inner > p:not(#_),
+div.j-n:not(#_),
+div.ka-s-bad:not(#_),
+div.ka-s-good:not(#_),
+div.ka-st-h:not(#_),
+div.lab-body > p:not(#_),
+div.lab-sig-author:not(#_),
+div.map-cell-label:not(#_),
+div.map-cell-name:not(#_),
+div.map-cell-name > em:not(#_),
+div.mass-name:not(#_),
+div.mat-cell.name:not(#_),
+div.mat-name:not(#_),
+div.method-name:not(#_),
+div.my-do-h:not(#_),
+div.my-t-q:not(#_),
+div.ns-fn-t:not(#_),
+div.ns-step-t:not(#_),
+div.obj-name:not(#_),
+div.observation > p:not(#_),
+div.os-s-h:not(#_),
+div.os-w-h:not(#_),
+div.os-y:not(#_),
+div.path-label:not(#_),
+div.path-trace:not(#_),
+div.path.could > h4:not(#_),
+div.path.now > h4:not(#_),
+div.pl-name:not(#_),
+div.pl-name > em:not(#_),
+div.plate-name:not(#_),
+div.plate-title:not(#_),
+div.plate-title > em:not(#_),
+div.principle-mark:not(#_),
+div.profile-key:not(#_),
+div.protocol-title:not(#_),
+div.protocol-title > em:not(#_),
+div.protocol-when:not(#_),
+div.provoc > p:not(#_),
+div.provocation > p:not(#_),
+div.pull-quote > p:not(#_),
+div.pull-quote.light > p:not(#_),
+div.pull-quote.reveal.d2 > p:not(#_),
+div.q-question > em:not(#_),
+div.questions > h4:not(#_),
+div.reason-name:not(#_),
+div.recipe-day:not(#_),
+div.recipe-title:not(#_),
+div.recipe-title > em:not(#_),
+div.rel-name:not(#_),
+div.related-card-title:not(#_),
+div.research-year:not(#_),
+div.route-n:not(#_),
+div.rubric-name:not(#_),
+div.sc-t-h:not(#_),
+div.sc-wh:not(#_),
+div.season-japanese:not(#_),
+div.season-mark:not(#_),
+div.sec-mat-name:not(#_),
+div.section-num:not(#_),
+div.setup-name:not(#_),
+div.setup-name > em:not(#_),
+div.sig-a:not(#_),
+div.sig-author:not(#_),
+div.signature-author:not(#_),
+div.soil-block > p:not(#_),
+div.source-block > h3:not(#_),
+div.source-name:not(#_),
+div.spectrum-label:not(#_),
+div.tech-name:not(#_),
+div.tech-name > em:not(#_),
+div.thinker-key:not(#_),
+div.timeline-era:not(#_),
+div.tl-name:not(#_),
+div.tm-event:not(#_),
+div.tm-event > em:not(#_),
+div.tr-ash-arr:not(#_),
+div.tr-vh-arrow:not(#_),
+div.tr-vh-row > b:not(#_),
+div.wt-val:not(#_),
+em.t:not(#_),
+em.term:not(#_),
+em.term > a.gterm:not(#_),
+g > text:not(#_),
+li:not(#_),
+nav.bb-abc > a:not(#_),
+p > a:not(#_),
+p > a.gterm:not(#_),
+p > em:not(#_),
+p.conclusion:not(#_),
+p.gf-tagline:not(#_),
+p.key:not(#_),
+p.see-also:not(#_),
+p.see-also > a:not(#_),
+p.term-def:not(#_),
+p.tl-note:not(#_),
+p.tr-formula:not(#_),
+section.section > p:not(#_),
+small:not(#_),
+span.compare-val:not(#_),
+span.g-dd-name:not(#_),
+span.g-ov-name:not(#_),
+span.gf-sec-name:not(#_),
+span.stage-num:not(#_),
+span.topic-num:not(#_),
+strong:not(#_),
+svg text:not(#_),
+text.node-label:not(#_),
+text.tr-grp:not(#_){font-family:'Jost',sans-serif!important}
+/* крупный текст внутри таких блоков — обратно с засечками */
+div.concept-term > a.gterm:not(#_):not(#_),
+a.ar-card > div.ar-card-n:not(#_):not(#_),
+div.ar-card > div.ar-card-n:not(#_):not(#_),
+div.ar-card.ar-dark > div.ar-card-n:not(#_):not(#_),
+div.ar-card.ar-warn > div.ar-card-n:not(#_):not(#_),
+div.case-stat > div.case-stat-num:not(#_):not(#_),
+div.cat-card > div.cat-name:not(#_):not(#_),
+div.co-f > div.co-f-big:not(#_):not(#_),
+div.co-t > div.co-t-n:not(#_):not(#_),
+div.concept-card > div.concept-term:not(#_):not(#_),
+div.cp-path.cp-bad > div.cp-path-h:not(#_):not(#_),
+div.cp-path.cp-good > div.cp-path-h:not(#_):not(#_),
+div.eg-l.eg-e > div.eg-big:not(#_):not(#_),
+div.eg-l.eg-g > div.eg-big:not(#_):not(#_),
+div.eg-l.eg-s > div.eg-big:not(#_):not(#_),
+div.eg-g > div.eg-gn:not(#_):not(#_),
+div.eg-row > div.eg-row-v:not(#_):not(#_),
+div.era > div.era-h:not(#_):not(#_),
+div.ev-step.ev-s1 > div.ev-step-t:not(#_):not(#_),
+div.ev-step.ev-s2 > div.ev-step-t:not(#_):not(#_),
+div.ev-step.ev-s3 > div.ev-step-t:not(#_):not(#_),
+a.fc.d1 > div.fc-name:not(#_):not(#_),
+a.fc.d2 > div.fc-name:not(#_):not(#_),
+a.fc.d3 > div.fc-name:not(#_):not(#_),
+a.fc.d4 > div.fc-name:not(#_):not(#_),
+a.fc.d5 > div.fc-name:not(#_):not(#_),
+a.fc.d6 > div.fc-name:not(#_):not(#_),
+div.hero-mark > div.hero-mark-text:not(#_):not(#_),
+div.hh-d.hh-d-d > div.hh-d-h:not(#_):not(#_),
+div.hh-d.hh-d-e > div.hh-d-h:not(#_):not(#_),
+div.hh-d.hh-d-m > div.hh-d-h:not(#_):not(#_),
+div.hh-d.hh-d-n > div.hh-d-h:not(#_):not(#_),
+div.hh-p > div.hh-p-n:not(#_):not(#_),
+div.hh-row > div.hh-row-v:not(#_):not(#_),
+div.hh-t.hh-t-mid > div.hh-t-h:not(#_):not(#_),
+div.hh-t.hh-t-red > div.hh-t-h:not(#_):not(#_),
+div.hyper-cell > div.hyper-num:not(#_):not(#_),
+div.ka-a > div.ka-a-k:not(#_):not(#_),
+div.ka-a.ka-a-dark > div.ka-a-k:not(#_):not(#_),
+div.ka-fl.ka-fl-ok > div.ka-fl-h:not(#_):not(#_),
+div.ka-fl.ka-fl-red > div.ka-fl-h:not(#_):not(#_),
+div.ka-row > div.ka-row-v:not(#_):not(#_),
+div.ka-st > div.ka-st-n:not(#_):not(#_),
+div.ka-st.ka-st-last > div.ka-st-n:not(#_):not(#_),
+div.mottainai-strip > div.mottainai-symbol:not(#_):not(#_),
+div.my-t > div.my-t-h:not(#_):not(#_),
+div.my-t.my-t-b > div.my-t-h:not(#_):not(#_),
+div.num-card > div.n-big:not(#_):not(#_),
+div.ns-card > div.ns-card-h:not(#_):not(#_),
+div.ns-fn-c > div.ns-fn-n:not(#_):not(#_),
+div.ns-row > div.ns-row-v:not(#_):not(#_),
+div.ns-step > div.ns-step-n:not(#_):not(#_),
+div.ns-step.ns-step-last > div.ns-step-n:not(#_):not(#_),
+div.ns-vs-col > div.ns-vs-h:not(#_):not(#_),
+div.ns-vs-col.ns-vs-good > div.ns-vs-h:not(#_):not(#_),
+div.number-cell > div.number-val:not(#_):not(#_),
+div.panel.idle > div.ph3:not(#_):not(#_),
+div.practice-card > div.practice-name:not(#_):not(#_),
+div > div.principle-name:not(#_):not(#_),
+div.principle-row > div.principle-no:not(#_):not(#_),
+div.principle > div.principle-num:not(#_):not(#_),
+div.profile-header > div.profile-name:not(#_):not(#_),
+a.psy-intro-card > div.psy-intro-name:not(#_):not(#_),
+a.pt-card > div.pt-name:not(#_):not(#_),
+section.pt-path > div.pt-prem:not(#_):not(#_),
+div.reason-card > div.reason-num:not(#_):not(#_),
+div.route-card > div.route-q:not(#_):not(#_),
+div.sc-r > div.sc-r-n:not(#_):not(#_),
+div.sc-row > div.sc-row-v:not(#_):not(#_),
+div.season > div.season-name:not(#_):not(#_),
+div.sources > div.src-title:not(#_):not(#_),
+a.ss-card > div.ss-name:not(#_):not(#_),
+div.stat-card > div.stat-num:not(#_):not(#_),
+div.term-header > div.term-name:not(#_):not(#_),
+div.thing-block > div.thing-name:not(#_):not(#_),
+div.thinker > div.thinker-name:not(#_):not(#_),
+div.timeline-item > div.timeline-name:not(#_):not(#_),
+div.tl-card > div.tl-when:not(#_):not(#_),
+div.tl-card.human > div.tl-when:not(#_):not(#_),
+div.tl-card.life > div.tl-when:not(#_):not(#_),
+div.tool-card > div.tool-name:not(#_):not(#_),
+div.tool-card > div.tool-num:not(#_):not(#_),
+div.tr-ash-in > div.tr-big:not(#_):not(#_),
+div.tr-eq-cell > div.tr-big:not(#_):not(#_),
+div.tr-eq-cell.tr-dark > div.tr-big:not(#_):not(#_),
+div.tr-eq > div.tr-eq-op:not(#_):not(#_),
+a.tr-next > div.tr-next-t:not(#_):not(#_),
+div.tr-next > div.tr-next-t:not(#_):not(#_),
+div.tr-row > div.tr-row-v:not(#_):not(#_),
+div.fc-name > em:not(#_):not(#_),
+div.practice-name > em:not(#_):not(#_),
+div.principle-name > em:not(#_):not(#_),
+div.route-q > em:not(#_):not(#_),
+div.season-name > em:not(#_):not(#_),
+div.timeline-name > em:not(#_):not(#_),
+div.cl-big > span:not(#_):not(#_),
+div.hero-mark-text > span:not(#_):not(#_),
+svg > text.fig-n:not(#_):not(#_),
+svg > text.tr-root:not(#_):not(#_){font-family:'Cormorant Garamond',serif!important}
+/* спорные места — как было, с засечками */
+.ar-row > .ar-row-v:not(#_):not(#_),
+.v-row.v-status > .v-v:not(#_):not(#_),
+article.essay > p[style*="Cormorant"][style*="font-size:1.25rem"]:not(#_):not(#_),
+html:has(link[rel="canonical"][href$="/section-psychology.html"]) .practice-card > .practice-num:not(#_):not(#_),
+svg text[font-size="22"]:not(#_):not(#_),
+svg text[font-size="26"]:not(#_):not(#_){font-family:'Cormorant Garamond',serif!important}
+/* подвал — как было, с засечками */
+footer.gf .gf-sec-name:not(#_):not(#_),
+footer.gf .gf-nav-link:not(#_):not(#_),
+footer.gf .gf-tagline:not(#_):not(#_){font-family:'Cormorant Garamond',serif!important}
+/* /ECO:SANS-SMALL */

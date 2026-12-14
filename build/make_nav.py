@@ -45,6 +45,9 @@ def apply(nav, footer):
     n = 0
     for f in sorted(glob.glob("*.html")):
         s = open(f, encoding="utf-8").read()
+        orig = s
+        # снимаем старые метки, чтобы повторная сборка ставила ровно по одной
+        s = re.sub(r"\n?<!-- /?%s:(?:nav|footer) -->" % MARK, "", s)
         i = s.find('<div class="g-nav-wrap"')
         if i < 0:
             continue
@@ -57,8 +60,7 @@ def apply(nav, footer):
         if fm:
             new = (new[:fm.start()] + "<!-- %s:footer -->\n" % MARK + footer
                    + "\n<!-- /%s:footer -->" % MARK + new[fm.end():])
-        new = re.sub(r"<!-- %s:(nav|footer) -->\s*<!-- %s:\1 -->" % (MARK, MARK), "", new)
-        if new != s:
+        if new != orig:
             open(f, "w", encoding="utf-8").write(new)
             n += 1
     return n

@@ -10,7 +10,7 @@
 <title>Никто не спасает планету в одиночку — ЭкоСознание</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/base.css">
 <style>
 .essay-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:2rem;}
@@ -33,6 +33,13 @@
 .num-card .n-big{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
 .num-card .n-lbl{font-size:.74rem;line-height:1.5;color:var(--ink-light);}
 .principles-list{margin:2.5rem 0;border-left:2px solid var(--fern);padding-left:2rem;}
+.principle{display:grid;grid-template-columns:3.2rem 1fr;gap:1.2rem;align-items:baseline;padding:1.1rem 0;border-bottom:1px solid rgba(74,124,89,.14);}
+.principle:last-child{border-bottom:none;}
+.principle-num{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;font-style:italic;color:var(--sage);line-height:1;}
+.principle-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:400;color:var(--ink);line-height:1.3;margin-bottom:.35rem;}
+.principle-name em{font-style:italic;color:var(--moss);}
+.principle-desc{font-size:.92rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:600px){.principles-list{padding-left:1.2rem;}.principle{grid-template-columns:2.2rem 1fr;gap:.8rem;}}
 .pl-item{margin-bottom:1.6rem;position:relative;}
 .pl-item:last-child{margin-bottom:0;}
 .pl-item::before{content:'';position:absolute;left:-2.15rem;top:.5rem;width:9px;height:9px;border-radius:50%;background:var(--moss);}
@@ -77,32 +84,38 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
 .quiz li:last-child{margin-bottom:0;}
 </style>
 <!-- ECO:MANAGED:head -->
-  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology/essay-community-power.html">
-  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology/essay-community-power.html">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/essay-community-power.html">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/essay-community-power.html">
   <meta property="og:site_name" content="ЭкоСознание">
-  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology/assets/img/community-power-og.jpg">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/community-power-og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Соседи вместе устанавливают солнечные панели; рядом общая мастерская с инструментами, теплица и грядки.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://morgunkonstantin.github.io/ecology/assets/img/community-power-og.jpg">
+  <meta name="twitter:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/community-power-og.jpg">
   <meta name="theme-color" content="#faf6ef">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="ЭкоСознание — RSS" href="feed.xml">
-  <link rel="stylesheet" href="assets/site.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Никто не спасает планету в одиночку","headline":"Никто не спасает планету в одиночку","description":"Почему индивидуальная ответственность оказалась удобной идеей — и что происходит там, где люди объединяются. Текст, потерянный между июльской версией сайта и репозиторием, возвращён.","inLanguage":"ru-RU","url":"https://morgunkonstantin.github.io/ecology/essay-community-power.html","isPartOf":{"@type":"WebSite","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology/"},"publisher":{"@type":"Organization","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology/"},"datePublished":"2026-07-26","image":"https://morgunkonstantin.github.io/ecology/assets/img/community-power-og.jpg","author":{"@type":"Organization","name":"ЭкоСознание"},"articleSection":"Сообщество"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://morgunkonstantin.github.io/ecology/"},{"@type":"ListItem","position":2,"name":"Сообщество","item":"https://morgunkonstantin.github.io/ecology/section-community.html"},{"@type":"ListItem","position":3,"name":"Никто не спасает планету в одиночку","item":"https://morgunkonstantin.github.io/ecology/essay-community-power.html"}]}</script>
+  <link rel="stylesheet" href="assets/site.css?v=0c4f1a17">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Никто не спасает планету в одиночку","headline":"Никто не спасает планету в одиночку","description":"Почему индивидуальная ответственность оказалась удобной идеей — и что происходит там, где люди объединяются. Текст, потерянный между июльской версией сайта и репозиторием, возвращён.","inLanguage":"ru-RU","url":"https://morgunkonstantin.github.io/ecology-v2/essay-community-power.html","isPartOf":{"@type":"WebSite","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology-v2/"},"publisher":{"@type":"Organization","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology-v2/"},"datePublished":"2026-07-26","image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/community-power-og.jpg","author":{"@type":"Organization","name":"ЭкоСознание"},"articleSection":"Сообщество"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://morgunkonstantin.github.io/ecology-v2/"},{"@type":"ListItem","position":2,"name":"Сообщество","item":"https://morgunkonstantin.github.io/ecology-v2/section-community.html"},{"@type":"ListItem","position":3,"name":"Никто не спасает планету в одиночку","item":"https://morgunkonstantin.github.io/ecology-v2/essay-community-power.html"}]}</script>
 <!-- /ECO:MANAGED:head -->
+<meta name="robots" content="noindex, nofollow">
 </head>
 <body>
+<!-- ECO:STAGING -->
+<div class="eco-staging" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#7a4f2e;color:#fff;font:400 13px/1.4 'Jost',sans-serif;padding:6px 16px;text-align:center;letter-spacing:.02em;">Тестовая версия сайта · <a href="https://morgunkonstantin.github.io/ecology-v2/essay-community-power.html" style="color:#fff;text-decoration:underline;">открыть эту страницу на основном сайте</a></div>
+<style>body{padding-bottom:32px;}@media print{.eco-staging{display:none!important;}}</style>
+<!-- /ECO:STAGING -->
 <a class="skip-link" href="#content">Перейти к содержанию</a>
 
 <!-- ECO:MANAGED:nav -->
-<div class="g-nav-wrap" id="gNavWrap">
-  <div class="g-nav">
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Основное меню">
     <a href="index.html" class="g-logo">
       <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
       <span class="g-logo-text">Эко<em>Сознание</em></span>
@@ -130,6 +143,10 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
       </li>
       <li><a href="about.html">О проекте</a></li>
     </ul>
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
     <button class="g-burger" id="gBurger" aria-label="Меню">
       <span></span><span></span><span></span>
     </button>
@@ -170,33 +187,11 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
   </div>
 </div>
 <!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
 <main id="content" tabindex="-1">
 <!-- ECO:MANAGED:breadcrumb -->
 <nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a> <span class="bc-sep">→</span> <a href="section-community.html">Сообщество</a> <span class="bc-sep">→</span> <span class="bc-current">Никто не спасает планету в одиночку</span></nav>
 <!-- /ECO:MANAGED:breadcrumb -->
 
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
 <figure class="hero-cover hero-cover--essay" style="--cover-x-mobile:15%;">
   <img src="assets/img/community-power-hero-2000.webp"
        srcset="assets/img/community-power-hero-1200.webp 1200w, assets/img/community-power-hero-2000.webp 2000w"
@@ -408,6 +403,14 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
   <div class="rel-in">
     <div class="rel-label">Читать дальше</div>
     <div class="rel-grid">
+      <a href="essay-sociology-basics.html" class="rel-card"><img class="card-thumb" src="assets/img/sociology-basics-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="rel-kind">Эссе · Сообщество</div>
+        <div class="rel-name">Основы социологии: от Конта до Гидденса</div>
+      </a>
+      <a href="essay-psychology-basics.html" class="rel-card"><img class="card-thumb" src="assets/img/psychology-basics-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="rel-kind">Эссе · Психология</div>
+        <div class="rel-name">Основы психологии: от Фрейда до когнитивных искажений</div>
+      </a>
       <a href="essay-forest-activism.html" class="rel-card"><img class="card-thumb" src="assets/img/forest-activism-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
         <div class="rel-kind">Эссе · Стиль жизни</div>
         <div class="rel-name">Лесной активизм: вырастить лес своими руками</div>
@@ -432,6 +435,9 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
   </div>
 </section>
 
+<!-- ECO:MANAGED:mapref -->
+<aside class="mapref" aria-label="На картах споров"><span class="mapref-l">На картах споров</span><a href="map-ecology.html#p-ostrom" title="Карта экологической мысли">Элинор Остром</a><a href="map-ecology.html#p-hardin" title="Карта экологической мысли">Гаррет Хардин</a></aside>
+<!-- /ECO:MANAGED:mapref -->
 </main>
 
 <!-- ECO:MANAGED:footer -->
@@ -466,14 +472,14 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
         <div class="gf-col-title">Навигация</div>
         <nav class="gf-nav-links">
           <a href="index.html" class="gf-nav-link">Главная</a>
-          <a href="map.html" class="gf-nav-link">Карта связей</a>
           <a href="paths.html" class="gf-nav-link">Тропы чтения</a>
+          <a href="calc.html" class="gf-nav-link">Калькуляторы</a>
+          <a href="bibliography.html" class="gf-nav-link">Библиография</a>
           <a href="tree.html" class="gf-nav-link">Дерево материалов</a>
-          <a href="revisions.html" class="gf-nav-link">Что не подтвердилось</a>
           <a href="thinkers.html" class="gf-nav-link">Указатель имён</a>
           <a href="search.html" class="gf-nav-link">Поиск</a>
           <a href="method.html" class="gf-nav-link">Как устроены материалы</a>
-            <a href="about.html" class="gf-nav-link">О проекте</a>
+          <a href="about.html" class="gf-nav-link">О проекте</a>
           <a href="glossary.html" class="gf-nav-link">Глоссарий</a>
         </nav>
       </div>
@@ -488,32 +494,10 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
   </div>
 </footer>
 <!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
 
 
 <!-- ECO:MANAGED:js -->
-<script src="assets/global.js" defer></script>
+<script src="assets/global.js?v=d02edb25" defer></script>
 <!-- /ECO:MANAGED:js -->
 </body>
 </html>

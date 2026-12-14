@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<meta charset="UTF-8">
+<meta name="description" content="Большой обзор социологии в хронологическом порядке: Конт, Спенсер, Маркс, Дюркгейм, Вебер, три парадигмы, Парсонс и Мертон, теория конфликта, символический интеракционизм, конструктивизм, теория элит, общественное мнение, Франкфуртская школа, Бурдьё и Гидденс — и что всё это значит для экологии.">
+<meta property="og:title" content="Основы социологии: от Конта до Гидденса">
+<meta property="og:description" content="Большой обзор социологии в хронологическом порядке: Конт, Спенсер, Маркс, Дюркгейм, Вебер, три парадигмы, Парсонс и Мертон, теория конфликта, символический интеракционизм, конструктивизм, теория элит, общественное мнение, Франкфуртская школа, Бурдьё и Гидденс — и что всё это значит для экологии.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Основы социологии: от Конта до Гидденса — ЭкоСознание</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+.methods-table{margin:2rem 0;border:1px solid rgba(74,124,89,.15);overflow-x:auto;}
+.methods-row{display:grid;grid-template-columns:180px repeat(4,1fr);gap:0;border-bottom:1px solid rgba(74,124,89,.1);min-width:760px;}
+.methods-row:last-child{border-bottom:none;}
+.methods-row.header{background:var(--ink);}
+.methods-row.header > div{color:var(--sage);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:.9rem 1rem;}
+.methods-row > div{background:var(--paper);padding:.95rem 1rem;font-size:.85rem;color:var(--ink-light);line-height:1.5;border-right:1px solid rgba(74,124,89,.08);}
+.content-section.alt .methods-row > div{background:var(--cream);}
+.methods-row > div:last-child{border-right:none;}
+.methods-row > .method-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.methods-row.header > .method-name{color:var(--sage);font-style:normal;}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.season-card{background:var(--paper);padding:1.8rem 1.5rem;transition:background .25s;display:flex;flex-direction:column;}
+.content-section.alt .season-card{background:var(--cream);}
+.season-card:hover{background:var(--warm);}
+.season-icon{font-size:1.9rem;margin-bottom:.7rem;line-height:1;}
+.season-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink);margin-bottom:.2rem;}
+.season-name em{font-style:italic;color:var(--moss);}
+.season-months{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem;}
+.season-actions{font-size:.83rem;line-height:1.7;color:var(--ink-light);margin-bottom:.8rem;}
+.season-watch{font-size:.78rem;line-height:1.6;color:var(--ink-light);padding-top:.7rem;border-top:1px dashed rgba(74,124,89,.18);margin-top:auto;}
+.season-watch strong{color:var(--rust);font-weight:400;}
+.timeline{margin:2rem 0;position:relative;border-left:1px solid rgba(74,124,89,.2);padding-left:2rem;}
+.timeline-item{margin-bottom:2rem;position:relative;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:.3rem;width:9px;height:9px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 3px var(--paper);}
+.content-section.alt .timeline-item::before{box-shadow:0 0 0 3px var(--cream);}
+.timeline-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.4rem;}
+.timeline-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);margin-bottom:.5rem;line-height:1.3;}
+.timeline-name em{font-style:italic;color:var(--moss);}
+.timeline-desc{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+.timeline-desc em{font-style:italic;color:var(--moss);}
+.case-block{background:var(--ink);padding:4rem 3.5rem;margin:2rem 0;}
+.case-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;}
+.case-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--cream);line-height:1.25;margin-bottom:1.3rem;}
+.case-block h3 em{font-style:italic;color:var(--fern);}
+.case-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;color:rgba(211,230,208,.75);margin-bottom:1rem;}
+.case-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);}
+.case-stat{background:rgba(255,255,255,.04);padding:1.4rem 1.2rem;text-align:center;}
+.case-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--fern);font-weight:300;line-height:1;margin-bottom:.4rem;}
+.case-stat-lbl{font-size:.72rem;color:rgba(211,230,208,.65);line-height:1.5;}
+.case-link{display:inline-flex;align-items:center;gap:.6rem;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fern);text-decoration:none;border-bottom:1px solid rgba(110,168,126,.4);padding-bottom:.3rem;margin-top:1rem;}
+.case-link:hover{border-color:var(--fern);}
+@media(max-width:800px){ .case-inner{grid-template-columns:1fr;gap:2rem;} .case-block{padding:2.5rem 1.5rem;} .seasons-grid{grid-template-columns:1fr 1fr;} .methods-row{grid-template-columns:140px repeat(4,1fr);min-width:660px;} }
+@media(max-width:540px){ .seasons-grid{grid-template-columns:1fr;} .case-stats{grid-template-columns:1fr 1fr;} }
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.cycle-card{background:var(--paper);padding:1.8rem 1.6rem;text-align:center;transition:background .25s;}
+.content-section.alt .cycle-card{background:var(--cream);}
+.cycle-card:hover{background:var(--warm);}
+.cycle-step{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.cycle-icon{font-size:2rem;margin-bottom:.8rem;line-height:1;}
+.cycle-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.5rem;}
+.cycle-name em{font-style:italic;color:var(--moss);}
+.cycle-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.can-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0;}
+.can-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:400;margin-bottom:1rem;}
+.can-col.yes h4{color:var(--moss);}
+.can-col.no h4{color:var(--rust);}
+.can-list{list-style:none;display:flex;flex-direction:column;gap:0;}
+.can-item{font-size:.85rem;line-height:1.6;color:var(--ink-light);padding:.45rem 0;border-bottom:1px dashed rgba(74,124,89,.12);}
+.can-item:last-child{border-bottom:none;}
+.can-item::before{margin-right:.5rem;}
+.can-col.yes .can-item::before{content:'✓';color:var(--fern);}
+.can-col.no .can-item::before{content:'✗';color:var(--rust);}
+.soil-block{background:var(--ink);padding:4rem 3.5rem;margin:3rem 0;}
+.soil-inner{max-width:720px;margin:0 auto;}
+.soil-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;font-style:italic;color:var(--cream);line-height:1.3;margin-bottom:1.5rem;}
+.soil-block h3 em{color:var(--fern);}
+.soil-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(211,230,208,.75);margin-bottom:1.2rem;}
+.soil-block p:last-child{margin-bottom:0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.stat-card{background:var(--paper);padding:1.6rem 1.2rem;text-align:center;}
+.content-section.alt .stat-card{background:var(--cream);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.q-list{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;}
+.q-item{padding:1.2rem 0;border-bottom:1px solid rgba(74,124,89,.1);}
+.q-item:last-child{border-bottom:none;}
+.q-question{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem;font-weight:400;}
+.q-question em{font-style:italic;color:var(--moss);}
+.q-answer{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:800px){ .cycle-grid{grid-template-columns:1fr 1fr;} .can-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .soil-block{padding:2.5rem 1.5rem;} }
+@media(max-width:540px){ .cycle-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+.section-num{font-family:'Cormorant Garamond',serif;font-size:0.85rem;letter-spacing:0.3em;color:var(--moss);margin-bottom:1rem;font-style:italic;}
+.disc-meta{font-family:'Jost',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:var(--ink-light);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(74,124,89,0.15);font-weight:300;line-height:1.7;}
+.content-section p{font-size:1rem;line-height:1.85;color:var(--ink);margin-top:1.2rem;}
+.content-section p strong{color:var(--moss);font-weight:500;}
+.content-section p em{font-style:italic;color:var(--ink-light);}
+.content-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:0.5rem;}
+.content-section h2 em{color:var(--moss);font-style:italic;display:block;}
+</style>
+
+<style>
+/* ── Источники: единый блок для всех эссе и лабораторий ── */
+.sources{margin:5rem 0 0;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.2);}
+.src-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;margin-bottom:1.6rem;}
+.src-title small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--clay-text);font-weight:400;margin-bottom:.6rem;}
+.src-list{list-style:none;counter-reset:src;padding:0;margin:0;}
+.src-list li{position:relative;padding-left:2.4rem;margin-bottom:1.1rem;font-size:.86rem;
+  line-height:1.7;color:var(--ink-light);}
+.src-list li::before{counter-increment:src;content:counter(src,decimal-leading-zero);
+  position:absolute;left:0;top:.15rem;font-family:'Jost',sans-serif;font-size:.66rem;
+  letter-spacing:.1em;color:var(--sage-text);}
+.src-a{color:var(--ink);}
+/* ── Ссылка на термин глоссария ── */
+a.term{color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text);}
+a.term:hover{border-bottom-style:solid;color:var(--moss);}
+/* ── Вопросы-врезка ── */
+.quiz{background:var(--warm);padding:2.2rem 2.4rem;margin:2.5rem 0;border-left:3px solid var(--moss);}
+.quiz ol{margin:0;padding-left:1.4rem;}
+.quiz li{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.6;
+  color:var(--ink);margin-bottom:.9rem;}
+.quiz li:last-child{margin-bottom:0;}
+</style>
+<!-- ECO:MANAGED:head -->
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/essay-sociology-basics.html">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/essay-sociology-basics.html">
+  <meta property="og:site_name" content="ЭкоСознание">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/sociology-basics-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Люди разного возраста за общим столом на площади, под землёй их связывают общие корни.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/sociology-basics-og.jpg">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="ЭкоСознание — RSS" href="feed.xml">
+  <link rel="stylesheet" href="assets/site.css?v=0c4f1a17">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Основы социологии","headline":"Основы социологии","description":"Большой обзор социологии в хронологическом порядке: Конт, Спенсер, Маркс, Дюркгейм, Вебер, три парадигмы, Парсонс и Мертон, теория конфликта, символический интеракционизм, конструктивизм, теория элит, общественное мнение, Франкфуртская школа, Бурдьё и Гидденс — и что всё это значит для экологии.","inLanguage":"ru-RU","url":"https://morgunkonstantin.github.io/ecology-v2/essay-sociology-basics.html","isPartOf":{"@type":"WebSite","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology-v2/"},"publisher":{"@type":"Organization","name":"ЭкоСознание","url":"https://morgunkonstantin.github.io/ecology-v2/"},"datePublished":"2026-11-10","image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/sociology-basics-og.jpg","author":{"@type":"Organization","name":"ЭкоСознание"},"articleSection":"Сообщество"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://morgunkonstantin.github.io/ecology-v2/"},{"@type":"ListItem","position":2,"name":"Сообщество","item":"https://morgunkonstantin.github.io/ecology-v2/section-community.html"},{"@type":"ListItem","position":3,"name":"Основы социологии","item":"https://morgunkonstantin.github.io/ecology-v2/essay-sociology-basics.html"}]}</script>
+<!-- /ECO:MANAGED:head -->
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<!-- ECO:STAGING -->
+<div class="eco-staging" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#7a4f2e;color:#fff;font:400 13px/1.4 'Jost',sans-serif;padding:6px 16px;text-align:center;letter-spacing:.02em;">Тестовая версия сайта · <a href="https://morgunkonstantin.github.io/ecology-v2/essay-sociology-basics.html" style="color:#fff;text-decoration:underline;">открыть эту страницу на основном сайте</a></div>
+<style>body{padding-bottom:32px;}@media print{.eco-staging{display:none!important;}}</style>
+<!-- /ECO:STAGING -->
+<a class="skip-link" href="#content">Перейти к содержанию</a>
+
+<!-- ECO:MANAGED:nav -->
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Основное меню">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Эко<em>Сознание</em></span>
+    </a>
+    <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          Разделы
+          <svg class="g-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="g-dropdown">
+          <a href="section-philosophy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Философия</span><span class="g-dd-num">01</span></a>
+          <a href="section-psychology.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-dd-name">Психология</span><span class="g-dd-num">02</span></a>
+          <a href="section-lifestyle.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="g-dd-name">Стиль жизни</span><span class="g-dd-num">03</span></a>
+          <a href="section-technologies.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-dd-name">Технологии</span><span class="g-dd-num">04</span></a>
+          <a href="section-food.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-dd-name">Питание</span><span class="g-dd-num">05</span></a>
+          <a href="section-architecture.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-dd-name">Архитектура</span><span class="g-dd-num">06</span></a>
+          <a href="section-economy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Экономика</span><span class="g-dd-num">07</span></a>
+          <a href="section-education.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-dd-name">Образование</span><span class="g-dd-num">08</span></a>
+          <a href="section-community.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Сообщество</span><span class="g-dd-num">09</span></a>
+          <a href="section-travel.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-dd-name">Путешествия</span><span class="g-dd-num">10</span></a>
+          <a href="section-health.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Здоровье</span><span class="g-dd-num">11</span></a>
+          <a href="section-science.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-dd-name">Наука</span><span class="g-dd-num">12</span></a>
+        </div>
+      </li>
+      <li><a href="about.html">О проекте</a></li>
+    </ul>
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section">
+    <div class="g-ov-label">Разделы</div>
+    <div class="g-ov-grid">
+      <a href="section-philosophy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Философия</span></a>
+      <a href="section-psychology.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-ov-name">Психология</span></a>
+      <a href="section-lifestyle.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/></svg></span><span class="g-ov-name">Стиль жизни</span></a>
+      <a href="section-technologies.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-ov-name">Технологии</span></a>
+      <a href="section-food.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-ov-name">Питание</span></a>
+      <a href="section-architecture.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-ov-name">Архитектура</span></a>
+      <a href="section-economy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Экономика</span></a>
+      <a href="section-education.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-ov-name">Образование</span></a>
+      <a href="section-community.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Сообщество</span></a>
+      <a href="section-travel.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-ov-name">Путешествия</span></a>
+      <a href="section-health.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Здоровье</span></a>
+      <a href="section-science.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-ov-name">Наука</span></a>
+    </div>
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">Навигация</div>
+    <div class="g-ov-simple-links">
+      <a href="index.html" class="g-ov-simple-link">Главная</a>
+      <a href="map.html" class="g-ov-simple-link">Карта связей</a>
+      <a href="contents.html" class="g-ov-simple-link">Все материалы</a>
+      <a href="revisions.html" class="g-ov-simple-link">Что не подтвердилось</a>
+      <a href="search.html" class="g-ov-simple-link">Поиск</a>
+      <a href="paths.html" class="g-ov-simple-link">Тропы чтения</a>
+      <a href="tree.html" class="g-ov-simple-link">Дерево материалов</a>
+      <a href="thinkers.html" class="g-ov-simple-link">Указатель имён</a>
+      <a href="about.html" class="g-ov-simple-link">О проекте</a>
+    </div>
+  </div>
+</div>
+<!-- /ECO:MANAGED:nav -->
+<main id="content" tabindex="-1">
+<!-- ECO:MANAGED:breadcrumb -->
+<nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a> <span class="bc-sep">→</span> <a href="section-community.html">Сообщество</a> <span class="bc-sep">→</span> <span class="bc-current">Основы социологии</span></nav>
+<!-- /ECO:MANAGED:breadcrumb -->
+
+<figure class="hero-cover" style="--cover-x-mobile:50%;">
+  <img src="assets/img/sociology-basics-hero-2000.webp"
+       srcset="assets/img/sociology-basics-hero-1200.webp 1200w, assets/img/sociology-basics-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="714" fetchpriority="high" decoding="async"
+       alt="Люди разного возраста за общим столом на площади, под землёй их связывают общие корни.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Большое обзорное эссе · Сообщество</div>
+    <h1>Основы социологии:<br><em>от Конта</em><br>до Гидденса</h1>
+    <p class="hero-lead">Почему общество не распадается, хотя каждый тянет в свою сторону? Почему люди одного круга похоже одеваются, голосуют и мечтают? Кто на самом деле принимает решения, откуда берутся наши «собственные» мнения и почему то, что кажется естественным, в другой стране или эпохе выглядит странным? Социология задаёт эти вопросы уже почти двести лет. Этот обзор — путешествие по её главным фигурам и подходам в хронологическом порядке: от Огюста Конта, придумавшего само слово «социология», до Энтони Гидденса, нашего современника. Карта ниже — оглавление: нажмите на любую карточку, чтобы перейти к главе.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">Что внутри</div><div class="meta-value">Классики · три парадигмы · функционализм · теория конфликта · символический интеракционизм · конструктивизм · элиты · общественное мнение · критическая теория · Бурдьё · Гидденс · три вектора и пять уроков</div></div>
+    <div><div class="meta-label">Главный вопрос</div><div class="meta-value">Структура или человек: общество делает нас — или мы делаем общество?</div></div>
+    <div><div class="meta-label">Для экологии</div><div class="meta-value">Почему экологические проблемы — это прежде всего проблемы общественного устройства</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#context" class="active">Контекст</a>
+  <a href="#map">Карта</a>
+  <a href="#s-comte">Классики</a>
+  <a href="#s-paradigms">Три парадигмы</a>
+  <a href="#s-parsons">XX век</a>
+  <a href="#s-bourdieu">Синтез</a>
+  <a href="#s-synthesis">Уроки</a>
+  <a href="#ecology">Экология</a>
+  <a href="#honest">Честный взгляд</a>
+  <a href="#outro">Итог</a>
+</div>
+
+<section class="content-section" id="context">
+  <div style="max-width:820px;">
+    <div class="section-num">XVIII–XIX века</div>
+    <div class="disc-meta">почему социология появилась именно тогда</div>
+    <h2>Мир, который <em>рушился на глазах</em></h2>
+    <p>Социология не появилась на пустом месте. Во второй половине XVIII века в Англии началась промышленная революция, которая затем охватила Бельгию, Францию, США, Германию и постепенно весь мир. Везде она шла с разной скоростью, но суть была одна: за несколько поколений рухнул порядок, существовавший веками. Появились фабрики и миллионы наёмных рабочих, выросли огромные города, не похожие на деревню, возникли состояния, нажитые «из низов». Великая французская революция и волны революций XIX века подорвали власть королей и аристократии, появились республики, партии, газеты, массовая политика. Новые вкусы, мода и мораль теснили традицию; религия и привычные представления о семье и роли женщины всё чаще становились предметом спора.</p>
+    <p>Прежний мир сословий был понятен: кем родился, тем и умрёшь, каждый знает своё место. Новый мир был подвижным, тревожным и непонятным. Одновременно естественные науки демонстрировали поразительную силу. После Коперника, Кеплера, Галилея и Ньютона, Везалия и Гарвея, Линнея и Ламарка, Лейбница и Лапласа образованные люди уже не могли смотреть на мир глазами средневековой картины мира: он подчинялся законам, которые можно открыть и описать математически.</p>
+    <p>На стыке этих двух потрясений и родилась мысль: а нельзя ли так же научно изучать само общество — его законы, его кризисы, его будущее? Так появилась социология. О том, как менялась научная картина мира, мы подробно писали в эссе <a href="essay-nauchnaya-kartina-mira.html">«Как менялась научная картина мира»</a>.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="map">
+  <div style="max-width:920px;">
+    <div class="section-num">1830–1984</div>
+    <div class="disc-meta">нажмите на карточку, чтобы перейти к главе</div>
+    <h2>Карта <em>социологии</em></h2>
+    <div class="ar-panel">
+      <div class="ar-sub">Главные фигуры и подходы социологии</div>
+      <div class="soc-legend"><span><i style="background:#4a7c59"></i>позитивизм и функционализм</span><span><i style="background:#c5364a"></i>теория конфликта и критика</span><span><i style="background:#6e8fa8"></i>интерпретативная социология</span><span><i style="background:#b8924a"></i>элиты и общественное мнение</span><span><i style="background:#8a6a3e"></i>синтез</span></div>
+      <div class="ar-grid ar-g4 hist-nav">
+        <a class="ar-card" href="#s-comte" style="--c:#4a7c59"><div class="ar-card-n">1830–1842</div><div class="ar-card-h">Огюст Конт</div><div class="ar-card-d">позитивизм, три стадии, пирамида наук</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-spencer" style="--c:#4a7c59"><div class="ar-card-n">1876–1896</div><div class="ar-card-h">Герберт Спенсер</div><div class="ar-card-d">общество как организм, эволюция, институты</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-marx" style="--c:#c5364a"><div class="ar-card-n">1848–1867</div><div class="ar-card-h">Карл Маркс</div><div class="ar-card-d">базис и надстройка, классы, формации</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-durkheim" style="--c:#4a7c59"><div class="ar-card-n">1893–1897</div><div class="ar-card-h">Эмиль Дюркгейм</div><div class="ar-card-d">социальные факты, солидарность, самоубийство</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-weber" style="--c:#6e8fa8"><div class="ar-card-n">1904–1922</div><div class="ar-card-h">Макс Вебер</div><div class="ar-card-d">понимающая социология, социальное действие, идеальный тип</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-paradigms" style="--c:#3d5240"><div class="ar-card-n">три пути</div><div class="ar-card-h">Три парадигмы</div><div class="ar-card-d">функционализм, конфликт, интерпретация; макро и микро</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-parsons" style="--c:#4a7c59"><div class="ar-card-n">1937–1951</div><div class="ar-card-h">Толкотт Парсонс</div><div class="ar-card-d">общество как система, четыре функции AGIL</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-merton" style="--c:#4a7c59"><div class="ar-card-n">1938–1949</div><div class="ar-card-h">Роберт Мертон</div><div class="ar-card-d">латентные функции, типы девиантного поведения</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-conflict" style="--c:#c5364a"><div class="ar-card-n">1956–1959</div><div class="ar-card-h">Козер и Дарендорф</div><div class="ar-card-d">польза конфликта, власть и её регулирование</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-interaction" style="--c:#6e8fa8"><div class="ar-card-n">1934–1959</div><div class="ar-card-h">Мид, Блумер, Гофман</div><div class="ar-card-d">символический интеракционизм</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-construct" style="--c:#6e8fa8"><div class="ar-card-n">1966</div><div class="ar-card-h">Бергер и Лукман</div><div class="ar-card-d">социальное конструирование реальности</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-elites" style="--c:#b8924a"><div class="ar-card-n">1896–1911</div><div class="ar-card-h">Моска, Парето, Михельс</div><div class="ar-card-d">теория элит, железный закон олигархии</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-opinion" style="--c:#b8924a"><div class="ar-card-n">1922–1944</div><div class="ar-card-h">Липпман, Бернейс, Лазарсфельд</div><div class="ar-card-d">общественное мнение, стереотипы, лидеры мнений</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-critical" style="--c:#c5364a"><div class="ar-card-n">1937–1964</div><div class="ar-card-h">Франкфуртская школа</div><div class="ar-card-d">критическая теория, культурная индустрия, одномерный человек</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-bourdieu" style="--c:#8a6a3e"><div class="ar-card-n">1979</div><div class="ar-card-h">Пьер Бурдьё</div><div class="ar-card-d">поля, виды капитала, габитус</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-giddens" style="--c:#8a6a3e"><div class="ar-card-n">1984</div><div class="ar-card-h">Энтони Гидденс</div><div class="ar-card-d">теория структурации, дуальность структуры</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#s-synthesis" style="--c:#3d5240"><div class="ar-card-n">синтез</div><div class="ar-card-h">Три вектора и пять уроков</div><div class="ar-card-d">порядок, конфликт, смысл — и что из этого взять себе</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#ecology" style="--c:#3d5240"><div class="ar-card-n">экология</div><div class="ar-card-h">Социология и экология</div><div class="ar-card-d">почему экологический кризис — социальный</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#honest" style="--c:#3d5240"><div class="ar-card-n">критика</div><div class="ar-card-h">Честный взгляд</div><div class="ar-card-d">что не подтвердилось и чего не хватает канону</div><span class="hist-go">читать →</span></a>
+        <a class="ar-card" href="#outro" style="--c:#3d5240"><div class="ar-card-n">итог</div><div class="ar-card-h">Общество делает нас</div><div class="ar-card-d">итог, что почитать и источники</div><span class="hist-go">читать →</span></a>
+      </div>
+      <div class="ar-cap">Даты — по ключевым работам · порядок карточек — порядок глав: сначала классики, затем парадигмы XX века, попытки синтеза и итоговые главы</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="s-comte">
+  <div style="max-width:880px;">
+    <div class="section-num">1830–1842 · Франция</div>
+    <div class="disc-meta">отец социологии</div>
+    <h2>Огюст Конт: <em>позитивизм</em></h2>
+    <p>Огюст Конт своими глазами видел, как меняется французское общество после революции, и был очарован доказательной мощью естественных наук. В шеститомном «Курсе позитивной философии» (1830–1842) он предложил изучать общество так же, как физика, астрономия и биология изучают природу, и придумал для новой науки имя — социология.</p>
+    <p>Свой подход Конт назвал <strong>позитивизмом</strong>. К оптимизму это слово отношения не имеет: латинское positivus означает «установленный, фактический, достоверный». Позитивизм — это отказ от умозрительных рассуждений о «сущности» общества. Социолог должен опираться на наблюдаемые факты и пользоваться сравнительным и историческим методами, наблюдением, по возможности экспериментом и математикой, чтобы открывать законы общественного развития, беспристрастно их описывать и с их помощью предвидеть будущее.</p>
+    <p>Социологию Конт делил на две части. <strong>Социальная статика</strong> изучает устойчивое: семью, религию, государство. Эпохи сменяются, но эти институты в той или иной форме есть всегда — благодаря им общество держится и не распадается. <strong>Социальная динамика</strong> изучает развитие. Здесь Конт сформулировал знаменитый закон трёх стадий, которые проходит и отдельный человек, и всё человечество.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Закон трёх стадий и иерархия наук Конта</div>
+      <div class="ar-grid ar-g2">
+        <div>
+          <div class="ar-rows">
+            <div class="ar-row"><div class="ar-row-l">Теологическая<small>мир объясняют боги, духи, силы добра и зла</small></div><div class="ar-row-b"><div class="ar-fill" style="width:100%;background:#8a6a3e"></div></div><div class="ar-row-v">I</div></div>
+            <div class="ar-row"><div class="ar-row-l">Метафизическая<small>примерно от Реформации до 1800: абстракции «разума», «сущности», «духа»</small></div><div class="ar-row-b"><div class="ar-fill" style="width:66%;background:#b8924a"></div></div><div class="ar-row-v">II</div></div>
+            <div class="ar-row"><div class="ar-row-l">Позитивная<small>XIX век: законы как проверенные причинные связи</small></div><div class="ar-row-b"><div class="ar-fill" style="width:33%;background:#4a7c59"></div></div><div class="ar-row-v">III</div></div>
+          </div>
+        </div>
+        <div>
+          <svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Пирамида наук Конта: в основании математика, выше астрономия, физика, химия, биология, на вершине социология" style="width:100%;height:auto;display:block;">
+            <g font-family="Jost,sans-serif" font-size="13" text-anchor="middle">
+              <rect x="20" y="205" width="320" height="34" fill="#6e8fa8"/><text x="180" y="227" fill="#faf6ef">Математика</text>
+              <rect x="45" y="168" width="270" height="34" fill="#7a9ab0"/><text x="180" y="190" fill="#faf6ef">Астрономия</text>
+              <rect x="70" y="131" width="220" height="34" fill="#8aa890"/><text x="180" y="153" fill="#faf6ef">Физика</text>
+              <rect x="95" y="94" width="170" height="34" fill="#6ea87e"/><text x="180" y="116" fill="#faf6ef">Химия</text>
+              <rect x="120" y="57" width="120" height="34" fill="#4a7c59"/><text x="180" y="79" fill="#faf6ef">Биология</text>
+              <rect x="140" y="20" width="80" height="34" fill="#3d5240"/><text x="180" y="42" fill="#faf6ef" font-size="12">Социология</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="ar-cap">По «Курсу позитивной философии» О. Конта · чем выше наука в пирамиде, тем сложнее и изменчивее её предмет и тем больше она опирается на все нижележащие</div>
+    </div>
+    <p>Последний важный элемент — <strong>иерархия наук</strong>. В основании лежит математика, изучающая самые общие и простые отношения — числа и формы. Над ней — астрономия с предсказуемыми движениями небесных тел, затем физика, химия и биология, где появляется изменчивость живого. На вершине — социология, самая молодая и самая сложная наука: людей много, они постоянно взаимодействуют, и общественные процессы гораздо изменчивее и запутаннее любых других.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-spencer">
+  <div style="max-width:820px;">
+    <div class="section-num">1876–1896 · Англия</div>
+    <div class="disc-meta">общество как живой организм</div>
+    <h2>Герберт Спенсер: <em>эволюция и организм</em></h2>
+    <p>Английский мыслитель Герберт Спенсер был, как и Конт, позитивистом и поклонником естественных наук. Его социологию — прежде всего многотомные «Основания социологии» (1876–1896) — описывают тремя словами: натурализм, органицизм, эволюционизм.</p>
+    <ul class="ar-list">
+      <li><b>Натурализм:</b> в обществе, как и в природе, действуют объективные законы, и изучать их нужно методами, близкими к естественнонаучным.</li>
+      <li><b>Органицизм:</b> общество подобно живому организму. Оно растёт, состоит из индивидов, как организм из клеток, и по мере роста усложняется.</li>
+      <li><b>Эволюционизм:</b> всё на свете — неживая природа, живое и общество — развивается от простых форм к сложным.</li>
+    </ul>
+    <p>Ключевое понятие Спенсера — <strong>структурно-функциональная дифференциация</strong>. Сравните первобытную общину из ста человек и общество в миллион. В первой — охотники и собирательницы, вождь или совет старейшин, общие обряды и общие войны. Во втором — правители и чиновники, армия и полиция, богатые и бедные, ремесленники, купцы, жрецы, учёные, суды, школы, рынки, тюрьмы. С ростом общества в нём появляются новые структуры, а вместе с ними — новые функции. Тайной полиции или университета в общине нет, но в какой-то момент они возникают.</p>
+    <p>Одновременно идёт <strong>интеграция</strong>: чем уже специализация каждого, тем сильнее все зависят друг от друга. Чтобы у вас в руках оказался новый смартфон, нужны добыча сырья в нескольких странах, переработка, производство электроники, сборка, транспорт, торговля, доставка и сервис — сотни организаций и десятки тысяч людей, о которых вы ничего не знаете. Система работает устойчиво, только если работают все её части.</p>
+    <p>Спенсер развил и учение о <strong>социальных институтах</strong>. Вслед за Контом он подчёркивал, что институты сохраняют общество и через них человек усваивает его правила и становится его полноценной частью — социализируется. И предложил первую подробную их классификацию: каждой из шести групп в «Основаниях социологии» посвящена отдельная часть.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Шесть типов социальных институтов по Спенсеру</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th>Институты</th><th>Что они делают</th><th>Примеры</th></tr></thead>
+        <tbody>
+          <tr><td><b>Домашние</b></td><td>регулируют брак и семью, рождение и воспитание детей, первичную социализацию</td><td>семья, брак, родство</td></tr>
+          <tr><td><b>Обрядовые</b></td><td>регулируют повседневное поведение, выражают уважение и подчинение, поддерживают иерархию и чувство «мы»</td><td>приветствия, этикет, титулы, знаки отличия, свадьбы, праздники</td></tr>
+          <tr><td><b>Политические</b></td><td>управляют, поддерживают порядок внутри, защищают от внешних угроз, принуждают</td><td>государство, армия, суды, партии, выборные органы</td></tr>
+          <tr><td><b>Церковные</b></td><td>сплачивают общество общей верой, обрядами и моралью</td><td>церковь, духовенство, храмы, приходские школы</td></tr>
+          <tr><td><b>Профессиональные</b></td><td>дают специальные знания и услуги, которые поддерживают и украшают жизнь</td><td>врачи, юристы, учёные, учителя, архитекторы, художники, музыканты и их ассоциации</td></tr>
+          <tr><td><b>Промышленные</b></td><td>производят, обменивают и распределяют блага, организуют разделение труда</td><td>ремёсла, гильдии, цеха, фабрики, рынки, профсоюзы</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">Спенсер Г. Основания социологии, т. 1–3 (1876–1896) · обрядовые институты Спенсер считал самой древней формой регулирования поведения: церемония и этикет появились раньше закона и государства</div>
+    </div>
+    <p>Спенсеру принадлежит и выражение «выживание наиболее приспособленных», которое Дарвин позже заимствовал. Перенесённое на общество, оно стало знаменем «социального дарвинизма» — оправдания неравенства как природного закона. Это наследие Спенсера сегодня справедливо критикуют.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-marx">
+  <div style="max-width:880px;">
+    <div class="section-num">1848–1867 · Германия, Англия</div>
+    <div class="disc-meta">экономика как основа всего</div>
+    <h2>Карл Маркс: <em>базис, классы, конфликт</em></h2>
+    <p>Карл Маркс — фигура уникальная: экономист, философ и социолог одновременно, и эти стороны его мысли не разделить. Как Конт и Спенсер, Маркс был убеждён, что общество развивается по объективным законам, но его теория гораздо подробнее и нагляднее. Главная идея: из всех видов общественных связей определяющие — экономические, а точнее, способ производства материальных благ.</p>
+    <p><strong>Производительные силы</strong> — это то, чем производят: орудия, организация труда и люди с их знаниями и навыками. Чтобы вырастить картофель, нужна лопата, знание о том, когда и как сажать, и человек, который это сделает. <strong>Производственные отношения</strong> — отношения между людьми по поводу производства, обмена и потребления благ: кто чем владеет, кто на кого работает, кто как делит результат. Фермер, который сам трудится, продаёт урожай, покупает технику, нанимает работников и вкладывает прибыль, создаёт вокруг себя целую сеть таких отношений. Их нельзя потрогать, они не зависят от воли отдельных людей, но они формируют реальность — и нас самих.</p>
+    <p>Производительные силы развиваются быстро: люди постоянно учатся, изобретают, рационализируют. Производственные отношения меняются медленно — они устойчивы и придают жизни предсказуемость. Возникает противоречие: в какой-то момент новые производительные силы перестают помещаться в старые отношения, и те становятся тормозом развития. Рабовладение тысячелетиями держалось на труде людей, которых заставлял работать страх наказания. Но когда развитым ремёслам и торговле понадобились грамотные, заинтересованные, ответственные работники, рабство стало помехой. Разрешить противоречие можно было только сломом старых отношений.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Базис и надстройка; общественно-экономические формации</div>
+      <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема: внизу базис — производительные силы и производственные отношения; над ним надстройка — государство, право, политика, мораль, религия, искусство, философия; большая стрелка вверх «определяет», тонкая стрелка вниз «обратное влияние»" style="width:100%;max-width:640px;height:auto;display:block;margin:0 auto 1.2rem;">
+            <g font-family="Jost,sans-serif" font-size="14" text-anchor="middle">
+              <path d="M80 110 L320 24 L560 110 Z" fill="#e3d6c4"/>
+              <rect x="80" y="110" width="480" height="64" fill="#e8dfd0"/>
+              <text x="320" y="88" fill="#1c2b1e" font-size="15">Надстройка</text>
+              <text x="320" y="136" fill="#1c2b1e">государство, право, политика, мораль,</text>
+              <text x="320" y="156" fill="#1c2b1e">религия, искусство, философия</text>
+              <rect x="60" y="184" width="520" height="58" fill="#7a4f2e"/>
+              <text x="320" y="207" fill="#faf6ef" font-size="15">Базис</text>
+              <text x="320" y="228" fill="#faf6ef">производительные силы + производственные отношения</text>
+              <path d="M40 240 V120" stroke="#c5364a" stroke-width="5"/><path d="M31 130 L40 112 L49 130 Z" fill="#c5364a"/>
+              <path d="M600 112 V232" stroke="#8a8a7a" stroke-width="2"/><path d="M594 222 L600 236 L606 222 Z" fill="#8a8a7a"/>
+              <text x="40" y="100" font-size="11.5" fill="#c5364a">определяет</text>
+              <text x="596" y="100" font-size="11.5" fill="#5b4636" text-anchor="end">обратное влияние</text>
+            </g>
+          </svg>
+      <div class="ar-scroll"><table class="ar-table">
+            <thead><tr><th>Формация</th><th>Кто владеет средствами производства</th><th>Что заставляет трудиться</th></tr></thead>
+            <tbody>
+              <tr><td>Первобытная</td><td>община, сообща</td><td>выживание; излишков почти нет</td></tr>
+              <tr><td>Рабовладельческая</td><td>рабовладелец; раб — сам собственность</td><td>прямое насилие</td></tr>
+              <tr><td>Феодальная</td><td>феодал-землевладелец</td><td>зависимость от земли и повинности</td></tr>
+              <tr><td>Капиталистическая</td><td>капиталист; рабочий формально свободен</td><td>необходимость продавать свой труд за зарплату</td></tr>
+              <tr><td>Коммунистическая</td><td>общество трудящихся (в теории)</td><td>свободный труд в бесклассовом обществе</td></tr>
+            </tbody>
+          </table></div>
+      <div class="ar-cap">Схема базиса и надстройки — по «К критике политической экономии» (1859) · строгая «пятичленная» схема формаций — во многом позднейшая марксистская систематизация; сам Маркс писал и об «азиатском способе производства»</div>
+    </div>
+    <p>Связка производительных сил и производственных отношений определяет стадию развития общества — <strong>общественно-экономическую формацию</strong>. Ключевой вопрос каждой из них — кому принадлежат средства производства: земля, помещения, оборудование. Историю Маркс понимал как смену формаций, где каждая следующая прогрессивнее предыдущей; этот взгляд назвали историческим материализмом. Коммунизм при этом оставался теоретическим идеалом: в реальности ни одна попытка перейти к нему не удалась.</p>
+    <p>Внутри каждой формации, кроме первобытной, есть два класса: те, кто владеет средствами производства, и те, кто нет. Раб и господин, крестьянин и феодал, рабочий и капиталист — разные исторические имена одних и тех же отношений эксплуатации. Их интересы противоположны, поэтому между ними неизбежна вражда, явная или скрытая. Революция — высшая точка обоих противоречий: между классами и между производительными силами и отношениями. «Низы не хотят жить по-старому, верхи не могут управлять по-старому» — и одна формация сменяет другую, порождая новые право, мораль, политику, искусство.</p>
+    <p>Социологические выводы Маркса таковы. Общество — система, где экономика (<strong>базис</strong>) определяет всё остальное (<strong>надстройку</strong>). Важнее всего не то, во что человек верит, а к какому классу принадлежит. Общество развивается по строгим законам, и развитие идёт через конфликт, который не сбой, а природа общественной жизни и источник прогресса. А человек — это «ансамбль общественных отношений»: общество, как форма для теста, во многом определяет, каким он станет.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-durkheim">
+  <div style="max-width:880px;">
+    <div class="section-num">1893–1897 · Франция</div>
+    <div class="disc-meta">общество как реальность особого рода</div>
+    <h2>Эмиль Дюркгейм: <em>социальные факты</em></h2>
+    <p>Эмиль Дюркгейм начинал с принципа, известного ещё с античности: целое больше суммы своих частей. Общество — не механическая сумма людей, а реальность особого рода со своими законами. «Группа думает, чувствует, действует совершенно иначе, чем это сделали бы её члены, если бы они были разъединены», — писал он. Социальное всегда сильнее индивидуального: человеку кажется, что свои ценности и привычки он выбрал сам, но на деле общество, бесконечно превосходящее его во времени и пространстве, формирует его и в целом, и в деталях. Раз общество — самостоятельная реальность, нужна и самостоятельная наука о нём, не сводимая ни к психологии, ни к философии.</p>
+    <p>Дюркгейм продолжил позитивистскую линию: социология должна опираться на эмпирический материал, без умозрения, идеологии и оценок. Он настаивал на сравнении разных обществ и одним из первых сделал главным инструментом социологии статистику — она показывает то, что не увидеть глазами.</p>
+    <p>Предмет социологии по Дюркгейму — <strong>социальные факты</strong>, и у них два свойства: они внешние по отношению к человеку и обладают принудительной силой. Язык, религия, право, мораль, рождаемость и смертность, плотность населения, представления о том, какой должна быть семья, — всё это мы застаём при рождении в готовом виде, и всё это нас подчиняет. «Мы говорим на языке, которого не создавали; мы пользуемся инструментами, которых не изобретали», — замечал Дюркгейм. Социальные факты нужно изучать «как вещи» — как объективную реальность.</p>
+    <p><strong>Разделение труда и солидарность.</strong> В книге «О разделении общественного труда» (1893) Дюркгейм спросил: почему общество не распадается? В традиционных обществах людей скрепляет сходство — одни верования, одни занятия; это механическая солидарность. В современных обществах — различие: чем уже специализация, тем сильнее каждый ощущает, что без других ему не выжить; это органическая солидарность. Разделение труда становится основой морального порядка.</p>
+    <p><strong>Самоубийство.</strong> Самая знаменитая работа Дюркгейма, «Самоубийство» (1897), взялась за предмет, который кажется глубоко личным. Дюркгейм показал по статистике, что число самоубийств в каждой стране удивительно постоянно из года в год, а его уровень устойчиво различается между группами: у протестантов выше, чем у католиков, у одиноких — выше, чем у семейных. Значит, за личной трагедией стоят социальные причины, прежде всего степень интеграции человека в общество и степень регулирования его жизни нормами.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Четыре типа самоубийства по Дюркгейму</div>
+      <div class="ar-grid ar-g2">
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-h">Эгоистическое</div><div class="ar-card-d"><b>Слишком слабая интеграция.</b> Человек оторван от семьи, общины, религиозной жизни и не чувствует себя нужным</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">Альтруистическое</div><div class="ar-card-d"><b>Слишком сильная интеграция.</b> Группа значит больше собственной жизни — отсюда более высокий уровень, например, в армиях того времени</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-h">Аномическое</div><div class="ar-card-d"><b>Слишком слабая регуляция.</b> Нормы рушатся в кризис или резкий подъём, и человек теряет ориентиры — состояние аномии</div></div>
+        <div class="ar-card" style="--c:#7a4f2e"><div class="ar-card-h">Фаталистическое</div><div class="ar-card-d"><b>Слишком жёсткая регуляция.</b> Будущее безнадёжно перекрыто чужой властью и правилами</div></div>
+      </div>
+      <div class="ar-cap">Durkheim É. Le Suicide (1897) · фаталистический тип Дюркгейм упоминает лишь вскользь · если вам тяжело, не оставайтесь с этим одни: в экстренной ситуации звоните 112, бесплатный телефон доверия для детей, подростков и родителей — 8-800-2000-122</div>
+    </div>
+    <p>Вывод Дюркгейма: чем больше в обществе прочных связей, в которых каждый чувствует себя нужным, тем меньше самоубийств; чем сильнее изоляция и распад норм, тем их больше. Эта мысль остаётся одной из самых влиятельных в социологии — и одной из самых практичных: связи, общие дела и общие смыслы защищают людей. Об этом — эссе <a href="essay-community-survives.html">«Что нужно общине, чтобы не распасться»</a>.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-weber">
+  <div style="max-width:880px;">
+    <div class="section-num">1904–1922 · Германия</div>
+    <div class="disc-meta">понять смысл действия</div>
+    <h2>Макс Вебер: <em>понимающая социология</em></h2>
+    <p>Макс Вебер спорил сразу с двумя гигантами. С Марксом — потому что считал, что идеи и ценности способны менять экономику, а не только отражать её. В знаменитой книге «Протестантская этика и дух капитализма» (1904–1905) он показал, как религиозная этика протестантов — честный труд как призвание, бережливость, отказ от роскоши — помогла сформировать дух современного капитализма. С Дюркгеймом — потому что считал, что за любыми институтами стоят действующие люди, и социология должна начинать с них, с их мотивов и ценностей.</p>
+    <p>Чтобы не превратиться в психологию, Вебер сузил предмет: социологию интересует не любое поведение, а <strong>социальное действие</strong> — действие, которое по своему смыслу ориентировано на других людей. Если на улице начался дождь и прохожие одновременно раскрыли зонты, это не социальное действие: каждый реагирует на дождь, а не друг на друга. А голосование, забастовка, торг на рынке, даже демонстративное молчание — социальные действия.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Четыре типа социального действия по Веберу</div>
+      <div class="ar-grid ar-g4">
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-h">Целерациональное</div><div class="ar-card-d">ясная цель, всё вокруг — средства; важна эффективность. Предприниматель анализирует рынок и риски, прежде чем вложить деньги</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-h">Ценностно-рациональное</div><div class="ar-card-d">поступок ценен сам по себе, независимо от результата. Человек помогает бездомным, потому что так велит его мораль</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-h">Традиционное</div><div class="ar-card-d">так делали всегда, так делали наши родители. Майские шашлыки и праздничные обычаи</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">Аффективное</div><div class="ar-card-d">действие продиктовано эмоцией. Болельщик, выбежавший на поле от переполняющих чувств</div></div>
+      </div>
+      <div class="ar-cap">Weber M. Wirtschaft und Gesellschaft (1922) · в жизни типы почти всегда смешаны</div>
+    </div>
+    <p>Задача социолога — <strong>понять</strong> смысл действия: зачем человек это делает и почему именно так. Вебер назвал свою науку понимающей социологией: объяснить общество можно, только поняв мотивы и ценности людей.</p>
+    <p>Второе ключевое понятие — <strong>идеальный тип</strong>. Это мысленная конструкция, которую учёный создаёт сознательно: «феодализм», «бюрократия», «протестант», «биржевая паника». Он выделяет существенные черты явления и отбрасывает второстепенные. В реальности не найдётся ни страны, ни века, полностью соответствующих понятию «феодализм», и ни одного человека — точной копии «протестанта». Жизнь слишком сложна, а люди не всегда рациональны и не всегда всё знают. Но имея идеальный тип, можно мерить реальность отклонениями от него — и лучше понимать её. Идеальный тип похож на карикатуру: в ней узнают известного человека не из-за фотографической точности, а потому что подчёркнуто главное.</p>
+    <p>Вебер предупреждал об опасной ошибке — путать модель с реальностью. Именно так он упрекал марксизм: идеальный тип капитализма полезен, но если поверить, что он и есть реальность, прогнозы начнут проваливаться. Действительно, многие предсказания Маркса — обнищание рабочих в развитых странах, неизбежная революция именно там — не сбылись: капитализм оказался гибкой системой, способной к реформам и компромиссам. Вебер же описал бюрократию как идеальный тип рациональной организации — и предупредил, что рационализация может запереть человека в «железной клетке» правил.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-paradigms">
+  <div style="max-width:900px;">
+    <div class="section-num">три пути</div>
+    <div class="disc-meta">наследие классиков</div>
+    <h2>Три <em>парадигмы</em></h2>
+    <p>Конта, Спенсера, Маркса, Дюркгейма и Вебера называют классиками социологии по двум причинам. Они создали её язык и методы и доказали, что общество можно изучать как особую реальность. И от них идут три главных парадигмы — три способа смотреть на общество, в рамках которых так или иначе работала вся социология XX века.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Три парадигмы социологии</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th></th><th>Структурный функционализм</th><th>Теория конфликта</th><th>Интерпретативная социология</th></tr></thead>
+        <tbody>
+          <tr><td>Истоки</td><td>Конт, Спенсер, Дюркгейм</td><td>Маркс</td><td>Вебер</td></tr>
+          <tr><td>Образ общества</td><td>система, части которой работают согласованно</td><td>арена борьбы групп с разными интересами</td><td>ткань взаимодействий, в которых люди создают смыслы</td></tr>
+          <tr><td>Ключевые слова</td><td>структура, функция, солидарность, равновесие</td><td>интерес, власть, неравенство, изменение</td><td>смысл, символ, взаимодействие, идентичность</td></tr>
+          <tr><td>Уровень</td><td>макросоциология</td><td>макросоциология</td><td>микросоциология</td></tr>
+          <tr><td>Конфликт — это…</td><td>сбой, который нужно устранить</td><td>двигатель развития</td><td>расхождение смыслов и определений ситуации</td></tr>
+          <tr><td>XX век</td><td>Парсонс, Мертон</td><td>Козер, Дарендорф, Франкфуртская школа</td><td>Мид, Блумер, Гофман, Бергер и Лукман</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">Обобщение редакции · макросоциология изучает институты, структуры и большие процессы; микросоциология — повседневное общение, группы и идентичность</div>
+    </div>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-parsons">
+  <div style="max-width:880px;">
+    <div class="section-num">1937–1951 · Гарвард</div>
+    <div class="disc-meta">структурный функционализм в зрелой форме</div>
+    <h2>Толкотт Парсонс: <em>общество как система</em></h2>
+    <p>Структурный функционализм исходит из того же принципа, что и Дюркгейм: когда люди объединяются в общество, возникают устойчивые структуры — относительно прочные связи, нормы и ценности: государство, семья, рынок, религия. Они существуют до нас и во многом определяют наши мысли и поступки. Почему сотни миллионов людей называют себя христианами или мусульманами, ни разу не открыв священных текстов? Потому что выросли внутри религиозной структуры, которая предлагает идентичность и модель поведения. А слово «функционализм» говорит о другом: каждая структура выполняет функцию, нужную системе. Школа или здравоохранение существуют не случайно — без них система бы не устояла.</p>
+    <p>Систематизировал этот подход американский социолог Толкотт Парсонс («Структура социального действия», 1937; «Социальная система», 1951). Общество, по Парсонсу, стремится к равновесию — к самосохранению. Для этого оно должно удовлетворять потребности групп и людей, а конфликты — сглаживать. И любое общество, чтобы выжить, должно решать четыре фундаментальные задачи — схему называют по первым буквам английских слов AGIL.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Четыре функции любого общества по Парсонсу</div>
+      <div class="ar-grid ar-g2">
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-n">A</div><div class="ar-card-h">Адаптация</div><div class="ar-card-d">приспособление к среде, добыча и распределение ресурсов. <b>Экономика:</b> предприятия, банки, рынок</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-n">G</div><div class="ar-card-h">Целедостижение</div><div class="ar-card-d">постановка общих целей и их достижение. <b>Политика:</b> государство, партии, движения</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">I</div><div class="ar-card-h">Интеграция</div><div class="ar-card-d">согласование частей системы, поддержание единства. <b>Право и социальный контроль</b></div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">L</div><div class="ar-card-h">Воспроизводство образца</div><div class="ar-card-d">передача ценностей и норм, снятие напряжения. <b>Социализация:</b> семья, школа, религия</div></div>
+      </div>
+      <div class="ar-cap">Parsons T. The Social System (1951); Parsons T., Smelser N. Economy and Society (1956) · L — latency, латентное поддержание образца</div>
+    </div>
+    <p>Дальше схема спускается до отдельных людей — акторов. Учитель в этой картине — не просто человек у доски, а представитель института школы, которая служит социализации, а та — функции воспроизводства ценностного образца. Всё, что он делает на уроке, — социальное действие внутри огромной системы. То же можно сказать о чиновнике, предпринимателе, полицейском. Построения Парсонса отличает стремление объяснить всё сразу и очень высокий уровень абстракции — это их сила и их слабость.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-merton">
+  <div style="max-width:880px;">
+    <div class="section-num">1938–1949 · Колумбийский университет</div>
+    <div class="disc-meta">функционализм с поправками</div>
+    <h2>Роберт Мертон: <em>скрытые функции и девиация</em></h2>
+    <p>Ученик Парсонса Роберт Мертон («Социальная теория и социальная структура», 1949) сделал функционализм гибче и ближе к эмпирике. Он критически разобрал три постулата старого функционализма.</p>
+    <ul class="ar-list">
+      <li><b>Функциональное единство общества</b> — будто все части работают в гармонии. Для небольших традиционных обществ это может быть близко к правде, но не для современных. Религиозное разнообразие, например, порождает не только единство, но и разобщение, а порой и конфликты. Степень интеграции, писал Мертон, — эмпирическая переменная: её нужно измерять, а не постулировать.</li>
+      <li><b>Универсальный функционализм</b> — будто всякая функция полезна. Мертон ввёл понятия <em>дисфункции</em> и <em>нефункциональности</em>: последствия бывают вредными или нейтральными. СМИ информируют общество — и одновременно могут навязывать недостижимые стандарты успеха, порождающие разочарование и тревогу.</li>
+      <li><b>Незаменимость</b> — будто каждая структура необходима. Одну функцию могут выполнять разные структуры («функциональные альтернативы»), а некоторые структуры можно убрать без вреда. Монархию веками считали основой порядка, а многие страны прекрасно живут без неё.</li>
+    </ul>
+    <p><strong>Явные и латентные функции.</strong> Явные функции очевидны и задуманы; латентные — скрыты и часто никем не предполагались. Мертон приводил пример танца дождя у индейцев хопи: явная функция — вызвать дождь, а латентная — сплотить общину в тяжёлую засуху. Университет явно даёт знания и профессию, а латентно — круг знакомств и социальный статус. Мертон призывал искать прежде всего латентные функции: они меньше заметны, но часто влиятельнее, а без них социология рискует говорить банальности вроде «больница лечит, правительство управляет».</p>
+    <p><strong>Типология девиантного поведения.</strong> В статье «Социальная структура и аномия» (1938) Мертон объяснил отклоняющееся поведение не личной патологией, а разрывом между целями, которые общество одобряет, и законными средствами их достичь, доступными не всем.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Пять способов приспособления по Мертону (пример цели — материальное благополучие)</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th>Тип</th><th>Цели</th><th>Средства</th><th>Пример</th></tr></thead>
+        <tbody>
+          <tr><td>Конформизм</td><td>+</td><td>+</td><td>получить образование и честно работать, чтобы жить в достатке</td></tr>
+          <tr><td>Инновация</td><td>+</td><td>−</td><td>стремиться к богатству нестандартными путями — от рискованного предпринимательства до мошенничества</td></tr>
+          <tr><td>Ритуализм</td><td>−</td><td>+</td><td>разочароваться в цели, но по инерции ходить на работу и соблюдать все правила</td></tr>
+          <tr><td>Ретретизм (уход)</td><td>−</td><td>−</td><td>отказаться и от цели, и от средств: уйти в зависимость, жить на чужом обеспечении</td></tr>
+          <tr><td>Бунт</td><td>±</td><td>±</td><td>отвергнуть принятые цели и средства и предложить свои — например, духовное, а не материальное совершенство</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">Merton R. K. (1938). Social structure and anomie. American Sociological Review 3, 672–682 · «+» — принятие, «−» — отказ, «±» — отказ с заменой на новые</div>
+    </div>
+    <p>Недевиантен только конформизм. Но девиация у Мертона — не синоним испорченности: это нормальная реакция нормальных людей на условия, в которых законный путь к общепризнанным целям закрыт. Инноваторы двигают экономику, бунтари — общественные перемены.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-conflict">
+  <div style="max-width:880px;">
+    <div class="section-num">1956–1959 · США, Германия</div>
+    <div class="disc-meta">конфликт как норма, а не болезнь</div>
+    <h2>Козер и Дарендорф: <em>теория конфликта</em></h2>
+    <p>Для функционалистов конфликт — сбой, от которого систему нужно лечить. Теория конфликта предложила другой взгляд. Конфликты неустранимы: они есть в бедных и богатых, традиционных и современных обществах. И они бывают не только разрушительными, но и созидательными.</p>
+    <p>Американец Льюис Козер в книге «Функции социального конфликта» (1956), не отрицая разрушительной стороны конфликтов, описал их полезные функции.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Польза конфликта (Козер) и путь к его регулированию (Дарендорф)</div>
+      <div class="ar-grid ar-g2">
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">Пять позитивных функций конфликта</div><ul><li><b>Границы групп:</b> конфликт сплачивает «своих» и укрепляет идентичность</li><li><b>Регуляция отношений:</b> проясняет права и обязанности</li><li><b>Адаптация:</b> сигнализирует о переменах, к которым нужно приспособиться</li><li><b>Баланс сил:</b> мешает чрезмерной концентрации власти</li><li><b>Новые нормы:</b> из борьбы рождаются новые законы — как избирательное право женщин после борьбы суфражисток</li></ul></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-h">Четыре условия регулирования конфликта</div><ul><li><b>Признание:</b> стороны признают, что конфликт есть, кто его участники и каковы их интересы</li><li><b>Правила:</b> законы, уставы, соглашения, которые все обязуются соблюдать</li><li><b>Организованность:</b> у сторон есть представители и структура, способные договариваться и отвечать за договорённости</li><li><b>Признание интересов противника:</b> у другой стороны есть свои законные интересы, которые хотя бы отчасти нужно учесть</li></ul></div>
+      </div>
+      <div class="ar-cap">Coser L. The Functions of Social Conflict (1956); Dahrendorf R. Class and Class Conflict in Industrial Society (1959)</div>
+    </div>
+    <p>Немецко-британский социолог Ральф Дарендорф пошёл дальше и прямо противопоставил свою теорию функционализму. Каждое общество постоянно меняется, его стабильность — хрупкая видимость; его структура противоречива, а не основана на согласии; порядок держится не на кооперации, а на принуждении. Подавлять или игнорировать конфликты бесполезно и опасно: напряжение копится и прорывается в насилие — в быту, в политике, между государствами. «Конфликты не исчезают посредством их регулирования, — писал Дарендорф, — но в той мере, в какой их удаётся регулировать, они становятся контролируемыми, и их творческая сила ставится на службу постепенному развитию социальных структур».</p>
+    <p>Классовый конфликт Дарендорф понимал шире Маркса. Главное не собственность, а <strong>власть</strong> — возможность встретить повиновение приказу. Господство привязано к позициям, а не к личным качествам: подчиняются начальнику, генералу, президенту, а не просто умному или доброму человеку. Оно всегда ограничено и опирается на санкции за неповиновение. Власть распределена неравномерно в любой организации. Такие организации — от предприятия и армии до церкви, университета и государства — Дарендорф называл <strong>союзами господства</strong> (нем. <em>Herrschaftsverbände</em>, в английском переводе — «императивно координированные объединения»). Везде, где есть такой союз, есть два «квазикласса» — те, у кого власть есть, и те, у кого её нет, — и конфликт между ними. Поэтому, по Дарендорфу, классовый конфликт не исчезнет и при отмене частной собственности: он лишь переместится в отношения начальников и подчинённых.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-interaction">
+  <div style="max-width:820px;">
+    <div class="section-num">1934–1959 · Чикаго</div>
+    <div class="disc-meta">общество как общение через символы</div>
+    <h2>Символический <em>интеракционизм</em></h2>
+    <p>Интеракционизм вырос из идей философа Джорджа Герберта Мида («Разум, Я и общество», 1934), а название ему дал его ученик Герберт Блумер в 1937 году. Символ — это знак, за которым стоит смысл: слово, жест, изображение, вещь. Интеракция — взаимодействие. Символический интеракционизм изучает, как люди взаимодействуют, обмениваясь символами, и как в этих взаимодействиях складываются и меняются общество и сами люди. Здесь первичны не структуры, а повседневное общение, которое структуры создаёт и меняет.</p>
+    <ul class="ar-list">
+      <li><b>Люди действуют в отношении вещей на основе смыслов, которые им приписывают.</b> Так звучит первая из трёх посылок Блумера.</li>
+      <li><b>Смыслы рождаются во взаимодействии</b> и не закреплены навсегда — они меняются со временем.</li>
+      <li><b>Смыслы толкуются</b> каждым человеком в зависимости от его опыта; поэтому реакции людей — осмысленные ответы на ситуацию, а не механические рефлексы.</li>
+      <li><b>Язык — главная система символов.</b> Через него мы не просто передаём информацию, а создаём смыслы, роли и нормы: язык и описывает мир, и строит его.</li>
+    </ul>
+    <p>Как это работает. Один и тот же приезжий человек может быть назван «мигрантом», «чужаком», «понаехавшим», «гостем» или «нужным работником» — и за каждым словом последует разное отношение. Флаг — не кусок ткани: за ним стоят смыслы, поэтому его сожжение воспринимается как радикальный политический жест. Дорогая сумка или машина покупаются не только как вещи, но как знак статуса; белый халат, погоны, форма полицейского сразу приписывают человеку определённые качества — доверие или опасение. Ещё в 1928 году социологи Уильям и Дороти Томас сформулировали знаменитую теорему: если люди определяют ситуации как реальные, они реальны по своим последствиям.</p>
+    <p>Самый яркий наследник этой традиции — Ирвинг Гофман. В книге «Представление себя другим в повседневной жизни» (1959) он описал повседневность как театр: у каждого есть роли, костюмы, «сцена» и «закулисье», и мы постоянно управляем впечатлением, которое производим.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-construct">
+  <div style="max-width:880px;">
+    <div class="section-num">1966 · Нью-Йорк</div>
+    <div class="disc-meta">как привычка становится «естественным порядком»</div>
+    <h2>Бергер и Лукман: <em>социальное конструирование реальности</em></h2>
+    <p>Книга Питера Бергера и Томаса Лукмана «Социальное конструирование реальности» (1966) стала основой социального конструктивизма. Её главная мысль: многое из того, что мы считаем естественным и вечным, — социальные конструкты, то есть понятия и порядки, которые существуют только потому, что люди их создали и поддерживают. Какой должна быть семья, как распределены роли мужчин и женщин, как выглядит «настоящий врач», — всё это кажется данностью, но в разных странах и эпохах устроено по-разному. Нормы рождаются из повторяющихся взаимодействий и со временем начинают восприниматься как объективная реальность.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Как привычка становится институтом</div>
+      <div class="soc-flow">
+        <div class="ar-card" style="--c:#6ea87e"><div class="ar-card-n">1</div><div class="ar-card-h">Опривычивание</div><div class="ar-card-d">повторяющееся действие превращается в образец: старшие начинают учить младших охоте и обычаям</div></div>
+        <div class="soc-arrow">→</div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">2</div><div class="ar-card-h">Институционализация</div><div class="ar-card-d">образец закрепляет роли: есть учителя и ученики, школа с расписанием и правилами</div></div>
+        <div class="soc-arrow">→</div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-n">3</div><div class="ar-card-h">Легитимация</div><div class="ar-card-d">порядок получает объяснения: «знание — сила», «без образования не добьёшься успеха»</div></div>
+        <div class="soc-arrow">→</div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">4</div><div class="ar-card-h">Интернализация</div><div class="ar-card-d">через социализацию порядок становится частью нас: школа кажется естественной, «так было всегда»</div></div>
+      </div>
+      <div class="ar-cap">Berger P., Luckmann T. The Social Construction of Reality (1966) · на всех этапах ключевую роль играет язык</div>
+    </div>
+    <p>Бергер и Лукман не утверждали, что нас обманывают или что мир — иллюзия. Они описывали, как устроено социальное знание: институты созданы людьми, но потом противостоят им как внешняя реальность. Деньги — конструкт: бумага, металл или цифры на экране становятся деньгами, потому что мы так договорились. Язык — конструкт: собака называется собакой по договорённости. То, считать ли алкоголизм пороком или болезнью, тоже определяется обществом — и от этого зависит, будут ли человека осуждать или лечить.</p>
+    <p>Позже конструктивисты пошли дальше и стали изучать, как создаётся само научное знание: социология науки показала, что работа лабораторий, споры и договорённости учёных влияют на то, какие факты признаются. Самые радикальные версии, утверждавшие, будто законы природы — лишь социальная договорённость, вызвали в 1990-х «научные войны» и остаются спорными: то, как учёные приходят к знанию, социально, но мир, который они изучают, от этого не перестаёт существовать.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-elites">
+  <div style="max-width:880px;">
+    <div class="section-num">1896–1911 · Италия, Германия</div>
+    <div class="disc-meta">кто на самом деле правит</div>
+    <h2>Моска, Парето, Михельс: <em>теория элит</em></h2>
+    <p>«Во всех обществах, начиная с едва приближающихся к цивилизации и кончая современными передовыми и мощными, всегда возникают два класса людей: класс, который правит, и класс, которым правят». Так начинал итальянский юрист и политолог Гаэтано Моска («Основы политической науки», 1896). Правящий класс всегда меньшинство, но меньшинство организованное; управляемое большинство многочисленно, но разобщено. Поэтому меньшинство и удерживает власть.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Три классика теории элит</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-h">Гаэтано Моска</div><div class="ar-card-d"><b>Правящий класс и политическая формула.</b> Власть держится на силе и, главное, на идеологии — «политической формуле»: «власть от Бога» или «воля народа». Элита должна обновляться: демократический путь — приток способных снизу — жизнеспособен, аристократический — замыкание на родственниках и своих — ведёт к вырождению</div></div>
+        <div class="ar-card" style="--c:#8a6a3e"><div class="ar-card-h">Вильфредо Парето</div><div class="ar-card-d"><b>Циркуляция элит.</b> Люди неравны в способностях, поэтому элиты неизбежны. Элита держится умением убеждать («лисы») и применять силу («львы»). Если элита закрывается и перестаёт пропускать талантливых снизу, она деградирует, а накопившиеся «внизу» способные люди рано или поздно смещают её — революция есть насильственная смена элит</div></div>
+        <div class="ar-card" style="--c:#7a4f2e"><div class="ar-card-h">Роберт Михельс</div><div class="ar-card-d"><b>Железный закон олигархии.</b> Любая крупная организация, даже самая демократическая по уставу, со временем переходит во власть узкой группы руководителей. Они получают контроль над аппаратом, информацией и ресурсами и начинают защищать прежде всего собственное положение</div></div>
+      </div>
+      <div class="ar-cap">Mosca G. Elementi di scienza politica (1896); Pareto V. Trattato di sociologia generale (1916); Michels R. Zur Soziologie des Parteiwesens in der modernen Demokratie (1911)</div>
+    </div>
+    <p>Образы «лис» и «львов» Парето взял у Макиавелли, который советовал правителю быть одновременно и тем и другим: лисой, чтобы распознать ловушки, и львом, чтобы отпугнуть волков. У Парето это два типа элит. «Лисы» правят хитростью, переговорами, комбинациями и обещаниями; «львы» — опорой на силу, порядок, традицию и веру. История у него — смена этих типов: элита лис, разучившаяся применять силу, уступает львам, а львы со временем снова уступают более гибким лисам. «История — кладбище аристократий», — писал Парето.</p>
+    <p>Михельс пришёл к своему закону, изучая социал-демократическую партию Германии — организацию, искренне преданную демократии. Пока в партии пять человек, все решения можно принимать вместе. Когда членов тысячи, неизбежно появляются руководители и аппарат — иначе работать невозможно. Постепенно они выходят из-под контроля рядовых членов, сплачиваются и начинают бороться за сохранение своего положения, а пассивное и неорганизованное большинство не может им противостоять.</p>
+    <p>Классики теории элит скептически относились к демократии: решения всегда принимает организованное меньшинство. Позже, в XX веке, их идеи переосмыслили: Йозеф Шумпетер и сторонники теории демократического элитизма увидели в демократии не власть большинства, а <em>конкуренцию элит</em> за голоса, а Чарльз Райт Миллс описал «властвующую элиту» США. Главный практический вывод остаётся актуальным: для здоровья общества важна открытость элит, обновление и механизмы, позволяющие большинству контролировать меньшинство.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-opinion">
+  <div style="max-width:880px;">
+    <div class="section-num">1922–1944 · США</div>
+    <div class="disc-meta">откуда берутся наши мнения</div>
+    <h2>Липпман, Бернейс, Лазарсфельд: <em>общественное мнение</em></h2>
+    <p>Три книги первой половины XX века — «Общественное мнение» Уолтера Липпмана (1922), «Пропаганда» Эдварда Бернейса (1928) и «Выбор народа» Пола Лазарсфельда с соавторами (1944) — почти не устарели за сто лет. Общественное мнение — это то, как большинство думает и чувствует о происходящем. И начинается разговор о нём с простого факта: люди не всеведущи. Сколько бы человек ни читал и ни учился, он всегда будет знать лишь малую часть того, что важно знать.</p>
+    <p>Липпман описал это так: между человеком и миром стоит <strong>псевдосреда</strong> — «картинки в наших головах», составленные из газетных сообщений, рассказов, слухов и собственных догадок. Мы реагируем не на сам мир, а на эту картину, но последствия наших действий наступают в настоящем мире. Как же мы ориентируемся в псевдосреде? Через <strong>стереотипы</strong> — Липпман и ввёл это слово в социальные науки. Стереотип — заранее готовая схема, упорядочивающая кусок реальности: «все немцы педантичны», «старый значит мудрый», «наши всегда правы». Стереотипы усваиваются из среды, упрощают мир, эмоционально окрашены, часто неверны и очень живучи. Но без них не обойтись: они экономят силы и делают мир предсказуемым. Важно лишь помнить, что они есть, и чаще спрашивать себя: почему я так думаю и откуда я это взял? Наша настоящая экспертность узка — одна-две темы, а мнений у нас — обо всём на свете. Значит, большая часть наших «собственных» мнений — усвоенные стереотипы, и тот, кто влияет на стереотипы, влияет на поведение.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Двухступенчатый поток коммуникации</div>
+      <div class="ar-scroll">
+      <svg viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема: СМИ передают сообщения лидерам мнений, а те — своей аудитории; прямое влияние СМИ на аудиторию слабее" style="width:100%;height:auto;display:block;">
+        <g font-family="Jost,sans-serif" font-size="13" text-anchor="middle" fill="#1c2b1e">
+          <rect x="30" y="80" width="150" height="60" rx="6" fill="#6e8fa8"/><text x="105" y="106" fill="#faf6ef">СМИ</text><text x="105" y="124" fill="#faf6ef" font-size="11">газеты, ТВ, сети</text>
+          <g fill="#b8924a"><circle cx="370" cy="70" r="20"/><circle cx="370" cy="150" r="20"/></g>
+          <text x="370" y="200" font-size="12">лидеры мнений</text>
+          <g fill="#a8c5a0"><circle cx="600" cy="40" r="11"/><circle cx="640" cy="60" r="11"/><circle cx="680" cy="40" r="11"/><circle cx="600" cy="100" r="11"/><circle cx="640" cy="120" r="11"/><circle cx="680" cy="100" r="11"/><circle cx="610" cy="160" r="11"/><circle cx="650" cy="180" r="11"/><circle cx="690" cy="160" r="11"/></g>
+          <text x="645" y="210" font-size="12">аудитория</text>
+          <g stroke="#3d5240" stroke-width="2.5" fill="none"><path d="M182 100 L346 72"/><path d="M182 120 L346 148"/><path d="M392 66 L586 44"/><path d="M392 74 L586 98"/><path d="M392 150 L596 160"/><path d="M392 146 L626 118"/></g>
+          <path d="M182 110 C 380 115, 470 112, 586 104" stroke="#8a8a7a" stroke-width="1.4" stroke-dasharray="5 5" fill="none"/>
+          <text x="470" y="128" font-size="10.5" fill="#5b4636">прямое влияние — слабее</text>
+        </g>
+      </svg>
+      </div>
+      <div class="ar-cap">Lazarsfeld P., Berelson B., Gaudet H. The People's Choice (1944); Katz E., Lazarsfeld P. Personal Influence (1955)</div>
+    </div>
+    <p>Исследуя президентские выборы 1940 года, Лазарсфельд с коллегами обнаружили: СМИ влияют на большинство людей не напрямую, а через <strong>лидеров мнений</strong> — тех, кого окружающие считают знающими и кому доверяют. Сегодня это блогеры, публицисты, популярные эксперты, музыканты, ведущие. Три вещи стоит помнить: лидер мнений не обязательно умнее своей аудитории; в мире, где почти всё продаётся, его послание вполне может быть кем-то оплачено, даже если он сам этого не осознаёт; и мы все живём в одном информационном поле, так что «откровения» лидеров мнений часто лежат в паре кликов от любого из нас.</p>
+    <p><strong>Бернейс на практике.</strong> Эдвард Бернейс, племянник Фрейда, считается отцом связей с общественностью — и он же показал, как ими можно манипулировать. В 1920-х курящая на улице женщина считалась непристойностью, и табачные компании теряли половину рынка. В 1929 году Бернейс устроил на пасхальном параде в Нью-Йорке «марш факелов свободы»: молодые женщины демонстративно закуривали, а газеты подавали это как борьбу с сексистским запретом. За несколько десятилетий курение женщин стало нормой — с понятными последствиями для здоровья. Другой его кампанией, по известному рассказу, стал «американский завтрак»: по просьбе производителя бекона Бернейс уговорил врача разослать коллегам вопрос о пользе плотного завтрака, и газеты сообщили, что тысячи врачей его рекомендуют — а лучше всего, мол, яйца с беконом.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-critical">
+  <div style="max-width:820px;">
+    <div class="section-num">1937–1964 · Франкфурт, Нью-Йорк, Калифорния</div>
+    <div class="disc-meta">критика общества потребления</div>
+    <h2>Франкфуртская школа: <em>критическая теория</em></h2>
+    <p>Институт социальных исследований во Франкфурте открылся в 1923 году; его ведущие мыслители — Макс Хоркхаймер, Теодор Адорно, Герберт Маркузе — с приходом нацистов эмигрировали в США. В статье «Традиционная и критическая теория» (1937) Хоркхаймер противопоставил «традиционной» науке, которая лишь описывает мир, критическую теорию, которая хочет его изменить и открыто заявляет о своих ценностях — свободе и освобождении от господства. Привычные нам порядки, утверждали франкфуртцы, — не нейтральная данность, а исторически сложившиеся формы, за которыми стоят интересы. Сегодня словом «критическая теория» называют и более широкий круг подходов — от феминистской критики до постколониальных исследований, — которые разбирают скрытые механизмы неравенства в привычных практиках.</p>
+    <p>Франкфуртцы были неомарксистами: они критиковали капитализм, но отвергали жёсткий марксизм — объективные законы истории, определяющую роль экономики и сведение всей жизни к классовой борьбе. Их интересовало, почему капитализм воспроизводит себя не столько силой, сколько согласием самих людей.</p>
+    <p><strong>Культурная индустрия.</strong> В «Диалектике Просвещения» (1944–1947) Хоркхаймер и Адорно описали культурную индустрию: кино, радио, музыка, журналы производятся как стандартизированный товар, по конвейеру. Если формула «зашла», её тиражируют в сотнях серий, а творцы и ценители превращаются в производителей и потребителей. Такая культура развлекает и отвлекает: человек, поглощённый одинаковыми сюжетами, реже спрашивает, почему общество устроено так, как устроено. Индивидуальность, которую так ценит либеральное общество, растворяется в стандартных вкусах — и, по иронии, именно рынок подрывает базовую либеральную ценность.</p>
+    <p><strong>Одномерный человек.</strong> Маркузе в книге «Одномерный человек» (1964) описал общество изобилия, где жизнь сводится к потреблению. Реклама и СМИ круглосуточно внушают потребности, которые человек принимает за свои; он работает, чтобы покупать, и покупает то, что потом лежит в шкафу. У такого человека остаётся одно измерение — материальное, без критического взгляда на мир и без альтернатив ему. Если же денег на потребление не хватает, остаётся пустота. Кто может что-то изменить? Не сытый рабочий класс, считал Маркузе, а те, кому нет места в системе: студенты, маргиналы, меньшинства, безработные, интеллектуалы, — во многом так и вышло в студенческих бунтах 1968 года, хотя революции не случилось. Второе поколение школы, прежде всего Юрген Хабермас, сделало ставку уже не на революцию, а на открытое публичное обсуждение и демократию. Об экологической стороне этой критики — в эссе <a href="lab-jacket-biography.html">«Биография одной куртки»</a> и <a href="essay-greenwashing.html">«Гринвошинг: не обман, а отрасль»</a>.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-bourdieu">
+  <div style="max-width:880px;">
+    <div class="section-num">1979 · Париж</div>
+    <div class="disc-meta">поле, капитал, габитус</div>
+    <h2>Пьер Бурдьё: <em>капиталы и габитус</em></h2>
+    <p>Французский социолог Пьер Бурдьё, сын сельского почтальона, ставший профессором Коллеж де Франс, сам прошёл путь, который потом изучал. В книге «Различение» (1979) и других работах он предложил три понятия, которые сегодня использует почти вся социология.</p>
+    <p><strong>Поле.</strong> Общество — многомерное пространство, составленное из полей: экономического, политического, научного, художественного и других. Каждое поле — система позиций и отношений со своими правилами игры: то, что помогает подняться в науке, может мешать в бизнесе, и наоборот. Положение человека в поле определяется количеством и видом его капитала.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Четыре вида капитала и их превращения</div>
+      <div class="ar-grid ar-g4">
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-h">Экономический</div><div class="ar-card-d">деньги, имущество, недвижимость, бизнес, сбережения</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-h">Культурный</div><div class="ar-card-d">знания, навыки, дипломы, начитанность, вкус, манера речи</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-h">Социальный</div><div class="ar-card-d">связи, знакомства, принадлежность к сообществам, которые открывают двери</div></div>
+        <div class="ar-card" style="--c:#8a6a3e"><div class="ar-card-h">Символический</div><div class="ar-card-d">престиж, репутация, авторитет, признание</div></div>
+      </div>
+      <div class="ar-cap">Bourdieu P. (1986). The forms of capital · капиталы можно накапливать и превращать друг в друга: учёная степень (культурный) → репутация (символический) → приглашения и знакомства (социальный) → гонорары (экономический) — и в обратную сторону</div>
+    </div>
+    <p><strong>Габитус.</strong> Самое известное понятие Бурдьё. Габитус — это система устойчивых установок, усвоенных в процессе социализации: привычки, вкусы, манера говорить и держаться, представления о том, что «для таких, как я», а что нет. Это общественные структуры, вписанные в тело и ум. Мы его почти не осознаём, но он направляет наши мысли и поступки.</p>
+    <p>Представим девочку из семьи школьной учительницы и парикмахера. С детства она знает, что нужно хорошо учиться, сдать экзамены, поступить в университет и найти надёжную работу, — и это кажется ей естественным порядком вещей. А мальчик из семьи предпринимателей с детства слышит о бизнесе и инвестициях, много путешествует и привык, что его поддержат в любом начинании; и мир, и свои возможности он видит иначе. Каждому из них в одних местах «своё», в других — «не своё», и это чувство управляет выбором профессии, друзей, досуга, даже еды. Попытка вести себя «не по габитусу» вызывает почти телесное ощущение неловкости, будто играешь чужую роль.</p>
+    <p>Свой подход Бурдьё называл <strong>структурным конструктивизмом</strong>. С одной стороны, в обществе есть объективные структуры, которые не зависят от воли людей и направляют их поступки, — здесь он наследник Дюркгейма и Маркса. С другой стороны, люди сами конструируют свои представления о мире и действуют в соответствии с ними — здесь он ближе к Веберу и интеракционистам. Габитус связывает одно с другим: это объективная структура общества, ставшая личным чувством того, как надо себя вести.</p>
+    <p>Габитус связывает объективную структуру общества с поведением отдельного человека. Он общий для людей одной среды — поэтому они легко находят общий язык — и воспроизводит неравенство: школа, например, вознаграждает тех, кто принёс из семьи «правильный» культурный капитал, а остальным кажется, что успех зависит только от личных способностей. Изменить габитус трудно, но возможно — через новый опыт, образование, другую среду. Бурдьё и сам был тому примером.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-giddens">
+  <div style="max-width:880px;">
+    <div class="section-num">1984 · Кембридж, Лондон</div>
+    <div class="disc-meta">ни структура, ни человек по отдельности</div>
+    <h2>Энтони Гидденс: <em>теория структурации</em></h2>
+    <p>Ко второй половине XX века социология разделилась на два лагеря. Структуралисты и функционалисты видели в обществе систему объективных структур, а в человеке — их носителя; свобода воли и уникальность личности в такой картине выглядят почти иллюзией. Интерпретативная социология, наоборот, подчёркивала, что люди — сознательные, рефлексирующие агенты, которые сами наделяют мир смыслами. «В интерпретативной социологии приоритет отдаётся действию и значению, — писал британский социолог Энтони Гидденс, — в структурализме и функционализме — структуре и её принуждающим качествам».</p>
+    <p>Теория структурации («Устроение общества», 1984) — попытка соединить эти взгляды. Её центр — <strong>дуальность структуры</strong>: социальные структуры одновременно и условие, и результат человеческих действий. Мы приходим на урок вовремя, стоим в очередях, заполняем резюме по правилам, которых не придумывали. Но эти правила существуют, только пока люди их выполняют: если никто так не поступает, структура исчезает. Структура не только ограничивает, но и даёт возможности.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Цикл структурации</div>
+      <div class="ar-scroll">
+      <svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Цикл: социальная структура даёт агентам знание о правилах; агенты ставят свои цели; действуют рефлексивно; своими действиями воспроизводят и изменяют структуру" style="width:100%;height:auto;display:block;">
+        <defs><marker id="sg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#3d5240"/></marker></defs>
+        <g font-family="Jost,sans-serif" font-size="13" text-anchor="middle" fill="#1c2b1e">
+          <rect x="290" y="20" width="180" height="56" rx="8" fill="#8a6a3e"/><text x="380" y="44" fill="#faf6ef">Социальная структура</text><text x="380" y="62" fill="#faf6ef" font-size="11">правила и ресурсы</text>
+          <rect x="540" y="135" width="190" height="56" rx="8" fill="#6e8fa8"/><text x="635" y="159" fill="#faf6ef">Знание агентов</text><text x="635" y="177" fill="#faf6ef" font-size="11">как здесь всё устроено</text>
+          <rect x="290" y="252" width="180" height="56" rx="8" fill="#4a7c59"/><text x="380" y="276" fill="#faf6ef">Цели агентов</text><text x="380" y="294" fill="#faf6ef" font-size="11">свои причины и мотивы</text>
+          <rect x="30" y="135" width="190" height="56" rx="8" fill="#b8924a"/><text x="125" y="159" fill="#faf6ef">Рефлексивное действие</text><text x="125" y="177" fill="#faf6ef" font-size="11">воспроизводит и меняет</text>
+          <g stroke="#3d5240" stroke-width="2.4" fill="none" marker-end="url(#sg)"><path d="M472 56 C 560 70, 620 100, 632 130"/><path d="M632 194 C 620 240, 540 270, 474 280"/><path d="M288 280 C 210 270, 140 240, 128 196"/><path d="M128 132 C 140 90, 210 64, 286 52"/></g>
+          <text x="380" y="168" font-size="12" fill="#5b4636">структура — одновременно</text><text x="380" y="186" font-size="12" fill="#5b4636">условие и результат действий</text>
+        </g>
+      </svg>
+      </div>
+      <div class="ar-cap">Giddens A. The Constitution of Society (1984) · по Гидденсу, люди действуют не как автоматы, а зная правила и имея собственные цели — и потому могут их менять</div>
+    </div>
+    <p>Гидденс объяснял это на примере языка. Язык существует независимо от каждого из нас: мы не придумали ни одной буквы и ни одного правила и даже не знаем толком, как он работает. Но язык живёт, только пока на нём говорят и пишут, — и, говоря, люди постоянно его меняют: появляются новые слова, отмирают старые, меняется грамматика. С общественными структурами так же: мы застаём их готовыми, действуем внутри них — и, действуя, воспроизводим и меняем. «Быть человеческим существом — значит быть целеустремлённым агентом, который и имеет причины своих действий, и способен их объяснить, если его спросят, — в том числе и солгать о них», — писал Гидденс.</p>
+    <p>Гидденс, наш современник, много писал и о «поздней современности» — мире рисков, глобализации и постоянного переосмысления себя, — и о политике изменения климата. Его «парадокс Гидденса» звучит так: поскольку опасности климатических изменений не ощущаются в повседневной жизни, многие люди ничего не будут делать, пока не станет слишком поздно.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-synthesis">
+  <div style="max-width:900px;">
+    <div class="section-num">синтез</div>
+    <div class="disc-meta">как сложить полтора века социологии в одну картину</div>
+    <h2>Три вектора <em>и пять уроков</em></h2>
+    <p>Если посмотреть на историю социологии с высоты, через все главы этого обзора проходят три линии. Это не школы с членскими билетами, а скорее три вопроса, которые социология задаёт обществу: что удерживает его вместе, кто в нём получает ресурсы и власть и как люди сами его понимают и создают. Многие авторы стоят на пересечении линий, так что это оптика, а не строгая классификация.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Три вектора социологической мысли</div>
+      <div class="ar-grid ar-g3 soc-vec">
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">порядок</div><div class="ar-card-h">Порядок и структура</div><div class="ar-card-d"><b>Вопрос:</b> что удерживает общество от распада?<br><b>Линия:</b> <a href="#s-comte">Конт</a> → <a href="#s-spencer">Спенсер</a> → <a href="#s-durkheim">Дюркгейм</a> → <a href="#s-parsons">Парсонс</a> → <a href="#s-merton">Мертон</a><br><b>Учит</b> видеть за хаосом повседневности устойчивые институты и их явные и скрытые функции</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-n">власть</div><div class="ar-card-h">Конфликт и власть</div><div class="ar-card-d"><b>Вопрос:</b> кто получает ресурсы и кто принимает решения?<br><b>Линия:</b> <a href="#s-marx">Маркс</a> → <a href="#s-conflict">Козер и Дарендорф</a> → <a href="#s-elites">теория элит</a> → <a href="#s-opinion">общественное мнение</a> → <a href="#s-critical">Франкфуртская школа</a><br><b>Учит</b> замечать интересы, неравенство и способы управлять мнениями</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">смысл</div><div class="ar-card-h">Смысл и интерпретация</div><div class="ar-card-d"><b>Вопрос:</b> как люди сами создают свой социальный мир?<br><b>Линия:</b> <a href="#s-weber">Вебер</a> → <a href="#s-interaction">Мид, Блумер, Гофман</a> → <a href="#s-construct">Бергер и Лукман</a><br><b>Учит</b> видеть, как общество складывается из смыслов, символов и повседневного общения</div></div>
+      </div>
+      <div class="ar-cap">Обобщение редакции · <a href="#s-bourdieu">Бурдьё</a> и <a href="#s-giddens">Гидденс</a> — попытки соединить все три линии: структуры существуют только в действиях людей, а действия — только внутри структур</div>
+    </div>
+    <p>Что из всего этого может пригодиться обычному человеку, а не только студенту-социологу? Мы бы выделили пять уроков — каждый можно превратить в вопрос, который стоит иногда задавать себе.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Пять уроков социологии и вопросы к себе</div>
+      <div class="ar-scroll"><table class="ar-table soc-lessons">
+        <thead><tr><th>Урок</th><th>Откуда</th><th>Вопрос к себе</th></tr></thead>
+        <tbody>
+          <tr><td><b>1. Естественное часто сделано людьми.</b> Многие «вечные» порядки — от устройства семьи до денег и школы — результат договорённостей, которые можно пересматривать</td><td>Бергер и Лукман</td><td>Это закон природы или привычный порядок, который однажды кто-то завёл?</td></tr>
+          <tr><td><b>2. Мнения приходят не только из собственной головы.</b> Мы живём в псевдосреде из чужих рассказов, стереотипов и сообщений лидеров мнений</td><td>Липпман, Лазарсфельд, Бернейс</td><td>Откуда я это знаю, кто мне это рассказал и зачем?</td></tr>
+          <tr><td><b>3. У власти своя логика.</b> Организации тяготеют к олигархии, а власть объясняет себя «политическими формулами»</td><td>Моска, Михельс, Дарендорф</td><td>Как здесь распределена власть и кто контролирует тех, у кого она есть?</td></tr>
+          <tr><td><b>4. У каждого есть габитус.</b> Вкусы, амбиции и чувство «это не для меня» во многом усвоены в детстве</td><td>Бурдьё</td><td>Это мой выбор — или граница, которую я принимаю за свою?</td></tr>
+          <tr><td><b>5. Структуры держатся на действиях.</b> Правила живут, пока их воспроизводят, и меняются, когда достаточно многие начинают действовать иначе</td><td>Гидденс</td><td>Какие правила я поддерживаю каждый день — и какие могу изменить вместе с другими?</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">Обобщение редакции · у каждого урока есть предел: не всё на свете конструкт, не всякое мнение навязано, не всякая власть — заговор меньшинства</div>
+    </div>
+    <p>Эти уроки легко довести до крайности, и тогда они становятся вредными. Из «всё сконструировано» не следует, что сконструированы законы физики и изменение климата: договорённостью могут быть деньги, но не концентрация CO₂ в атмосфере. Из теории элит не следует, что «демократия — иллюзия», хотя классики иногда так и думали: современные исследования скорее показывают, что качество демократии зависит от открытости элит, конкуренции и механизмов подотчётности — то есть от того, что общество может строить и защищать. А понимание собственного габитуса — не повод для фатализма: Бурдьё сам был сыном сельского почтальона, ставшим профессором Коллеж де Франс.</p>
+    <p>Как эти уроки работают на практике — в эссе <a href="essay-community-power.html">«Никто не спасает планету в одиночку»</a> (пятый урок: структуры меняются, когда меняются действия многих), <a href="essay-truth-and-climate.html">«Истина — главный вопрос экологии»</a> (второй урок: откуда мы знаем то, что знаем) и <a href="essay-psychology-basics.html">«Основы психологии»</a> — о том, как стереотипы и когнитивные искажения выглядят изнутри одной головы.</p>
+    <p class="hist-back"><a href="#map">↑ К карте</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="ecology">
+  <div style="max-width:880px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">почему экологический кризис — социальный</div>
+    <h2>Социология <em>и экология</em></h2>
+    <p>Экологические проблемы кажутся природными — углекислый газ, пластик, вырубки. Но их причины и решения лежат в обществе: в том, как устроены экономика, власть, нормы, привычки и связи между людьми. Почти каждый подход из этого обзора помогает это увидеть.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Как разные подходы объясняют экологический кризис</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-h">Дюркгейм</div><div class="ar-card-d">общие нормы и плотные связи помогают обществу действовать сообща; атомизация мешает совместным решениям</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">Маркс и теория конфликта</div><div class="ar-card-d">кто владеет ресурсами и кто платит за загрязнение; экологические конфликты — это конфликты интересов</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-h">Вебер</div><div class="ar-card-d">ценности меняют экономику: как протестантская этика помогла капитализму, так новые ценности могут поддержать устойчивость</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-h">Мертон</div><div class="ar-card-d">у привычных институтов есть скрытые экологические функции и дисфункции — от автомобиля как статуса до моды как способа различения</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-h">Михельс и Липпман</div><div class="ar-card-d">даже экологические организации рискуют олигархизацией; общественное мнение о климате формируется через стереотипы и лидеров мнений</div></div>
+        <div class="ar-card" style="--c:#8a6a3e"><div class="ar-card-h">Бурдьё и Гидденс</div><div class="ar-card-d">экологичный образ жизни может становиться знаком статуса; структуры воспроизводятся нашими действиями — значит, и меняются ими</div></div>
+      </div>
+      <div class="ar-cap">Обобщение редакции · см. также Beck U. Risikogesellschaft (1986); Giddens A. The Politics of Climate Change (2009)</div>
+    </div>
+    <p>Главный вывод: отдельные «правильные» поступки важны, но экологические изменения происходят тогда, когда меняются структуры — нормы, институты, правила игры, — а структуры, как показал Гидденс, меняются действиями множества людей. Об этом — эссе <a href="essay-community-power.html">«Никто не спасает планету в одиночку»</a>, <a href="essay-commons.html">«Что не помещается между государством и рынком»</a> и <a href="essay-carbon-budget.html">«Полторы тонны»</a>.</p>
+  </div>
+</section>
+
+<section class="content-section" id="honest">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">критика темы</div>
+    <h2>Честный <em>взгляд</em></h2>
+    <p><strong>Большие теории плохо проверяются.</strong> Схемы Конта, Спенсера, Маркса и Парсонса объясняют «всё» — и потому их трудно опровергнуть. Прогнозы классиков часто не сбывались: позитивная стадия не отменила религию, капитализм не привёл к обнищанию рабочих в развитых странах. Современная социология опирается на более скромные «теории среднего уровня», как называл их Мертон, и на данные.</p>
+    <p><strong>Тезисы классиков стоит проверять сегодняшними данными.</strong> Например, распространённое мнение, что с урбанизацией самоубийств становится всё больше, данными не подтверждается: по оценкам ВОЗ, в мире стандартизованный по возрасту уровень самоубийств с 2000 по 2019 год снизился более чем на треть, в том числе и в России. Связь с социальной интеграцией Дюркгейм описал верно, но выводы требуют аккуратности.</p>
+    <p><strong>Научность и ценности.</strong> Позитивисты требовали от социолога беспристрастности, критические теоретики — открытой позиции. Спор не решён до сих пор: честная социология старается отделять факты от оценок и прямо говорить о своих ценностях, когда они есть.</p>
+    <p><strong>Западный фокус.</strong> Канон социологии — почти сплошь европейцы и американцы. А ведь, например, Питирим Сорокин, высланный из Советской России в 1922 году, основал социологический факультет Гарварда и создал теорию социальной мобильности; в России работали Максим Ковалевский и другие. Мир социологии шире этой хронологии.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="outro">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <h2>Итог: <em>общество делает нас, мы делаем общество</em></h2>
+    <p>Социология началась с надежды Конта открыть законы общества так же, как физики открывают законы природы. За полтора века она стала разнообразнее и скромнее. Спенсер и Дюркгейм показали, что общество — больше суммы людей; Маркс и теоретики конфликта — что за порядком стоят интересы и власть; Вебер и интеракционисты — что общество состоит из смыслов, которые люди создают в общении; Бергер и Лукман — что естественное часто оказывается сделанным; теоретики элит и общественного мнения — кто и как управляет решениями и мнениями; франкфуртцы — как потребление становится образом жизни; Бурдьё — как неравенство вписывается в тела и вкусы. А Гидденс соединил всё это в простой формуле: структуры формируют нас, но существуют только благодаря нашим действиям — и потому могут меняться.</p>
+    <p style="margin-top:2rem;">Читайте также: <a href="essay-knowledge-web.html">Сеть знаний: как интернет меняет знание, школу и общество</a> · <a href="essay-community-survives.html">Что нужно общине, чтобы не распасться</a> · <a href="essay-community-power.html">Никто не спасает планету в одиночку</a> · <a href="essay-commons.html">Что не помещается между государством и рынком</a> · <a href="essay-kropotkin.html">Кропоткин в Сибири. Что он искал и чего не нашёл</a> · <a href="essay-network-states.html">Сетевые государства: объединить людей не страхом</a> · <a href="essay-psychology-basics.html">Основы психологии: от Фрейда до когнитивных искажений</a></p>
+    <div class="sources">
+      <div class="src-title"><small>Источники</small>На чём основан текст</div>
+      <ol class="src-list" id="src">
+        <li><span class="src-a">Конт О.</span> Курс позитивной философии (1830–1842); Спенсер Г. Основания социологии (1876–1896).</li>
+        <li><span class="src-a">Маркс К., Энгельс Ф.</span> Манифест коммунистической партии (1848); Маркс К. К критике политической экономии (1859); Капитал, т. 1 (1867).</li>
+        <li><span class="src-a">Дюркгейм Э.</span> О разделении общественного труда (1893); Метод социологии (1895); Самоубийство (1897).</li>
+        <li><span class="src-a">Вебер М.</span> Протестантская этика и дух капитализма (1904–1905); Хозяйство и общество (1922).</li>
+        <li><span class="src-a">Parsons T.</span> The Structure of Social Action (1937); The Social System (1951).</li>
+        <li><span class="src-a">Merton R. K.</span> (1938). Social structure and anomie; Social Theory and Social Structure (1949).</li>
+        <li><span class="src-a">Coser L.</span> The Functions of Social Conflict (1956); Dahrendorf R. Class and Class Conflict in Industrial Society (1959).</li>
+        <li><span class="src-a">Mead G. H.</span> Mind, Self, and Society (1934); Blumer H. Symbolic Interactionism (1969); Thomas W. I., Thomas D. S. The Child in America (1928); Goffman E. The Presentation of Self in Everyday Life (1959).</li>
+        <li><span class="src-a">Berger P., Luckmann T.</span> The Social Construction of Reality (1966).</li>
+        <li><span class="src-a">Mosca G.</span> Elementi di scienza politica (1896); Pareto V. Trattato di sociologia generale (1916); Machiavelli N. Il Principe (1532), гл. XVIII; Michels R. Zur Soziologie des Parteiwesens (1911).</li>
+        <li><span class="src-a">Lippmann W.</span> Public Opinion (1922); Bernays E. Propaganda (1928); Lazarsfeld P., Berelson B., Gaudet H. The People's Choice (1944).</li>
+        <li><span class="src-a">Horkheimer M.</span> (1937). Traditionelle und kritische Theorie; Horkheimer M., Adorno T. Dialektik der Aufklärung (1944/1947); Marcuse H. One-Dimensional Man (1964).</li>
+        <li><span class="src-a">Bourdieu P.</span> La Distinction (1979); The forms of capital (1986); Choses dites (1987) — о «структурном конструктивизме».</li>
+        <li><span class="src-a">Giddens A.</span> The Constitution of Society (1984); The Politics of Climate Change (2009).</li>
+        <li>WHO (2021). Suicide worldwide in 2019: Global Health Estimates.</li>
+      </ol>
+<!-- ECO:MANAGED:biblink -->
+<p class="src-all"><a href="bibliography.html">Все источники сайта — в библиографии</a></p>
+<!-- /ECO:MANAGED:biblink -->
+    </div>
+    <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
+      — редакция «ЭкоСознания», раздел «Сообщество»
+    </div>
+  </div>
+</section>
+
+<style>
+.hist-nav a.ar-card{text-decoration:none;color:inherit;display:block;position:relative;transition:background .2s,transform .2s;}
+.hist-nav a.ar-card:hover{background:var(--warm);transform:translateY(-2px);}
+.hist-nav a.ar-card:focus-visible{outline:2px solid var(--moss);outline-offset:2px;}
+.hist-go{display:block;margin-top:.6rem;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);}
+.hist-back{margin-top:1.6rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;}
+.hist-back a{color:var(--moss);text-decoration:none;}
+.hist-back a:hover{text-decoration:underline;}
+section[id^="s-"],#ecology,#honest,#outro,#context{scroll-margin-top:5rem;}
+#map{scroll-margin-top:4rem;}
+.ar-grid>*{min-width:0;}
+.soc-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin:0 0 1.2rem;font-size:.74rem;color:var(--ink-light);}
+.soc-legend i{display:inline-block;width:12px;height:12px;margin-right:.4rem;vertical-align:-1px;}
+.soc-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:.6rem;align-items:stretch;}
+.soc-vec a,#s-synthesis .ar-cap a{color:var(--moss);text-decoration:none;border-bottom:1px solid rgba(74,124,89,.35);}
+.soc-vec b{font-weight:500;color:var(--ink);}
+.soc-lessons td:first-child{min-width:260px;}
+.soc-lessons td:nth-child(2){color:var(--ink-light);}
+@media(max-width:700px){.soc-lessons{min-width:0!important;}.soc-lessons thead{display:none;}.soc-lessons tr{display:block;padding:.7rem 0;border-bottom:1px solid rgba(74,124,89,.18);}.soc-lessons td{display:block;min-width:0!important;border:none!important;padding:.15rem 0!important;}.soc-lessons td:nth-child(2)::before{content:"Откуда: ";}.soc-lessons td:nth-child(3){font-style:italic;}.soc-lessons td:nth-child(3)::before{content:"Вопрос к себе: ";font-style:normal;color:var(--moss);}}
+.soc-arrow{align-self:center;font-size:1.4rem;color:var(--moss);}
+@media(max-width:860px){.soc-flow{grid-template-columns:1fr;}.soc-arrow{transform:rotate(90deg);justify-self:center;}}
+@media(max-width:700px){.hist-nav.ar-grid{grid-template-columns:1fr 1fr;}.hist-nav .ar-card-d{display:none;}.hist-nav .ar-card-n{font-size:1.1rem;}.hist-nav .ar-card-h{font-size:.95rem;}.hist-nav .hist-go{margin-top:.35rem;}}
+</style>
+
+<style>
+.ar-panel{background:var(--warm);border:1px solid rgba(74,124,89,.18);padding:1.6rem 1.4rem 1.1rem;margin:1.8rem 0;}
+.ar-sub{font-family:'Jost',sans-serif;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1rem;text-align:center;}
+.ar-cap{font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.08em;color:var(--sage-text,#6b8a70);text-align:center;margin-top:.9rem;line-height:1.6;}
+.ar-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.ar-list{list-style:none;padding:0;margin:1.2rem 0;}
+.ar-list li{padding:.7rem 0 .7rem 1.1rem;border-left:2px solid var(--fern);margin-bottom:.6rem;line-height:1.75;}
+.ar-rows{display:flex;flex-direction:column;gap:.65rem;}
+.ar-row{display:grid;grid-template-columns:200px 1fr 84px;align-items:center;gap:.9rem;}
+.ar-row-l{font-size:.85rem;color:var(--ink);line-height:1.35;}
+.ar-row-l small{display:block;color:var(--ink-light);font-size:.72rem;}
+.ar-row-b{background:rgba(74,124,89,.08);height:24px;border-radius:2px;overflow:hidden;}
+.ar-fill{height:100%;}
+.ar-row-v{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);text-align:right;}
+.ar-grid{display:grid;gap:.6rem;}
+.ar-g2{grid-template-columns:repeat(2,1fr);}.ar-g3{grid-template-columns:repeat(3,1fr);}.ar-g4{grid-template-columns:repeat(4,1fr);}
+.ar-card{background:var(--paper);border:1px solid rgba(74,124,89,.22);border-top:4px solid var(--c,#6ea87e);padding:.85rem .95rem;}
+.ar-card-n{font-family:'Cormorant Garamond',serif;font-size:1.7rem;line-height:1;color:var(--c,#4a7c59);}
+.ar-card-h{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin:.25rem 0 .3rem;line-height:1.25;}
+.ar-card-d{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card ul{margin:.2rem 0 0;padding-left:1.05rem;font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card li{margin-bottom:.25rem;}
+.ar-dark{background:#4a7c59;border-color:#4a7c59;}
+.ar-dark .ar-card-n{color:#d3e6d0;}.ar-dark .ar-card-h{color:#faf6ef;}.ar-dark .ar-card-d,.ar-dark ul{color:rgba(250,246,239,.85);}
+.ar-warn{background:#f3e5dc;border-color:rgba(122,79,46,.3);--c:#7a4f2e;}
+.ar-table{width:100%;border-collapse:collapse;font-size:.8rem;line-height:1.45;min-width:620px;}
+.ar-table th{font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);text-align:left;padding:.5rem .6rem;border-bottom:1px solid rgba(74,124,89,.3);font-weight:500;}
+.ar-table td{padding:.55rem .6rem;border-bottom:1px solid rgba(74,124,89,.12);color:var(--ink-light);vertical-align:top;}
+.ar-table td:first-child{color:var(--ink);font-weight:500;}
+.ar-table th,.ar-table td{overflow-wrap:normal;word-break:normal;}
+.ar-stack{display:flex;height:46px;border-radius:3px;overflow:hidden;font-family:'Jost',sans-serif;font-size:.74rem;color:#faf6ef;}
+.ar-stack>div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 .25rem;}
+.ar-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin-top:.7rem;font-size:.74rem;color:var(--ink-light);}
+.ar-legend span{display:inline-flex;align-items:center;gap:.4rem;}
+.ar-legend i{display:inline-block;width:12px;height:12px;}
+.ar-check{margin:0;padding-left:1.4rem;}
+.ar-check li{margin-bottom:.6rem;line-height:1.6;font-size:.9rem;color:var(--ink-light);}
+.ar-check b{color:var(--ink);font-weight:500;}
+.ar-months{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;}
+.ar-m{background:var(--paper);border:1px solid rgba(74,124,89,.2);border-top:4px solid var(--c,#6ea87e);padding:.6rem .65rem;font-size:.72rem;line-height:1.45;color:var(--ink-light);}
+.ar-m b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:500;color:var(--ink);margin-bottom:.15rem;}
+.ar-h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem;color:var(--ink);}
+@media(max-width:860px){ .ar-g4{grid-template-columns:repeat(2,1fr);} .ar-g3{grid-template-columns:repeat(2,1fr);} .ar-months{grid-template-columns:repeat(3,1fr);} }
+@media(max-width:700px){
+  .ar-scroll svg{min-width:620px;}
+  .ar-row{grid-template-columns:1fr 76px;}
+  .ar-row-l{grid-column:1 / -1;}
+  .ar-g2,.ar-g3,.ar-g4{grid-template-columns:1fr;}
+  .ar-months{grid-template-columns:repeat(2,1fr);}
+  .ar-stack{font-size:.62rem;}
+}
+</style>
+<!-- ECO:MANAGED:related -->
+<section class="related">
+  <div class="related-inner">
+    <div class="related-label">Читать дальше</div>
+    <div class="related-grid">
+      <a href="essay-commons.html" class="related-card"><img class="card-thumb" src="assets/img/commons-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Эссе</div><div class="related-card-title">Что не помещается между государством и рынком</div></a>
+      <a href="essay-community-survives.html" class="related-card"><img class="card-thumb" src="assets/img/community-survives-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Эссе</div><div class="related-card-title">Что нужно общине, чтобы не распасться</div></a>
+      <a href="essay-kropotkin.html" class="related-card"><img class="card-thumb" src="assets/img/kropotkin-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Эссе</div><div class="related-card-title">Кропоткин в Сибири. Что он искал и чего не нашёл</div></a>
+      <a href="map-social.html" class="related-card"><img class="card-thumb" src="assets/img/social-map-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Интерактивная карта</div><div class="related-card-title">Карта социологии и психологии</div></a>
+      <a href="section-humanities.html" class="related-card"><img class="card-thumb" src="assets/img/humanities-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Подраздел</div><div class="related-card-title">Гуманитарные науки</div></a>
+      <a href="essay-psychology-history.html" class="related-card"><img class="card-thumb" src="assets/img/psychology-history-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Эссе</div><div class="related-card-title">История психологии: двенадцать вех</div></a>
+    </div>
+  </div>
+</section>
+<!-- /ECO:MANAGED:related -->
+
+<!-- ECO:MANAGED:mapref -->
+<aside class="mapref" aria-label="На картах споров"><span class="mapref-l">На картах споров</span><a href="map-social.html#p-durkheim" title="Карта социологии и психологии">Эмиль Дюркгейм</a><a href="map-social.html#p-comte" title="Карта социологии и психологии">Огюст Конт</a><a href="map-philosophy.html#p-marx" title="Карта философских споров">Карл Маркс</a><a href="map-social.html#p-spencer" title="Карта социологии и психологии">Герберт Спенсер</a><a href="map-social.html#p-giddens" title="Карта социологии и психологии">Энтони Гидденс</a><a href="map-social.html#p-weber" title="Карта социологии и психологии">Макс Вебер</a></aside>
+<!-- /ECO:MANAGED:mapref -->
+</main>
+
+<!-- ECO:MANAGED:footer -->
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo">
+        <svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg>
+        <span class="gf-logo-text">Эко<em>Сознание</em></span>
+      </a>
+      <p class="gf-tagline">Экологический взгляд как линза для любой сферы жизни</p>
+    </div>
+    <div class="gf-cols">
+      <div>
+        <div class="gf-col-title">Разделы</div>
+        <div class="gf-sections">
+          <a href="section-philosophy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Философия</span></a>
+          <a href="section-psychology.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Психология</span></a>
+          <a href="section-lifestyle.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Стиль жизни</span></a>
+          <a href="section-technologies.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="gf-sec-name">Технологии</span></a>
+          <a href="section-food.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Питание</span></a>
+          <a href="section-architecture.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Архитектура</span></a>
+          <a href="section-economy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Экономика</span></a>
+          <a href="section-education.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="gf-sec-name">Образование</span></a>
+          <a href="section-community.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Сообщество</span></a>
+          <a href="section-travel.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="gf-sec-name">Путешествия</span></a>
+          <a href="section-health.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Здоровье</span></a>
+          <a href="section-science.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="gf-sec-name">Наука</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">Навигация</div>
+        <nav class="gf-nav-links">
+          <a href="index.html" class="gf-nav-link">Главная</a>
+          <a href="paths.html" class="gf-nav-link">Тропы чтения</a>
+          <a href="calc.html" class="gf-nav-link">Калькуляторы</a>
+          <a href="bibliography.html" class="gf-nav-link">Библиография</a>
+          <a href="tree.html" class="gf-nav-link">Дерево материалов</a>
+          <a href="thinkers.html" class="gf-nav-link">Указатель имён</a>
+          <a href="search.html" class="gf-nav-link">Поиск</a>
+          <a href="method.html" class="gf-nav-link">Как устроены материалы</a>
+          <a href="about.html" class="gf-nav-link">О проекте</a>
+          <a href="glossary.html" class="gf-nav-link">Глоссарий</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 ЭкоСознание</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">О проекте</a>
+      <a href="glossary.html">Глоссарий</a>
+    </div>
+  </div>
+</footer>
+<!-- /ECO:MANAGED:footer -->
+
+
+<!-- ECO:MANAGED:js -->
+<script src="assets/global.js?v=d02edb25" defer></script>
+<!-- /ECO:MANAGED:js -->
+</body>
+</html>
