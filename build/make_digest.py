@@ -23,7 +23,7 @@ from html import escape, unescape
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://morgunkonstantin.github.io/ecology-v2"
+SITE = "https://morgunkonstantin.github.io/ecology"
 LIMIT = 3900  # у Telegram предел 4096 символов на сообщение
 SKIP = re.compile(r"вёрстк|сборк|README|исправлен|перенос", re.I)  # служебные записи CHANGES
 MONTHS = {m: i + 1 for i, m in enumerate(

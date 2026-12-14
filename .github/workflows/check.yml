@@ -1,0 +1,38 @@
+# Автопроверка сайта на каждый push и pull request.
+#   links  — битые ссылки и картинки, якоря, повторные id, alt, блоки ECO:MANAGED (build/check_site.py)
+#   layout — горизонтальная прокрутка на 390 и 1440 px и ошибки JS на всех страницах (build/check_layout.js)
+name: Проверка сайта
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ссылки, якоря, id, alt
+        run: python3 build/check_site.py
+
+  layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Установить Playwright и Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Вёрстка в браузере
+        run: |
+          python3 -m http.server 8766 >/dev/null 2>&1 &
+          for i in $(seq 1 20); do curl -sf http://localhost:8766/index.html >/dev/null && break; sleep 0.5; done
+          node build/check_layout.js 8766
