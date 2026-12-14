@@ -6,12 +6,36 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 14 Dec 2026 15:52:25 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 16:03:00 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>ИИ и дата-центры: сколько стоит один запрос</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-ai-datacenters.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-ai-datacenters.html</guid>
+    <description>Сколько энергии и воды тратит искусственный интеллект: обучение и ответы, первые данные компаний об одном запросе и их оговорки, прогноз МЭА до 2030 года, Ирландия, вода в засушливых регионах, рост выбросов техкомпаний и что можно сделать.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Цемент и сталь: как обезуглеродить каркас цивилизации</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-cement-steel.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-cement-steel.html</guid>
+    <description>Почему цемент и сталь дают около седьмой части выбросов CO₂ и как их сократить: переплавка лома и водородная сталь (HYBRIT, Stegra), цемент с меньшим клинкером, первое улавливание CO₂ на цементном заводе в Бревике, экономное проектирование и углеродная пошлина ЕС.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Хранение энергии: как запасти солнце на ночь и лето на зиму</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-energy-storage.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-energy-storage.html</guid>
+    <description>Как запасти энергию солнца и ветра на часы, недели и сезоны: гидроаккумулирующие станции, литиевые аккумуляторы и падение их цены, песчаные и водяные тепловые накопители, водород и сжатый воздух, гибкость сети и что из этого имеет смысл дома.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Тепловые насосы: тепло из холода — от дома до города</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-heat-pumps.html</link>
