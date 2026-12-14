@@ -6,17 +6,41 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 14 Dec 2026 15:08:01 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 15:16:13 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
   <item>
+    <title>Тепловые насосы: тепло из холода — от дома до города</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-heat-pumps.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-heat-pumps.html</guid>
+    <description>Как тепловой насос получает тепло с улицы, из земли и воды, работает ли он в мороз (данные Норвегии, Финляндии и полевых испытаний), что он даёт климату, почему важен хладагент, как насосы греют целые районы и как выбрать насос для дома.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Гидропоника и вертикальные фермы: вода, земля и киловатт-часы</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-hydroponics.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-hydroponics.html</guid>
+    <description>Когда выращивание без почвы экономит воду и землю, а когда тратит слишком много энергии: гидропоника в теплице и вертикальные фермы на светодиодах, измерения урожая, воды и углеродного следа, волна банкротств 2023–2025 годов и где эта технология действительно имеет смысл.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Пермакультура: проектировать участок как экосистему</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-permaculture.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-permaculture.html</guid>
     <description>Что такое пермакультура на самом деле: три этических принципа и двенадцать принципов Холмгрена, зоны и секторы, пищевой лес, примеры Краметерхофа и Бек-Эллуэна, что подтвердили исследования и где метод не работает, и как применять его на даче с коротким летом.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Эффект отскока: почему экономия не всегда экономит</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-rebound.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-rebound.html</guid>
+    <description>Почему более эффективные технологии часто увеличивают общее потребление: парадокс Джевонса, прямой, косвенный и общеэкономический отскок, сколько экономии он съедает по данным исследований, примеры света, машин и компьютеров и что с этим делать.</description>
     <category>Эссе</category>
     <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
   </item>
