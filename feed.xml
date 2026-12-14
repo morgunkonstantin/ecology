@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 14 Dec 2026 16:03:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 17:06:57 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -17,6 +17,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-ai-datacenters.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-ai-datacenters.html</guid>
     <description>Сколько энергии и воды тратит искусственный интеллект: обучение и ответы, первые данные компаний об одном запросе и их оговорки, прогноз МЭА до 2030 года, Ирландия, вода в засушливых регионах, рост выбросов техкомпаний и что можно сделать.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Улавливание CO₂: обещания, масштаб и честный счёт</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-carbon-capture.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-carbon-capture.html</guid>
+    <description>Чем улавливание на трубе отличается от удаления CO₂ из атмосферы, сколько на самом деле улавливают в мире, почему многие проекты не выходят на проектную мощность, прямое улавливание из воздуха, сколько удаления нужно к середине века, риски и где эта технология оправдана.</description>
     <category>Эссе</category>
     <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -33,6 +41,22 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-energy-storage.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-energy-storage.html</guid>
     <description>Как запасти энергию солнца и ветра на часы, недели и сезоны: гидроаккумулирующие станции, литиевые аккумуляторы и падение их цены, песчаные и водяные тепловые накопители, водород и сжатый воздух, гибкость сети и что из этого имеет смысл дома.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Электромобиль или автобус: сменить двигатель или способ ездить</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-ev-or-bus.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-ev-or-bus.html</guid>
+    <description>Насколько электромобиль чище бензинового за весь срок службы, чего он не меняет — пробки, место, безопасность, пыль от шин, — сколько людей пропускает полоса улицы при разном транспорте, электробусы и троллейбусы, схема «избегать, пересесть, улучшить» и что это значит для нас.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Энергосети: самая незаметная машина энергоперехода</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-grids.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-grids.html</guid>
+    <description>Почему сеть стала узким местом энергоперехода: блэкаут в Испании и Португалии 2025 года, как устроена и балансируется сеть, очереди на подключение и 80 млн км новых линий, инерция и напряжение, дальние линии постоянного тока, умные сети и изолированные посёлки России.</description>
     <category>Эссе</category>
     <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
   </item>
