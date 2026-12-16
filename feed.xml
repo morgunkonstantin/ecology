@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Wed, 16 Dec 2026 13:49:32 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 14:55:17 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -29,10 +29,34 @@
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Атомная энергетика сегодня: стройки, сроки и отходы</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-nuclear-today.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-nuclear-today.html</guid>
+    <description>Сколько АЭС работает и строится, почему западные стройки опаздывают и дорожают, Россия и «Росатом», малые модульные реакторы, финское хранилище Онкало и место атома рядом с ветром и солнцем.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Пластик и химия: материал, который никуда не уходит</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-plastics.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-plastics.html</guid>
     <description>Рост производства пластика, 16 тысяч химических веществ в его составе, микро- и нанопластик, честное сравнение бумаги и пластика, глобальный договор, которого пока нет, и что работает.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Морской транспорт: невидимый конвейер мировой торговли</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-shipping.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-shipping.html</guid>
+    <description>Судоходство везёт больше 80% мировой торговли и даёт около 3% выбросов. Сера и облака, новое топливо, медленное плавание и паруса, отложенные правила ИМО, шум, балласт, разливы и Арктика.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Очистка сточных вод: куда уходит вода после нас</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-wastewater.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-wastewater.html</guid>
+    <description>Как работают очистные сооружения, почему важно удалять азот и фосфор, биогаз из ила, опыт Петербурга, септики и искусственные болота, лекарства и микрозагрязнители — и что не стоит смывать.</description>
     <category>Эссе</category>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
   </item>
