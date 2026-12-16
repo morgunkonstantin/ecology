@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 14 Dec 2026 17:06:57 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:26:02 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -69,6 +69,14 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Водород: топливо будущего или будущее, которое всё время откладывается</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-hydrogen.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-hydrogen.html</guid>
+    <description>Водород — носитель, а не источник энергии. Цвета водорода, потери на каждом шаге, «водородная лестница», утечки и разница между объявленными проектами и стройками.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Гидропоника и вертикальные фермы: вода, земля и киловатт-часы</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-hydroponics.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-hydroponics.html</guid>
@@ -85,10 +93,26 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Железная дорога: самая тихая климатическая технология</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-rail-freight.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-rail-freight.html</guid>
+    <description>Почему поезд тратит в разы меньше энергии, чем грузовик и самолёт, почему грузы всё равно уходят на фуры и что делают Швейцария, Франция и ночные поезда Европы.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Эффект отскока: почему экономия не всегда экономит</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-rebound.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-rebound.html</guid>
     <description>Почему более эффективные технологии часто увеличивают общее потребление: парадокс Джевонса, прямой, косвенный и общеэкономический отскок, сколько экономии он съедает по данным исследований, примеры света, машин и компьютеров и что с этим делать.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Переработка на самом деле: что происходит после контейнера</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-recycling.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-recycling.html</guid>
+    <description>Что перерабатывается хорошо, а что нет: металлы, стекло, бумага и пластик, даунсайклинг, китайский запрет 2018 года, сортировка и утилизация в России, залоговые системы.</description>
     <category>Эссе</category>
     <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
   </item>
