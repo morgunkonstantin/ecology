@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Wed, 16 Dec 2026 15:12:58 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 15:21:58 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -21,10 +21,26 @@
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Город против жары и наводнений: деревья, крыши и карты рисков</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-city-heat.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-city-heat.html</guid>
+    <description>Жара — самое смертоносное природное бедствие Европы. Остров тепла, деревья, светлые крыши, планы действий в жару в Ахмедабаде и Франции, ливни и карты рисков, кондиционер как спаситель и ловушка.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Велосипед и город: инфраструктура, которая окупается быстрее дороги</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-cycling.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-cycling.html</guid>
     <description>Как Копенгаген и Париж стали велосипедными, что велосипед даёт здоровью, почему нужна сеть защищённых дорожек, электровелосипеды, зимняя езда и ответы на частые возражения.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Плотины и реки: чистая энергия против живой воды</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-dams-rivers.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-dams-rivers.html</guid>
+    <description>Гидроэнергия даёт около 14% мирового электричества, но лишь 37% длинных рек остаются свободно текущими. Рыба, ил и поймы, метан водохранилищ, Волжский каскад, снос плотин в Европе и США и как строить разумнее.</description>
     <category>Эссе</category>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -65,6 +81,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-plastics.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-plastics.html</guid>
     <description>Рост производства пластика, 16 тысяч химических веществ в его составе, микро- и нанопластик, честное сравнение бумаги и пластика, глобальный договор, которого пока нет, и что работает.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Точное земледелие: каждому метру поля — своя доза</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-precision-farming.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-precision-farming.html</guid>
+    <description>Спутники, датчики, дроны и переменная норма внесения: сколько азота, пестицидов и выбросов на самом деле экономит точное земледелие, кому оно доступно, чьи это данные и где ловушка отскока.</description>
     <category>Эссе</category>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
   </item>
