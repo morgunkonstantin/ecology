@@ -6,12 +6,28 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Wed, 16 Dec 2026 15:21:58 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 15:38:05 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>ИИ для климата: где машинное обучение реально помогает</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-ai-climate.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-ai-climate.html</guid>
+    <description>Прогноз погоды GraphCast, энергосети, спутниковый поиск утечек метана и вырубок, инверсионные следы самолётов, поиск новых материалов — и ИИ для нефтедобычи. Пять вопросов к громкой новости.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Альтернативный белок: мясо из растений, грибов и клеток</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-alt-protein.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-alt-protein.html</guid>
+    <description>Сколько стоит белок для планеты, растительное мясо и его спад, ферментация и микопротеин, культивированное мясо между разрешениями и запретами — и почему самый передовой альтернативный белок — чечевица.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Экономика замкнутого цикла: когда отходы одного — сырьё для другого</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-circular-economy.html</link>
@@ -49,6 +65,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-desalination.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-desalination.html</guid>
     <description>Как работает обратный осмос, сколько энергии стоит кубометр, опыт Израиля и Персидского залива, атомное опреснение в Актау, рассол и его влияние на море — и почему опреснение стоит в конце списка водных решений.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Электронные отходы: городская шахта в ящике стола</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-e-waste.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-e-waste.html</guid>
+    <description>62 млн т электронных отходов в 2022 году и лишь 22% документированной переработки, что внутри телефона, Агбогблоши, городская добыча металлов, законы ЕС о зарядках и батареях и что делать со старой техникой.</description>
     <category>Эссе</category>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
   </item>
