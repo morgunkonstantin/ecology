@@ -6,12 +6,20 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Wed, 16 Dec 2026 14:55:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 15:12:58 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>Экономика замкнутого цикла: когда отходы одного — сырьё для другого</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-circular-economy.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-circular-economy.html</guid>
+    <description>Почему мир становится менее цикличным (6,9% вторичных материалов), лестница R, промышленный симбиоз Калуннборга, вещь как услуга, законы ЕС об экодизайне и ремонте и что происходит в России.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Велосипед и город: инфраструктура, которая окупается быстрее дороги</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-cycling.html</link>
@@ -21,10 +29,26 @@
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Опреснение: вода из моря — цена в энергии и рассоле</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-desalination.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-desalination.html</guid>
+    <description>Как работает обратный осмос, сколько энергии стоит кубометр, опыт Израиля и Персидского залива, атомное опреснение в Актау, рассол и его влияние на море — и почему опреснение стоит в конце списка водных решений.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Удобрения: хлеб из воздуха и его цена</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-fertilizers.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-fertilizers.html</guid>
     <description>Метод Габера — Боша кормит около половины человечества. Азот, фосфор и калий, закись азота и мёртвые зоны, куда уходит неусвоенный азот и как получать тот же урожай с меньшими потерями.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Геоинженерия: затемнить солнце — самый опасный план Б</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-geoengineering.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-geoengineering.html</guid>
+    <description>Удаление CO₂ и управление солнечной радиацией, урок Пинатубо, стратосферные аэрозоли и осветление облаков, шок прекращения и моральный риск, запреты, исследования и стартапы 2023–2026 годов.</description>
     <category>Эссе</category>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
   </item>
