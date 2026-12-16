@@ -90,8 +90,9 @@ DIRS = [
                 ("essay-reclaimed.html", "home"),
                 ("essay-recycling.html", "home city"),
                 ("essay-plastics.html", "home planet"),
+                ("essay-circular-economy.html", "city country"),
                 ("number-embodied.html", "home")],
-         soon=[("Экономика замкнутого цикла", "Когда отходы одного производства — сырьё для другого.", "country")]),
+         soon=[]),
     dict(id="water", num="03", tag="Вода",
          h2="Вода: от дома<br><em>до города</em>",
          lead="Вода — замкнутый цикл, который мы разорвали трубами и асфальтом. Как "
@@ -102,9 +103,9 @@ DIRS = [
                 ("essay-water-wise-garden.html", "home"),
                 ("essay-sponge-city.html", "city"),
                 ("essay-wastewater.html", "home city"),
+                ("essay-desalination.html", "city country"),
                 ("essay-virtual-water.html", "planet")],
-         soon=[("Опреснение", "Вода из моря: цена в энергии и в рассоле.", "country"),
-               ("Плотины и реки", "Гидроэнергия и орошение против живой реки.", "country")]),
+         soon=[("Плотины и реки", "Гидроэнергия и орошение против живой реки.", "country")]),
     dict(id="food", num="04", tag="Еда и земля",
          h2="Еда<br><em>и земля</em>",
          lead="Сельское хозяйство — крупнейший пользователь земли и пресной воды на "
@@ -151,12 +152,12 @@ DIRS = [
          lead="Как забрать углерод из атмосферы — и как жить в климате, который уже "
               "изменился.",
          items=[("essay-carbon-capture.html", "country planet"),
+                ("essay-geoengineering.html", "planet"),
                 ("essay-trees-carbon.html", "planet"),
                 ("essay-carbon-offsets.html", "country planet"),
                 ("essay-carbon-markets.html", "country"),
                 ("essay-heat-health.html", "home city")],
-         soon=[("Геоинженерия", "Затемнить солнце или осветлить облака: самый опасный план Б.", "planet"),
-               ("Город против жары и наводнений", "Деревья, крыши, дренаж и карты рисков.", "city")]),
+         soon=[("Город против жары и наводнений", "Деревья, крыши, дренаж и карты рисков.", "city")]),
     dict(id="home", num="08", tag="Технологии дома",
          h2="Технологии<br><em>дома</em>",
          lead="Практический блок: цикл «Дом по климату» — проектирование под климат, "
