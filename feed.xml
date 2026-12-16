@@ -6,12 +6,36 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Wed, 16 Dec 2026 13:26:02 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:49:32 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>Велосипед и город: инфраструктура, которая окупается быстрее дороги</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-cycling.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-cycling.html</guid>
+    <description>Как Копенгаген и Париж стали велосипедными, что велосипед даёт здоровью, почему нужна сеть защищённых дорожек, электровелосипеды, зимняя езда и ответы на частые возражения.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Удобрения: хлеб из воздуха и его цена</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-fertilizers.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-fertilizers.html</guid>
+    <description>Метод Габера — Боша кормит около половины человечества. Азот, фосфор и калий, закись азота и мёртвые зоны, куда уходит неусвоенный азот и как получать тот же урожай с меньшими потерями.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Пластик и химия: материал, который никуда не уходит</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-plastics.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-plastics.html</guid>
+    <description>Рост производства пластика, 16 тысяч химических веществ в его составе, микро- и нанопластик, честное сравнение бумаги и пластика, глобальный договор, которого пока нет, и что работает.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>ИИ и дата-центры: сколько стоит один запрос</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-ai-datacenters.html</link>
