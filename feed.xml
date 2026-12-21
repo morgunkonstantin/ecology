@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 21 Dec 2026 14:34:33 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 14:48:19 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -29,10 +29,34 @@
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Жизненный цикл: как считают след вещи от шахты до свалки</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-life-cycle.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-life-cycle.html</guid>
+    <description>Что такое оценка жизненного цикла, почему всё решает функциональная единица, сколько раз нужно использовать хлопковую сумку, где у разных вещей основной след — и как честными расчётами получают нужный ответ.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>«Малое прекрасно» и low-tech: когда проще значит устойчивее</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-low-tech.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-low-tech.html</guid>
     <description>Шумахер и промежуточные технологии, французское движение low-tech, холодильник из глиняных горшков и сайт на солнечной батарее, честные возражения и пять вопросов перед покупкой новой вещи.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Холод, который греет планету: хладагенты и кондиционеры</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-refrigerants.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-refrigerants.html</guid>
+    <description>От озоновой дыры к Кигалийской поправке: почему хладагенты бывают в тысячи раз сильнее CO₂, как вернулись пропан и изобутан, почему главное — утечки и утилизация, бум кондиционеров и что делать дома.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Ремонтные кафе и библиотеки вещей: техника, которой делятся</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-repair-cafe.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-repair-cafe.html</guid>
+    <description>Как из одного вечера в Амстердаме выросли тысячи ремонтных кафе, что удаётся починить и что нет, библиотеки инструментов и миф о 13 минутах работы дрели, а также как открыть такое место у себя.</description>
     <category>Эссе</category>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
