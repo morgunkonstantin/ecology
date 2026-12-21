@@ -72,6 +72,7 @@ DIRS = [
                 ("essay-energy-storage.html", "home city country"),
                 ("essay-second-life.html", "country planet"),
                 ("essay-hydrogen.html", "country planet"),
+                ("essay-geothermal.html", "home country"),
                 ("essay-grids.html", "city country"),
                 ("essay-nuclear-today.html", "country"),
                 ("revision-nuclear.html", "country planet"),
@@ -126,6 +127,7 @@ DIRS = [
                 ("essay-gene-editing.html", "planet"),
                 ("essay-regenerative-farming.html", "country planet"),
                 ("essay-living-soil.html", "home planet"),
+                ("essay-food-waste.html", "home planet"),
                 ("essay-dacha-compost.html", "home"),
                 ("thing-tomato.html", "country"),
                 ("revision-organic.html", "planet"),
@@ -165,6 +167,7 @@ DIRS = [
          lead="Как забрать углерод из атмосферы — и как жить в климате, который уже "
               "изменился.",
          items=[("essay-carbon-capture.html", "country planet"),
+                ("essay-wildfires.html", "country planet"),
                 ("essay-geoengineering.html", "planet"),
                 ("essay-city-heat.html", "city"),
                 ("essay-trees-carbon.html", "planet"),
