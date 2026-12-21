@@ -6,12 +6,20 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 21 Dec 2026 15:05:28 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 15:13:35 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>Биопластик: разлагается ли он на самом деле</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-bioplastics.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-bioplastics.html</guid>
+    <description>Два разных «био», PLA и PHA, где биопластик разлагается и где нет, пакеты, пролежавшие три года в море и в почве, оксоразлагаемый пластик, сырьё и случаи, когда компостируемая упаковка действительно уместна.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Цифровая умеренность: техника дольше, след меньше</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-digital-sobriety.html</link>
@@ -53,10 +61,26 @@
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Регенеративное земледелие: сколько углерода может удержать почва</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-regenerative-farming.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-regenerative-farming.html</guid>
+    <description>Принципы регенеративного земледелия, инициатива «4 на 1000» и опыты Ротамстеда, насыщение и обратимость почвенного углерода, спор о пастбищах, почвенные кредиты — и настоящая польза: эрозия, вода и устойчивость.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Ремонтные кафе и библиотеки вещей: техника, которой делятся</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-repair-cafe.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-repair-cafe.html</guid>
     <description>Как из одного вечера в Амстердаме выросли тысячи ремонтных кафе, что удаётся починить и что нет, библиотеки инструментов и миф о 13 минутах работы дрели, а также как открыть такое место у себя.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Вторая жизнь батарей и солнечных панелей: отходы энергоперехода</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-second-life.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-second-life.html</guid>
+    <description>Что делать со старыми аккумуляторами электромобилей и солнечными панелями: вторая жизнь, способы переработки лития, регламент ЕС о батареях, прогнозы отходов солнечной энергетики и почему они меньше угольных.</description>
     <category>Эссе</category>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
