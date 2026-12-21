@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 21 Dec 2026 16:17:31 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 23:16:26 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -69,6 +69,14 @@
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Газовая плита или индукция: что горит у нас на кухне</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-induction.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-induction.html</guid>
+    <description>Что выделяет газовое пламя в воздух кухни, почему плита теряет метан даже выключенной, как работает индукция и стоит ли менять плиту — плюс простые правила, если плита газовая.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Жизненный цикл: как считают след вещи от шахты до свалки</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-life-cycle.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-life-cycle.html</guid>
@@ -97,6 +105,22 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-noise.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-noise.html</guid>
     <description>Больше каждого пятого европейца живёт в вредном для здоровья транспортном шуме. Как шум влияет на сон и сердце, почему электромобиль на трассе почти не тише обычного и что реально помогает: 30 км/ч, тихий асфальт и тихие зоны.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Морской ветер: электростанции за горизонтом</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-offshore-wind.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-offshore-wind.html</guid>
+    <description>83 гигаватта морских ветряков к концу 2024 года: почему ветер в море ценнее, как устроены плавучие турбины, почему отрасль споткнулась о цены на сталь и кредиты — и что ветропарки значат для птиц, рыб и рыбаков.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Болота: как осушали и зачем обводняют</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-peatlands.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-peatlands.html</guid>
+    <description>Торфяники занимают 3–4% суши, но хранят вдвое больше углерода, чем все леса. История осушения, дым над Москвой в 2010 году, как возвращают воду на торфяники и как вести хозяйство на мокрой земле.</description>
     <category>Эссе</category>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
