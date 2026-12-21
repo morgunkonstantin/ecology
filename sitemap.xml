@@ -367,6 +367,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://morgunkonstantin.github.io/ecology/essay-food-waste.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://morgunkonstantin.github.io/ecology/essay-forest-activism.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -386,6 +392,12 @@
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology/essay-geoengineering.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology/essay-geothermal.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -854,6 +866,12 @@
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology/essay-water-wise-garden.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology/essay-wildfires.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

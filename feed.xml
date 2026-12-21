@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 21 Dec 2026 16:07:40 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 16:17:31 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -45,10 +45,26 @@
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Пищевые отходы: треть урожая, которую никто не съел</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-food-waste.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-food-waste.html</guid>
+    <description>Около 13% еды теряется до магазина, ещё миллиард тонн выбрасывают магазины, кафе и семьи. Холодильная цепь, сроки годности, французский закон 2016 года, цели ЕС — и простые привычки, которые сокращают отходы дома.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Редактирование генов растений: ножницы вместо лотереи</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-gene-editing.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-gene-editing.html</guid>
     <description>Чем редактирование генов отличается от селекции, мутагенеза и ГМО, какие отредактированные растения уже продаются, как разошлись законы ЕС, Англии, США, Китая и России, спор о патентах — и чего гены не решат.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Геотермальная энергия: тепло, которое лежит под ногами</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-geothermal.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-geothermal.html</guid>
+    <description>Как Исландия отапливает дома теплом недр, что работает на Камчатке, чем новая геотермия отличается от старой, почему из-за неё бывают землетрясения — и где тепло Земли может пригодиться уже сегодня.</description>
     <category>Эссе</category>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -129,6 +145,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-smart-home.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-smart-home.html</guid>
     <description>Сколько на самом деле экономят умные счётчики и термостаты, сколько тратят сами устройства, почему исправная техника превращается в кирпич после закрытия сервера — и где умный дом действительно помогает климату.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Лесные пожары: почему тушить — это уже поздно</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-wildfires.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-wildfires.html</guid>
+    <description>В 2024 году пожары впервые стали главной причиной гибели тропических лесов. Почему горит сильнее, как огонь был частью природы, что дают спутники и камеры — и почему профилактика важнее самолётов.</description>
     <category>Эссе</category>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
