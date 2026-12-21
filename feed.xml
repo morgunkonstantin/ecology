@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 21 Dec 2026 15:59:03 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 16:07:40 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -33,6 +33,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-digital-sobriety.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-digital-sobriety.html</guid>
     <description>Цифровые технологии дают 2–4% мировых выбросов, и большая часть следа — производство устройств. Мифы про письма и видео, почему телефоны живут недолго, новые правила ЕС и что действительно стоит делать дома.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Быстрая мода: одежда, которую не успевают носить</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-fast-fashion.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-fast-fashion.html</guid>
+    <description>Производство одежды удвоилось, а носят её всё меньше. Из чего сделана одежда, куда девается сданная в контейнер куртка, что меняют новые законы ЕС и почему самая экологичная вещь — та, что уже висит в шкафу.</description>
     <category>Эссе</category>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -69,6 +77,14 @@
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Шум: загрязнение, которое нельзя увидеть</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-noise.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-noise.html</guid>
+    <description>Больше каждого пятого европейца живёт в вредном для здоровья транспортном шуме. Как шум влияет на сон и сердце, почему электромобиль на трассе почти не тише обычного и что реально помогает: 30 км/ч, тихий асфальт и тихие зоны.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Холод, который греет планету: хладагенты и кондиционеры</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-refrigerants.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-refrigerants.html</guid>
@@ -89,6 +105,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-repair-cafe.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-repair-cafe.html</guid>
     <description>Как из одного вечера в Амстердаме выросли тысячи ремонтных кафе, что удаётся починить и что нет, библиотеки инструментов и миф о 13 минутах работы дрели, а также как открыть такое место у себя.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Спутники на страже климата: планета под наблюдением</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-satellites.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-satellites.html</guid>
+    <description>Как спутники находят утечки метана, следят за вырубками и проверяют отчёты о выбросах, что случилось с MethaneSAT — и почему увидеть проблему из космоса ещё не значит её исправить.</description>
     <category>Эссе</category>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
   </item>
