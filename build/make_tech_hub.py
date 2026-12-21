@@ -73,6 +73,7 @@ DIRS = [
                 ("essay-second-life.html", "country planet"),
                 ("essay-hydrogen.html", "country planet"),
                 ("essay-geothermal.html", "home country"),
+                ("essay-offshore-wind.html", "country planet"),
                 ("essay-grids.html", "city country"),
                 ("essay-nuclear-today.html", "country"),
                 ("revision-nuclear.html", "country planet"),
@@ -168,6 +169,7 @@ DIRS = [
               "изменился.",
          items=[("essay-carbon-capture.html", "country planet"),
                 ("essay-wildfires.html", "country planet"),
+                ("essay-peatlands.html", "country planet"),
                 ("essay-geoengineering.html", "planet"),
                 ("essay-city-heat.html", "city"),
                 ("essay-trees-carbon.html", "planet"),
@@ -188,6 +190,7 @@ DIRS = [
                 ("essay-passive-heating.html", "home"),
                 ("essay-passive-cooling.html", "home"),
                 ("essay-smart-home.html", "home"),
+                ("essay-induction.html", "home"),
                 ("essay-building-technologies.html", "home")],
          soon=[]),
 ]
