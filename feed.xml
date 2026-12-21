@@ -6,12 +6,36 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Wed, 16 Dec 2026 15:38:05 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 14:34:33 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>Цифровая умеренность: техника дольше, след меньше</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-digital-sobriety.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-digital-sobriety.html</guid>
+    <description>Цифровые технологии дают 2–4% мировых выбросов, и большая часть следа — производство устройств. Мифы про письма и видео, почему телефоны живут недолго, новые правила ЕС и что действительно стоит делать дома.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Редактирование генов растений: ножницы вместо лотереи</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-gene-editing.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-gene-editing.html</guid>
+    <description>Чем редактирование генов отличается от селекции, мутагенеза и ГМО, какие отредактированные растения уже продаются, как разошлись законы ЕС, Англии, США, Китая и России, спор о патентах — и чего гены не решат.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>«Малое прекрасно» и low-tech: когда проще значит устойчивее</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-low-tech.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-low-tech.html</guid>
+    <description>Шумахер и промежуточные технологии, французское движение low-tech, холодильник из глиняных горшков и сайт на солнечной батарее, честные возражения и пять вопросов перед покупкой новой вещи.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>ИИ для климата: где машинное обучение реально помогает</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-ai-climate.html</link>
