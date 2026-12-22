@@ -98,6 +98,7 @@ DIRS = [
                 ("essay-construction-waste.html", "city"),
                 ("essay-reclaimed.html", "home"),
                 ("essay-recycling.html", "home city"),
+                ("essay-incineration.html", "city country"),
                 ("essay-plastics.html", "home planet"),
                 ("essay-bioplastics.html", "home city"),
                 ("essay-sand.html", "city planet"),
@@ -152,6 +153,7 @@ DIRS = [
                 ("essay-cycling.html", "city"),
                 ("essay-light-pollution.html", "city"),
                 ("essay-noise.html", "home city"),
+                ("essay-tyres.html", "home city"),
                 ("essay-e-scooters.html", "home city"),
                 ("essay-aviation-fuel.html", "country planet"),
                 ("essay-shipping.html", "planet"),
@@ -203,6 +205,7 @@ DIRS = [
                 ("essay-passive-cooling.html", "home"),
                 ("essay-smart-home.html", "home"),
                 ("essay-induction.html", "home"),
+                ("essay-windows.html", "home"),
                 ("essay-building-technologies.html", "home")],
          soon=[]),
 ]
