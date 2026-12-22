@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 22 Dec 2026 01:18:31 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 01:26:44 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -25,6 +25,22 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-aluminium.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-aluminium.html</guid>
     <description>Металл, который был дороже золота, сегодня — в каждой банке. Боксит и красный шлам, электролиз и 2% мировых выбросов, переработка с экономией 95% энергии, банка против бутылки и инертные аноды.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Зелёный самолёт: топливо будущего и следы в небе</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-aviation-fuel.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-aviation-fuel.html</guid>
+    <description>Устойчивое авиатопливо пока составляет 0,3% от всего керосина. Из чего его делают, что требует ЕС, когда полетят электрические и водородные самолёты, почему инверсионные следы греют планету — и что реально можно сделать уже сейчас.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Биогаз: энергия из навоза и объедков</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-biogas.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-biogas.html</guid>
+    <description>Как метантенк превращает навоз и пищевые отходы в газ и удобрение, что дали миллионы деревенских установок в Китае, почему Германия пожалела о кукурузе в реакторах, чем опасны утечки метана — и что с биогазом в России.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -49,6 +65,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-onshore-wind.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-onshore-wind.html</guid>
     <description>Больше 1000 гигаватт наземных ветряков: сколько птиц и летучих мышей они на самом деле губят, как решают проблему шума и лопастей на свалках, почему ветропарк, принадлежащий деревне, встречают иначе — и что с ветром в России.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Опылители и пестициды: кто работает на наш урожай</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-pollinators.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-pollinators.html</guid>
+    <description>75% видов продовольственных культур зависят от опылителей, а насекомых становится меньше. Исследование из Крефельда, неоникотиноиды и запрет ЕС 2018 года, дикие пчёлы и ульи в городе — и что помогает на поле, в городе и на даче.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
