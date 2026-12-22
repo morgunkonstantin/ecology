@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 22 Dec 2026 10:48:15 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 11:07:40 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -25,6 +25,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-aluminium.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-aluminium.html</guid>
     <description>Металл, который был дороже золота, сегодня — в каждой банке. Боксит и красный шлам, электролиз и 2% мировых выбросов, переработка с экономией 95% энергии, банка против бутылки и инертные аноды.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Искусственный снег: горные лыжи в тёплом мире</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-artificial-snow.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-artificial-snow.html</guid>
+    <description>Половина европейских курортов рискует остаться без снега при потеплении на 2 °C. Как работают снежные пушки, сколько им нужно воды и энергии, почему закрываются низкие курорты, как горы адаптируются — и что может сделать лыжник.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -49,6 +57,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-bottled-water.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-bottled-water.html</guid>
     <description>Около 350 миллиардов литров бутилированной воды в год: сколько энергии и пластика уходит на бутылку, что нашли в ней исследователи нанопластика, чище ли она водопроводной — и когда бутылка действительно нужна.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Кофе и шоколад: тропический лес в нашей чашке</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-coffee-cocoa.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-coffee-cocoa.html</guid>
+    <description>Какао из Западной Африки и вырубка лесов, солнечные и теневые плантации, арабика в тёплом мире, рекордные цены 2024 года, регламент ЕС о продукции без вырубки — и как выбирать кофе и шоколад.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -113,6 +129,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-pollinators.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-pollinators.html</guid>
     <description>75% видов продовольственных культур зависят от опылителей, а насекомых становится меньше. Исследование из Крефельда, неоникотиноиды и запрет ЕС 2018 года, дикие пчёлы и ульи в городе — и что помогает на поле, в городе и на даче.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Многоразовое вместо одноразового: упаковка, которая возвращается</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-reuse.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-reuse.html</guid>
+    <description>Стеклянные бутылки, молочники и стандартная тара Германии, сколько раз нужно использовать вещь, чтобы она была лучше одноразовой, магазины на развес, возвратные стаканы для кофе, новые правила ЕС об упаковке — и что работает дома и в городе.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
