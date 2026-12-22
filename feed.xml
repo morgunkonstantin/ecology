@@ -6,12 +6,36 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Mon, 21 Dec 2026 23:16:26 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 01:06:29 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>Электросамокаты: зелёный транспорт или игрушка для города</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-e-scooters.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-e-scooters.html</guid>
+    <description>Экологичность электросамоката зависит от двух вещей: сколько он проживёт и что заменяет — машину или прогулку. Бум кикшеринга, исследования жизненного цикла, безопасность, парижский референдум 2023 года и что работает в городах.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Ветряки на суше: почему о них так много спорят</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-onshore-wind.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-onshore-wind.html</guid>
+    <description>Больше 1000 гигаватт наземных ветряков: сколько птиц и летучих мышей они на самом деле губят, как решают проблему шума и лопастей на свалках, почему ветропарк, принадлежащий деревне, встречают иначе — и что с ветром в России.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Песок: ресурс, который кажется бесконечным</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-sand.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-sand.html</guid>
+    <description>Около 50 миллиардов тонн песка в год — больше любого другого ресурса после воды. Почему пустынный песок не годится для бетона, как добыча губит реки и дельты, кто такие песчаные мафии и чем можно заменить песок.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Аквакультура: рыба с фермы — спасение моря или новая беда</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-aquaculture.html</link>
