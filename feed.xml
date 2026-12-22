@@ -6,12 +6,36 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 22 Dec 2026 01:06:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 01:18:31 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>Солнечные поля и агровольтаика: урожай под панелями</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-agrivoltaics.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-agrivoltaics.html</guid>
+    <description>Больше 2,2 тераватта солнечных панелей в мире: сколько земли занимают солнечные станции, как поле может давать и урожай, и электричество, почему под панелями пасутся овцы и цветут луга — и где панели ставить не стоит.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Алюминий: застывшее электричество</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-aluminium.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-aluminium.html</guid>
+    <description>Металл, который был дороже золота, сегодня — в каждой банке. Боксит и красный шлам, электролиз и 2% мировых выбросов, переработка с экономией 95% энергии, банка против бутылки и инертные аноды.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Вода в бутылках или из-под крана: за что мы платим</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-bottled-water.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-bottled-water.html</guid>
+    <description>Около 350 миллиардов литров бутилированной воды в год: сколько энергии и пластика уходит на бутылку, что нашли в ней исследователи нанопластика, чище ли она водопроводной — и когда бутылка действительно нужна.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Электросамокаты: зелёный транспорт или игрушка для города</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-e-scooters.html</link>
