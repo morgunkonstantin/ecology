@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 22 Dec 2026 12:04:13 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 13:40:15 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -109,10 +109,26 @@
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Энергоэтикетка: как читать буквы на холодильнике</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-energy-labels.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-energy-labels.html</guid>
+    <description>Откуда взялась цветная шкала от A до G, почему в 2021 году ЕС отказался от A+++, какие цифры на этикетке важнее буквы, как считать стоимость владения, что с маркировкой в России и когда старую технику стоит менять.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Рыба из моря: перелов, прилов и как ловить разумно</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-fishing.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-fishing.html</guid>
     <description>Больше трети рыбных запасов мира вылавливают сверх меры. Крах трески у Ньюфаундленда, прилов дельфинов и черепах, донные тралы, квоты, морские заповедники и соглашение об открытом море — и как выбирать рыбу.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Последний след: похороны, которые возвращают земле</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-green-burial.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-green-burial.html</guid>
+    <description>Бережно об экологии прощания: след обычных похорон и кремации, естественное погребение в лесу и на лугу, компостирование тела и щелочной гидролиз, старые кладбища как островки природы.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -209,6 +225,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-tyres.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-tyres.html</guid>
     <description>Износ шин даёт от трети до половины микропластика, попадающего в природу, а пыль от шин и тормозов скоро станет главным источником частиц от машин. Гибель лососей от 6PPD-хинона, тяжёлые электромобили, нормы Euro 7 — и что помогает водителю и городу.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Городской огород: грядки во дворе и на пустыре</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-urban-gardens.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-urban-gardens.html</guid>
+    <description>Огороды победы, Гавана и берлинский «Сад принцесс», сколько еды даёт город, неожиданный углеродный след городских грядок, загрязнённая почва и как начать — от подоконника до школьного огорода.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
