@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 22 Dec 2026 11:07:40 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 11:44:29 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -97,6 +97,30 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-e-scooters.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-e-scooters.html</guid>
     <description>Экологичность электросамоката зависит от двух вещей: сколько он проживёт и что заменяет — машину или прогулку. Бум кикшеринга, исследования жизненного цикла, безопасность, парижский референдум 2023 года и что работает в городах.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Электрические суда: тихий ход по рекам и фьордам</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-electric-boats.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-electric-boats.html</guid>
+    <description>Паромы Норвегии на батареях, электрические речные трамваи Москвы и каналы Амстердама, суда на подводных крыльях, электромоторы на озёрах — и почему батареи подходят для коротких рейсов, но не для океана.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Рыба из моря: перелов, прилов и как ловить разумно</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-fishing.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-fishing.html</guid>
+    <description>Больше трети рыбных запасов мира вылавливают сверх меры. Крах трески у Ньюфаундленда, прилов дельфинов и черепах, донные тралы, квоты, морские заповедники и соглашение об открытом море — и как выбирать рыбу.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Зелёная крыша и живая стена: сад на доме</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-green-roofs.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-green-roofs.html</guid>
+    <description>Как устроена современная зелёная крыша, чем экстенсивная отличается от интенсивной, что она даёт дому летом и зимой, как задерживает дождь и кормит пчёл, почему вьющиеся растения надёжнее модульных вертикальных садов — и с чего начать на даче.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
