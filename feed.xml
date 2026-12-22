@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 22 Dec 2026 11:44:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 12:04:13 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -133,6 +133,14 @@
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Стирка и бытовая химия: чистота без лишнего следа</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-laundry.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-laundry.html</guid>
+    <description>Где у стирки энергия, почему 30 градусов обычно достаточно, сушка на верёвке и с тепловым насосом, микроволокна из синтетики и французский закон о фильтрах, фосфаты и ПАВ, чистящие средства и честные экознаки.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Ветряки на суше: почему о них так много спорят</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-onshore-wind.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-onshore-wind.html</guid>
@@ -153,6 +161,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-pollinators.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-pollinators.html</guid>
     <description>75% видов продовольственных культур зависят от опылителей, а насекомых становится меньше. Исследование из Крефельда, неоникотиноиды и запрет ЕС 2018 года, дикие пчёлы и ульи в городе — и что помогает на поле, в городе и на даче.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Восстановление леса: сажать или дать вырасти</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-reforestation.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-reforestation.html</guid>
+    <description>Боннский вызов и миллиарды саженцев, почему массовые посадки часто проваливаются, естественное возобновление, плантации вместо лесов, подход ландшафта — и зарастающие поля России.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -193,6 +209,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-tyres.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-tyres.html</guid>
     <description>Износ шин даёт от трети до половины микропластика, попадающего в природу, а пыль от шин и тормозов скоро станет главным источником частиц от машин. Гибель лососей от 6PPD-хинона, тяжёлые электромобили, нормы Euro 7 — и что помогает водителю и городу.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Фильтр для воды: что он убирает и когда нужен</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-water-filters.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-water-filters.html</guid>
+    <description>Кувшин, угольный блок, умягчитель, обратный осмос и ультрафиолет: что умеет каждый фильтр, как быть с «вечными химикатами», почему важно вовремя менять картриджи и как проверить воду из колодца на даче.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
