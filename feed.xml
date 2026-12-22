@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 22 Dec 2026 13:40:15 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 14:02:14 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -149,10 +149,26 @@
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
+    <title>Детские вещи и игрушки: вырастают быстрее, чем изнашиваются</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-kids-things.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-kids-things.html</guid>
+    <description>Почему детские вещи теряют пользу раньше, чем изнашиваются, пластиковые игрушки и новый европейский регламент о их безопасности, одежда на вырост, библиотеки игрушек, подарки и чему учат вещи.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Стирка и бытовая химия: чистота без лишнего следа</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-laundry.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-laundry.html</guid>
     <description>Где у стирки энергия, почему 30 градусов обычно достаточно, сушка на верёвке и с тепловым насосом, микроволокна из синтетики и французский закон о фильтрах, фосфаты и ПАВ, чистящие средства и честные экознаки.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Ночной поезд: уснуть в одном городе, проснуться в другом</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-night-trains.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-night-trains.html</guid>
+    <description>Закат и возрождение ночных поездов в Европе, сеть Nightjet, почему закрыли поезд Париж — Берлин, ночь в поезде против перелёта, «Красная стрела» и российские поезда, как путешествовать медленно.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
@@ -169,6 +185,14 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-permafrost.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-permafrost.html</guid>
     <description>Почти две трети России стоит на мерзлоте, а она теплеет. Дома на сваях, авария в Норильске в 2020 году, углерод, запертый во льду, термостабилизаторы и проветриваемые подполья — и зачем следить за грунтом под городами.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Лекарства в реке: что остаётся после таблетки</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-pharma-water.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-pharma-water.html</guid>
+    <description>Как лекарства попадают в реки, что нашли в 258 реках 104 стран, история грифов и диклофенака, рыбы и гормоны, устойчивость к антибиотикам, новая ступень очистки — и что делать со старой аптечкой.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
