@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 22 Dec 2026 01:26:44 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 01:35:02 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -49,6 +49,30 @@
     <link>https://morgunkonstantin.github.io/ecology/essay-bottled-water.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-bottled-water.html</guid>
     <description>Около 350 миллиардов литров бутилированной воды в год: сколько энергии и пластика уходит на бутылку, что нашли в ней исследователи нанопластика, чище ли она водопроводной — и когда бутылка действительно нужна.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Медь: провода энергоперехода</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-copper.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-copper.html</guid>
+    <description>Медь нужна каждому электромобилю, ветряку и километру сети, а к 2035 году её добычи может не хватить на треть. Бедная руда, вода Атакамы, хвосты и сернистый газ, переработка — и как использовать медь разумнее.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Цифровой двойник: город, который можно проверить заранее</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-digital-twins.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-digital-twins.html</guid>
+    <description>Как трёхмерные модели городов с живыми данными помогают предсказать жару, ливни и тень от нового дома: «Виртуальный Сингапур», климатический атлас Хельсинки, участие жителей, риски слежки — и чего не заменит никакая модель.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Туалет без воды: о чём неудобно говорить</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-dry-toilets.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-dry-toilets.html</guid>
+    <description>3,5 миллиарда человек без безопасного туалета и питьевая вода, которой мы смываем. Компостирующие и торфяные туалеты, моча как удобрение, конкурс «Изобрети туалет заново» — и простые решения для дачи.</description>
     <category>Эссе</category>
     <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
   </item>
