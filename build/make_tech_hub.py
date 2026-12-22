@@ -133,6 +133,7 @@ DIRS = [
                 ("essay-hydroponics.html", "city country"),
                 ("essay-fertilizers.html", "home planet"),
                 ("essay-aquaculture.html", "country planet"),
+                ("essay-fishing.html", "home planet"),
                 ("essay-precision-farming.html", "country"),
                 ("essay-alt-protein.html", "home planet"),
                 ("essay-gene-editing.html", "planet"),
@@ -160,6 +161,7 @@ DIRS = [
                 ("essay-e-scooters.html", "home city"),
                 ("essay-aviation-fuel.html", "country planet"),
                 ("essay-shipping.html", "planet"),
+                ("essay-electric-boats.html", "city country"),
                 ("essay-flight-carbon.html", "planet"),
                 ("lab-15min-city.html", "city"),
                 ("essay-clean-air.html", "city")],
@@ -212,6 +214,7 @@ DIRS = [
                 ("essay-smart-home.html", "home"),
                 ("essay-induction.html", "home"),
                 ("essay-windows.html", "home"),
+                ("essay-green-roofs.html", "home city"),
                 ("essay-building-technologies.html", "home")],
          soon=[]),
 ]
