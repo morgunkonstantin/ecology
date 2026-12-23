@@ -6,12 +6,20 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 22 Dec 2026 23:03:05 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:08:28 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>Школьная экология: как учить детей без страха</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-school-ecology.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-school-ecology.html</guid>
+    <description>Почему запугивание не работает, конструктивная надежда, «сначала любовь, потом спасение», что есть в школьных программах по данным ЮНЕСКО, лестница экологического обучения по возрастам, школа как лаборатория, экология на любом уроке и чего избегать учителям и родителям.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Солнечные поля и агровольтаика: урожай под панелями</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-agrivoltaics.html</link>
