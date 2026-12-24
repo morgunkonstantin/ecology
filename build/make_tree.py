@@ -109,9 +109,44 @@ def build_data():
         left = [i for i in g["c"] if i["u"] not in used]
         if left:
             subs.append({"n": "Другое", "u": "", "c": left})
-        g["k"] = len(g["c"])
         g["c"] = []
         g["sub"] = subs + g.get("sub", [])
+    # «Строительство»: тематические ветки внутри подраздела
+    BUILD = [
+        ("Как выбирать", ["essay-building-technologies.html", "essay-alternative-building.html",
+                          "number-embodied.html", "essay-design-climate.html"]),
+        ("Тепло и прохлада без котла", ["essay-passive-design.html", "essay-passive-heating.html",
+                                        "essay-passive-cooling.html", "essay-greenhouse-home.html",
+                                        "essay-earth-shelter.html"]),
+        ("Земля и глина", ["essay-clay-earth.html", "essay-cob.html", "essay-rammed-earth.html",
+                           "essay-earthbag.html", "essay-earthship.html"]),
+        ("Дерево, солома, камень", ["essay-wood-clt.html", "essay-straw-bale.html",
+                                    "essay-hempcrete.html", "essay-stone.html"]),
+        ("Формы дома", ["essay-small-house.html", "essay-a-frame.html", "essay-modular-prefab.html",
+                        "essay-tiny-house-wheels.html", "essay-yurt.html", "essay-van-boat.html"]),
+        ("Вторая жизнь материалов", ["essay-reclaimed.html", "essay-construction-waste.html"]),
+    ]
+    for g in by_sec:
+        for sg in g.get("sub", []):
+            if sg["n"] != "Строительство":
+                continue
+            own = {i["u"]: i for i in sg["c"]}
+            used, subs = set(), []
+            for name, files in BUILD:
+                kids = [own[f] for f in files if f in own and f not in used]
+                used.update(i["u"] for i in kids)
+                if kids:
+                    subs.append({"n": name, "u": "", "c": kids})
+            left = [i for i in sg["c"] if i["u"] not in used]
+            if left:
+                subs.append({"n": "Другое", "u": "", "c": left})
+            sg["c"], sg["sub"] = [], subs
+
+    def count(g):
+        g["k"] = len(g["c"]) + sum(count(s) for s in g.get("sub", []))
+        return g["k"]
+    for g in by_sec:
+        count(g)
     rest = [i for i in items if not i["s"] and i["r"] != "Раздел"
             and i["u"] not in ALL_SUBHUBS]
     if rest:
@@ -165,36 +200,23 @@ SCRIPT = """
 
   function draw(){
     var gs=groups(), y=60, rows=[], links=[];
-    var XSG=182, XSL=360;
-    gs.forEach(function(g,gi){
-      var key=mode+':'+g.n, isOpen=!!open[key];
-      var gy=y;
-      rows.push({type:'g',x:XG,y:gy,g:g,key:key,open:isOpen});
+    var GX=[XG,182,244], LX=[XL,360,420];
+    function walk(g,key,d,px,py){
+      var isOpen=!!open[key], gy=y, gx=GX[d];
+      rows.push({type:'g',x:gx,y:gy,g:g,key:key,open:isOpen,sub:d>0});
+      links.push([px,py,gx-8,gy-4]);
       y+=RG+8;
       if(isOpen){
         g.c.forEach(function(it){
-          rows.push({type:'l',x:XL,y:y,it:it});
-          links.push([XG+6,gy+5,XL-10,y-4]);
+          rows.push({type:'l',x:LX[d],y:y,it:it});
+          links.push([gx+6,gy+5,LX[d]-10,y-4]);
           y+=RL;
         });
-        (g.sub||[]).forEach(function(sg){
-          var skey=key+'/'+sg.n, sOpen=!!open[skey], sgy=y;
-          rows.push({type:'g',x:XSG,y:sgy,g:sg,key:skey,open:sOpen,sub:true});
-          links.push([XG+6,gy+5,XSG-8,sgy-4]);
-          y+=RG+8;
-          if(sOpen){
-            sg.c.forEach(function(it){
-              rows.push({type:'l',x:XSL,y:y,it:it});
-              links.push([XSG+6,sgy+5,XSL-10,y-4]);
-              y+=RL;
-            });
-            y+=6;
-          }
-        });
-        y+=10;
+        (g.sub||[]).forEach(function(sg){ walk(sg,key+'/'+sg.n,d+1,gx+6,gy+5); });
+        y+=d?6:10;
       }
-      links.push([46,34,XG-8,gy-4]);
-    });
+    }
+    gs.forEach(function(g){ walk(g,mode+':'+g.n,0,46,34); });
     var H=Math.max(y+40,240);
     var s=['<svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'" role="img" aria-label="Дерево материалов сайта">'];
     s.push('<text x="30" y="40" class="tr-root">ЭкоСознание</text>');
@@ -207,7 +229,7 @@ SCRIPT = """
         var mark=r.open?'−':'+';
         var gcls=r.sub?'tr-grp tr-subgrp':'tr-grp';
         s.push('<g data-i="'+i+'"><text x="'+r.x+'" y="'+r.y+'" class="'+gcls+'">'+mark+' '+esc(r.g.n)+'</text>');
-        if(r.sub){ s[s.length-1]=s[s.length-1].replace('</text>','<tspan class="tr-cnt" dx="10">'+r.g.c.length+'</tspan></text>'); s.push('</g>'); }
+        if(r.sub){ s[s.length-1]=s[s.length-1].replace('</text>','<tspan class="tr-cnt" dx="10">'+(r.g.k||r.g.c.length)+'</tspan></text>'); s.push('</g>'); }
         else s.push('<text x="300" y="'+r.y+'" text-anchor="end" class="tr-cnt">'+(r.g.k||r.g.c.length)+'</text></g>');
       } else {
         var t=r.it.t.length>58 ? r.it.t.slice(0,56)+'…' : r.it.t;
@@ -238,10 +260,8 @@ SCRIPT = """
   document.getElementById('br').addEventListener('click',function(){setMode('rub');});
   document.getElementById('ba').addEventListener('click',function(){
     var all=true; groups().forEach(function(g){ if(!open[mode+':'+g.n]) all=false; });
-    groups().forEach(function(g){
-      open[mode+':'+g.n]=!all;
-      (g.sub||[]).forEach(function(sg){ open[mode+':'+g.n+'/'+sg.n]=!all; });
-    });
+    function setAll(g,key){ open[key]=!all; (g.sub||[]).forEach(function(sg){ setAll(sg,key+'/'+sg.n); }); }
+    groups().forEach(function(g){ setAll(g,mode+':'+g.n); });
     draw();
   });
   setMode('sec');
@@ -275,8 +295,9 @@ def build():
                '  <p class="tr-lead">Всё, что есть на сайте, одним деревом. '
                'Переключается между двумя способами группировки: по разделам — что о чём, '
                'и по рубрикам — что каким способом сказано. Ветви раскрываются нажатием. '
-               'Самый большой раздел, «Технологии», разбит на направления — '
-               'в том же порядке, что и на <a href="section-technologies.html">странице раздела</a>.<br><br>'
+               'Большие разделы разбиты на ветки: «Технологии» — на направления, '
+               'в том же порядке, что и на <a href="section-technologies.html">странице раздела</a>, '
+               '«Строительство» — на темы, от выбора материала до формы дома.<br><br>'
                'Если вы ищете связи между темами, а не состав, смотрите '
                '<a href="map.html">карту связей</a>; если нужен плоский список — '
                '<a href="contents.html">указатель</a>.</p>\n</section>\n\n'
