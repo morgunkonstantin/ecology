@@ -14,10 +14,12 @@
 """
 
 import json
+import sys
 import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 META = json.load(open("build/pages.json", encoding="utf-8"))
 
@@ -91,6 +93,25 @@ def build_data():
         hubs = [i for i in items if i["u"] in SUBHUBS.get(g["n"], ())]
         if hubs:
             g["c"] = hubs + g["c"]
+    # «Технологии»: больше сотни материалов — раскладываем по направлениям,
+    # в том же порядке, что на странице раздела (build/make_tech_hub.py)
+    import make_tech_hub
+    for g in by_sec:
+        if g["n"] != "Технологии":
+            continue
+        own = {i["u"]: i for i in g["c"]}
+        used, subs = set(), []
+        for d in make_tech_hub.DIRS:
+            kids = [own[f] for f, _ in d["items"] if f in own and f not in used]
+            used.update(i["u"] for i in kids)
+            if kids:
+                subs.append({"n": d["tag"], "u": "section-technologies.html#" + d["id"], "c": kids})
+        left = [i for i in g["c"] if i["u"] not in used]
+        if left:
+            subs.append({"n": "Другое", "u": "", "c": left})
+        g["k"] = len(g["c"])
+        g["c"] = []
+        g["sub"] = subs + g.get("sub", [])
     rest = [i for i in items if not i["s"] and i["r"] != "Раздел"
             and i["u"] not in ALL_SUBHUBS]
     if rest:
@@ -186,7 +207,8 @@ SCRIPT = """
         var mark=r.open?'−':'+';
         var gcls=r.sub?'tr-grp tr-subgrp':'tr-grp';
         s.push('<g data-i="'+i+'"><text x="'+r.x+'" y="'+r.y+'" class="'+gcls+'">'+mark+' '+esc(r.g.n)+'</text>');
-        s.push('<text x="300" y="'+r.y+'" text-anchor="end" class="tr-cnt">'+r.g.c.length+'</text></g>');
+        if(r.sub){ s[s.length-1]=s[s.length-1].replace('</text>','<tspan class="tr-cnt" dx="10">'+r.g.c.length+'</tspan></text>'); s.push('</g>'); }
+        else s.push('<text x="300" y="'+r.y+'" text-anchor="end" class="tr-cnt">'+(r.g.k||r.g.c.length)+'</text></g>');
       } else {
         var t=r.it.t.length>58 ? r.it.t.slice(0,56)+'…' : r.it.t;
         s.push('<g data-i="'+i+'"><title>'+esc(r.it.t)+(r.it.d?' — '+esc(r.it.d):'')+'</title>');
@@ -252,7 +274,9 @@ def build():
                '  <h1>Дерево <em>материалов</em></h1>\n'
                '  <p class="tr-lead">Всё, что есть на сайте, одним деревом. '
                'Переключается между двумя способами группировки: по разделам — что о чём, '
-               'и по рубрикам — что каким способом сказано. Ветви раскрываются нажатием.<br><br>'
+               'и по рубрикам — что каким способом сказано. Ветви раскрываются нажатием. '
+               'Самый большой раздел, «Технологии», разбит на направления — '
+               'в том же порядке, что и на <a href="section-technologies.html">странице раздела</a>.<br><br>'
                'Если вы ищете связи между темами, а не состав, смотрите '
                '<a href="map.html">карту связей</a>; если нужен плоский список — '
                '<a href="contents.html">указатель</a>.</p>\n</section>\n\n'
