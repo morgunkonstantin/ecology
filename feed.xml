@@ -6,12 +6,20 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Thu, 24 Dec 2026 11:58:09 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 15:18:21 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>Гражданская наука: как обычные люди помогают учёным</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-citizen-science.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-citizen-science.html</guid>
+    <description>Рождественский подсчёт птиц с 1900 года, 300 миллионов наблюдений в iNaturalist и 2 миллиарда в eBird, насекомые Крефельда, Galaxy Zoo и Foldit, можно ли доверять данным любителей, ловушки и этика, таблица «с чего начать» для любого свободного времени.</description>
+    <category>Эссе</category>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Школьная экология: как учить детей без страха</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-school-ecology.html</link>
