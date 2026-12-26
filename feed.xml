@@ -6,12 +6,20 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Fri, 25 Dec 2026 15:18:21 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 22:40:17 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology/</link>
   </image>
+  <item>
+    <title>Как понимать историю: десять тысяч лет и пять осей</title>
+    <link>https://morgunkonstantin.github.io/ecology/essay-how-to-read-history.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology/essay-how-to-read-history.html</guid>
+    <description>Программное эссе: главные переломы последних десяти тысяч лет — земледелие, государство и письмо, античность, мировые религии, печать, колонии и капитализм, научная революция, Просвещение, промышленная и Французская революции, войны XX века, права человека, Великое ускорение, интернет и ИИ — по осям политики, экономики, науки, морали и отношений с природой. На что смотреть и что можно отложить.</description>
+    <category>Эссе</category>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Гражданская наука: как обычные люди помогают учёным</title>
     <link>https://morgunkonstantin.github.io/ecology/essay-citizen-science.html</link>
